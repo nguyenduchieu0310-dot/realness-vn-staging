@@ -3,4 +3,7 @@
   <sitemap>
     <loc>https://realness.vn/sitemaps/public.xml</loc>
   </sitemap>
+  <sitemap>
+    <loc>https://realness.vn/sitemaps/news-sitemap.xml</loc>
+  </sitemap>
 </sitemapindex>
