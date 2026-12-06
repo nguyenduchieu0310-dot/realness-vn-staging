@@ -1,5 +1,960 @@
 [
   {
+    "id": "staging-comparison-20261206-palm-river-vlasta-premier",
+    "slug": "so-sanh-palm-river-vlasta-premier-mat-do-mat-bang-von-khai-thac-20261206",
+    "legacySlugs": [],
+    "title": "Palm River và Vlasta Premier: mật độ tầng, công năng và giá vốn cho thuê",
+    "summary": "Palm River công bố ít căn trên mỗi tầng; Vlasta Premier tổ chức hai tháp trên khu đất gọn hơn. Đối chiếu bảy tiêu chí và ngưỡng tiền thuê cần có để bù phần vốn mua cao hơn.",
+    "topic": "project",
+    "contentType": "analysis",
+    "status": "staging",
+    "workflow_status": "staging",
+    "originalUrl": "https://staging.realness.vn/phan-tich/so-sanh-palm-river-vlasta-premier-mat-do-mat-bang-von-khai-thac-20261206/",
+    "sourceName": "Tuấn Kiệt",
+    "authorName": "Tuấn Kiệt",
+    "authorId": "tuan-kiet",
+    "readingTime": "11 phút đọc",
+    "publishedAt": "06/12/2026",
+    "modifiedAt": "06/12/2026",
+    "sourceRefs": [
+      "https://www.savills.com.vn/residential/ho-chi-minh-city-projects/palm-river.aspx",
+      "https://huongvietproperties.com/khong-gian-xanh-rong-mo-tai-can-ho-ven-song-palm-river/",
+      "https://static2.vietstock.vn/vietstock/2026/4/3/1__bc_kqsxkd_nam_2025_va_du_kien_khsxkd_nam_2026.pdf",
+      "https://vlastapremier.vanphu.vn/phuthuan/danh-sach-dai-ly-phan-phoi-vlastapremier-phuthuan",
+      "https://realness.vn/du-an/palm-river/",
+      "https://realness.vn/du-an/vlasta-premier/"
+    ],
+    "relatedEntityIds": [
+      "palm-river",
+      "vlasta-premier"
+    ],
+    "parentProjectSlug": "palm-river",
+    "parentProjectName": "Palm River & Vlasta Premier",
+    "disclosure": "Nguồn công khai đọc ngày 06/12/2026; thông số công bố chưa thay thế hồ sơ theo mã căn. Tỷ số diện tích và mô hình lợi suất do tác giả tính, không phải xác nhận giá giao dịch hoặc tiền thuê.",
+    "canonical": true,
+    "heroImage": "/assets/palm-river/sales/palm-river-master-aerial-super-hd.jpg",
+    "heroImageUrl": "https://staging.realness.vn/assets/palm-river/sales/palm-river-master-aerial-super-hd.jpg",
+    "secondaryImageUrl": "https://staging.realness.vn/assets/vlasta-premier/media/vlasta-media-02-f4972082d3.jpg",
+    "images": [
+      {
+        "src": "/assets/palm-river/sales/palm-river-master-aerial-super-hd.jpg",
+        "alt": "Phối cảnh tổng thể bốn tháp Palm River ven sông trong không gian Palm City",
+        "caption": "Palm River: phối cảnh tổng thể có nhận diện dự án từ kho ảnh Realness.vn. Các công trình xung quanh, nội dung về tầm nhìn và cảnh quan là minh họa quảng bá, chưa xác nhận hiện trạng, tiến độ hoặc quyền bảo đảm tầm nhìn.",
+        "url": "https://staging.realness.vn/assets/palm-river/sales/palm-river-master-aerial-super-hd.jpg",
+        "cleanUrl": "/assets/palm-river/sales/palm-river-master-aerial-super-hd.jpg",
+        "aspectRatio": "16:9"
+      },
+      {
+        "src": "/assets/vlasta-premier/media/vlasta-media-02-f4972082d3.jpg",
+        "alt": "Phối cảnh tổng thể hai tháp và khối đế Vlasta Premier Phú Thuận trên trục Đào Trí",
+        "caption": "Vlasta Premier – Phú Thuận: phối cảnh tổng thể hai tháp và khối đế từ kho ảnh dự án Realness.vn. Hình minh họa kiến trúc và bối cảnh, không phải ảnh nghiệm thu hay bằng chứng bàn giao căn hộ.",
+        "url": "https://staging.realness.vn/assets/vlasta-premier/media/vlasta-media-02-f4972082d3.jpg",
+        "cleanUrl": "/assets/vlasta-premier/media/vlasta-media-02-f4972082d3.jpg",
+        "aspectRatio": "16:9"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "heading",
+        "title": "1. Cùng gần sông, khác cách tổ chức không gian ở",
+        "id": "comparison-20261206-01"
+      },
+      {
+        "type": "paragraph",
+        "body": "Palm River và Vlasta Premier đều sử dụng lợi thế cảnh quan sông nước trong định vị sản phẩm. Tuy nhiên, hai dự án phục vụ những hành trình cư trú khác nhau: một phân khu trong Palm City tại Nam Rạch Chiếc và một tổ hợp trên trục Đào Trí tại Phú Thuận. Việc chọn dự án nên bắt đầu từ nơi làm việc, trường học và loại căn cần sử dụng, sau đó mới đặt giá mua và kế hoạch cho thuê lên cùng cơ sở.",
+        "id": "comparison-20261206-02"
+      },
+      {
+        "type": "paragraph",
+        "body": "Theo Hướng Việt Properties, Palm River có diện tích 1,9 ha, bốn tháp 36 tầng và hai tầng hầm; khoảng 4–6 căn trên một tầng. Thông tin này mô tả định hướng riêng tư của phân khu. Người mua vẫn cần bản vẽ theo tháp để biết số cửa căn dùng chung sảnh, hướng mở cửa và đường tiếp cận thang; một con số bình quân chưa mô tả trải nghiệm của mọi tầng.",
+        "id": "comparison-20261206-03"
+      },
+      {
+        "type": "source",
+        "title": "Hướng Việt Properties: quy mô và tổ chức tầng Palm River",
+        "url": "https://huongvietproperties.com/khong-gian-xanh-rong-mo-tai-can-ho-ven-song-palm-river/",
+        "id": "comparison-20261206-04"
+      },
+      {
+        "type": "paragraph",
+        "body": "Báo cáo của Văn Phú gửi đại hội đồng cổ đông năm 2026 nêu Vlasta Premier – Phú Thuận có khu đất 9.016,5 m², hai tháp 35 tầng gồm khối đế chung bốn tầng và hai tầng hầm. Cơ cấu được công bố là 738 sản phẩm, gồm 602 căn hộ ở và 136 căn thương mại dịch vụ. Đây là số liệu trong báo cáo doanh nghiệp, chưa thay thế bản vẽ phê duyệt và hồ sơ giao dịch của mã căn hiện được chào bán.",
+        "id": "comparison-20261206-05"
+      },
+      {
+        "type": "source",
+        "title": "Văn Phú: báo cáo kết quả 2025 và kế hoạch 2026, trang in 6–7; bản lưu tại Vietstock",
+        "url": "https://static2.vietstock.vn/vietstock/2026/4/3/1__bc_kqsxkd_nam_2025_va_du_kien_khsxkd_nam_2026.pdf",
+        "id": "comparison-20261206-06"
+      },
+      {
+        "type": "table",
+        "title": "Bảy tiêu chí đối chiếu; nguồn công khai đọc ngày 06/12/2026",
+        "rows": [
+          [
+            "Tiêu chí",
+            "Palm River",
+            "Vlasta Premier – Phú Thuận"
+          ],
+          [
+            "Quy mô",
+            "1,9 ha; 4 tháp 36 tầng theo Hướng Việt",
+            "9.016,5 m²; 2 tháp 35 tầng theo báo cáo Văn Phú"
+          ],
+          [
+            "Mật độ xây dựng",
+            "Savills giới thiệu khoảng 26%; chưa kiểm tra định nghĩa tính",
+            "Tỷ số diện tích xây dựng/đất khoảng 47%; chưa xác nhận tương đương chỉ tiêu bên Palm River"
+          ],
+          [
+            "Vị trí",
+            "Song Hành – Nam Rạch Chiếc, trong Palm City",
+            "Đào Trí, Phú Thuận"
+          ],
+          [
+            "Tầng và mặt bằng",
+            "4–6 căn/tầng theo công bố Hướng Việt",
+            "11 căn/tầng theo công bố Văn Phú"
+          ],
+          [
+            "Bàn giao",
+            "Chưa có bộ phụ lục theo căn để đối chiếu ngang",
+            "Chưa có bộ phụ lục theo căn để đối chiếu ngang"
+          ],
+          [
+            "Pháp lý",
+            "Chưa xác minh hồ sơ của sản phẩm được chào",
+            "Báo cáo doanh nghiệp có thông tin tiến độ pháp lý; chưa kiểm tra văn bản theo căn"
+          ],
+          [
+            "Hiệu quả khai thác",
+            "Cần giá mua thực trả, chi phí hoàn thiện và tiền thuê có giao dịch",
+            "Cùng yêu cầu đầu vào; chưa đủ căn cứ xếp hạng lợi suất"
+          ]
+        ],
+        "id": "comparison-20261206-07"
+      },
+      {
+        "type": "paragraph",
+        "body": "Trang Savills ghi Palm River có khoảng 620 căn hộ cùng shophouse, trong khi trang Realness.vn tách riêng các nhóm sản phẩm theo cách khác. Bài không lấy một tổng chưa thống nhất phạm vi để trừ với 602 căn hộ ở của Vlasta Premier. Căn ở, căn thương mại dịch vụ và officetel phải được kiểm tra chức năng và tập hợp thống kê riêng trước khi dùng để so số lượng hoặc đánh giá cạnh tranh cho thuê.",
+        "id": "comparison-20261206-08"
+      },
+      {
+        "type": "source",
+        "title": "Savills Việt Nam: thông tin bán hàng Palm River",
+        "url": "https://www.savills.com.vn/residential/ho-chi-minh-city-projects/palm-river.aspx",
+        "id": "comparison-20261206-09"
+      },
+      {
+        "type": "heading",
+        "title": "2. Mật độ xây dựng: đọc cùng định nghĩa mới có thể so",
+        "id": "comparison-20261206-10"
+      },
+      {
+        "type": "paragraph",
+        "body": "Savills giới thiệu Palm River có mật độ xây dựng khoảng 26%. Với Vlasta Premier, hai số diện tích trong báo cáo Văn Phú là 4.237,4 m² xây dựng và 9.016,5 m² đất; phép chia cho kết quả xấp xỉ 47,0%. Con số thứ hai là tỷ số tác giả tính từ báo cáo, chưa được bài xác nhận là cùng chỉ tiêu quy hoạch với tỷ lệ Savills sử dụng. Vì vậy không dùng hai số này để kết luận Palm River có không gian sử dụng chung tốt hơn theo một hệ số xác định.",
+        "id": "comparison-20261206-11"
+      },
+      {
+        "type": "paragraph",
+        "body": "Để so ngang, cần hồ sơ chỉ rõ phạm vi khu đất, diện tích chiếm đất khối đế, khối tháp và phần công trình được tính vào mật độ. Phần diện tích còn lại có thể gồm đường nội bộ, sân, lối phục vụ kỹ thuật và không gian xanh; không được coi toàn bộ là công viên dành riêng cho cư dân. Mật độ cây xanh, dân số thiết kế và số người dùng chung tiện ích là các đầu vào khác.",
+        "id": "comparison-20261206-12"
+      },
+      {
+        "type": "paragraph",
+        "body": "Ít căn mỗi tầng có thể giảm số cửa cùng mở ra hành lang, nhưng thời gian chờ thang còn phụ thuộc số thang phục vụ thật, tải trọng, phân vùng và cách vận hành. Khi xem mặt bằng cần đánh dấu thang khách, thang hàng, thang phục vụ thương mại và các tuyến đi riêng. Không lấy tổng thang của cả tổ hợp chia tổng căn để dự báo số phút chờ.",
+        "id": "comparison-20261206-13"
+      },
+      {
+        "type": "paragraph",
+        "body": "Văn Phú công bố Vlasta Premier có 11 căn trên một mặt bằng tầng. Đây là dữ kiện để so hình thức tổ chức tầng với khoảng 4–6 căn của Palm River, chưa chứng minh căn nào yên tĩnh hơn. Lõi thang, chiều dài hành lang, vị trí phòng rác, khoảng cách cửa đối diện và cách âm cửa chính cần được kiểm tra tại mã căn hoặc trên bản vẽ phù hợp.",
+        "id": "comparison-20261206-14"
+      },
+      {
+        "type": "source",
+        "title": "Văn Phú: công bố quy mô tầng Vlasta Premier – Phú Thuận ngày 11/05/2026",
+        "url": "https://vlastapremier.vanphu.vn/phuthuan/danh-sach-dai-ly-phan-phoi-vlastapremier-phuthuan",
+        "id": "comparison-20261206-15"
+      },
+      {
+        "type": "heading",
+        "title": "3. Vị trí và mặt bằng: kiểm tra hành trình trước khi trả thêm cho tầm nhìn",
+        "id": "comparison-20261206-16"
+      },
+      {
+        "type": "paragraph",
+        "body": "Savills xác định Palm River trên đường Song Hành, Nam Rạch Chiếc, phường Bình Trưng. Vị trí trong một khu đô thị rộng hơn cần được đánh giá theo cổng, đường tiếp cận và tiện ích đã sử dụng được. Bài không lấy vị trí ga hoặc số phút di chuyển từ một trang quảng bá làm kết quả khảo sát. Người mua nên đo từ chỗ đỗ xe đến điểm đến cuối cùng, tính cả đoạn đi bộ, chờ xe và quay đầu.",
+        "id": "comparison-20261206-17"
+      },
+      {
+        "type": "paragraph",
+        "body": "Với Vlasta Premier, bài công bố của Văn Phú xác định trục Đào Trí giao với khu vực Nguyễn Văn Linh. Hộ gia đình có lịch sinh hoạt tập trung tại khu Nam nên chạy thử tuyến tới nơi làm việc và trường học vào giờ sử dụng thực tế. Các tuyến cầu hoặc metro trong quy hoạch chỉ đưa vào kịch bản tương lai khi có căn cứ về giai đoạn triển khai; không dùng chúng như hạ tầng đang vận hành để so thời gian đi lại.",
+        "id": "comparison-20261206-18"
+      },
+      {
+        "type": "paragraph",
+        "body": "Tầm nhìn sông cần được kiểm tra từ vị trí ngồi trong phòng khách và phòng ngủ ở đúng tầng. Phối cảnh có thể cho thấy cách sắp xếp các khối nhà, nhưng không xác nhận quyền nhìn vĩnh viễn, ranh sử dụng công viên hoặc tình trạng các lô đất đối diện. Nếu căn hướng sông có giá cao hơn, cần biết phần chênh đó mua thêm bao nhiêu diện tích kính, góc nhìn và chất lượng riêng tư thực tế.",
+        "id": "comparison-20261206-19"
+      },
+      {
+        "type": "paragraph",
+        "body": "Một phép so công năng hữu ích là đặt cùng kích thước giường, bàn ăn, tủ và bàn làm việc lên hai bản vẽ có cùng diện tích thông thủy. Kiểm tra khoảng mở cửa, vị trí máy giặt, lối đi khi kéo ghế và chỗ đặt dàn nóng. Căn có thêm mặt thoáng có thể nhận thêm nắng; cần đọc chất lượng kính, che nắng và phương án điều hòa cùng hướng nhà. Không coi mọi mét vuông ban công và hành lang là tương đương với không gian sinh hoạt.",
+        "id": "comparison-20261206-20"
+      },
+      {
+        "type": "heading",
+        "title": "4. Bàn giao và pháp lý: giữ phạm vi đến đúng sản phẩm",
+        "id": "comparison-20261206-21"
+      },
+      {
+        "type": "image",
+        "src": "/assets/vlasta-premier/media/vlasta-media-02-f4972082d3.jpg",
+        "alt": "Phối cảnh tổng thể hai tháp và khối đế Vlasta Premier Phú Thuận trên trục Đào Trí",
+        "caption": "Vlasta Premier – Phú Thuận: phối cảnh tổng thể hai tháp và khối đế từ kho ảnh dự án Realness.vn. Hình minh họa kiến trúc và bối cảnh, không phải ảnh nghiệm thu hay bằng chứng bàn giao căn hộ.",
+        "url": "https://staging.realness.vn/assets/vlasta-premier/media/vlasta-media-02-f4972082d3.jpg",
+        "cleanUrl": "/assets/vlasta-premier/media/vlasta-media-02-f4972082d3.jpg",
+        "id": "comparison-20261206-22"
+      },
+      {
+        "type": "paragraph",
+        "body": "Bài chưa có hai bộ phụ lục bàn giao theo mã căn để xếp hạng chất lượng hoàn thiện. Thông số chiều cao trần, tên thương hiệu thiết bị hay ảnh nhà mẫu chỉ là bước nhận diện ban đầu. Danh mục cần được đối chiếu theo từng phòng: sàn, trần, cửa, kính, bếp, điều hòa, thiết bị vệ sinh, điện nước, điều kiện thay thế và bảo hành. Nếu một dự án có nhiều gói, chỉ dùng đúng gói đi cùng báo giá.",
+        "id": "comparison-20261206-23"
+      },
+      {
+        "type": "paragraph",
+        "body": "Khoản tiền trước khi vào ở gồm cả phần chưa nằm trong giá mua: nội thất rời, thiết bị còn thiếu, thiết kế, vận chuyển và thời gian hoàn thiện. Với mục tiêu cho thuê, cần chọn tiêu chuẩn nội thất theo nhóm khách đã khảo sát thay vì cộng một ngân sách trang trí giống nhau cho mọi căn. Phí quản lý, quyền sử dụng chỗ đỗ xe và điều kiện đưa tài sản vào khai thác cũng cần được xác nhận riêng.",
+        "id": "comparison-20261206-24"
+      },
+      {
+        "type": "paragraph",
+        "body": "Báo cáo Văn Phú nêu dự án hoàn thành phần móng và đủ điều kiện bán hàng tháng 4/2026 theo thông tin doanh nghiệp. Bài chưa xem văn bản xác nhận kèm danh mục căn nên chỉ ghi nhận công bố này, không suy rộng thành xác nhận pháp lý cho toàn bộ 738 sản phẩm hoặc mọi hình thức giao dịch tại thời điểm 06/12/2026.",
+        "id": "comparison-20261206-25"
+      },
+      {
+        "type": "paragraph",
+        "body": "Với Palm River, hồ sơ phải thuộc đúng phân khu, pháp nhân và chức năng sản phẩm. Thông tin giao nhà hoặc cấp giấy chứng nhận tại một phân khu khác trong Palm City không chứng minh tình trạng của căn Palm River đang chọn. Với cả hai dự án, cần đối chiếu chủ thể ký, quyền sử dụng đất, quy hoạch, xây dựng, điều kiện giao dịch tương ứng và nghĩa vụ bảo đảm được đề xuất trong hợp đồng. Đây là danh mục thẩm định; bài chưa kết luận hồ sơ của căn cụ thể đã đầy đủ.",
+        "id": "comparison-20261206-26"
+      },
+      {
+        "type": "heading",
+        "title": "5. Lợi suất: giá vốn cao hơn cần tiền thuê tăng bao nhiêu?",
+        "id": "comparison-20261206-27"
+      },
+      {
+        "type": "paragraph",
+        "body": "Chưa có mẫu giá giao dịch và hợp đồng thuê thực nhận đủ so ngang tại hai dự án, nên bài không công bố lợi suất hiện hành. Bảng dưới đây là hai tài sản giả định A và B do tác giả đặt để kiểm tra độ nhạy; chúng không đại diện cho Palm River hoặc Vlasta Premier. Tổng vốn quy ước gồm mua và chuẩn bị nội thất; chưa mô phỏng lịch nộp tiền, vốn vay, thuế, tăng giá hay chi phí bán.",
+        "id": "comparison-20261206-28"
+      },
+      {
+        "type": "table",
+        "title": "Mô hình một năm vận hành ổn định; toàn bộ đầu vào là giả định",
+        "rows": [
+          [
+            "Đầu vào / kết quả",
+            "Tài sản giả định A",
+            "Tài sản giả định B"
+          ],
+          [
+            "Tổng vốn mua và chuẩn bị khai thác",
+            "6 tỷ đồng",
+            "7,2 tỷ đồng"
+          ],
+          [
+            "Tiền thuê khi có khách",
+            "20 triệu đồng/tháng",
+            "20 triệu đồng/tháng"
+          ],
+          [
+            "Số tháng có khách",
+            "11 tháng/năm",
+            "11 tháng/năm"
+          ],
+          [
+            "Chi phí chủ nhà chịu trong năm",
+            "30 triệu đồng",
+            "30 triệu đồng"
+          ],
+          [
+            "Thu nhập sau chi phí mô hình, trước thuế và lãi vay",
+            "20 × 11 − 30 = 190 triệu đồng",
+            "20 × 11 − 30 = 190 triệu đồng"
+          ],
+          [
+            "Tỷ suất trên tổng vốn",
+            "3,17%/năm, làm tròn",
+            "2,64%/năm, làm tròn"
+          ]
+        ],
+        "id": "comparison-20261206-29"
+      },
+      {
+        "type": "paragraph",
+        "body": "Công thức là tiền thuê tháng nhân số tháng có khách, trừ chi phí năm, rồi chia tổng vốn. Khoản 30 triệu đồng giả định gồm bảo trì thiết bị, phí chủ nhà chịu và tìm khách; không phải biểu phí hai dự án. Chi phí đầu tư nội thất đã nằm trong tổng vốn nên không trừ toàn bộ khoản mua nội thất lần nữa vào thu nhập năm. Khi sử dụng vốn vay cần lập thêm lịch trả gốc và lãi theo hồ sơ riêng.",
+        "id": "comparison-20261206-30"
+      },
+      {
+        "type": "paragraph",
+        "body": "Để tài sản B có cùng tỷ suất chưa làm tròn với A, thu nhập sau chi phí phải đạt 228 triệu đồng/năm. Giữ 11 tháng có khách và chi phí 30 triệu đồng, tiền thuê cần đạt (228 + 30) / 11, tức khoảng 23,45 triệu đồng/tháng, cao hơn mức 20 triệu khoảng 17,3%. Đây là ngưỡng cần đem đi khảo sát; mô hình chưa chứng minh thị trường có thể trả mức thuê đó.",
+        "id": "comparison-20261206-31"
+      },
+      {
+        "type": "paragraph",
+        "body": "Nếu chỉ có khách 10 tháng, thu nhập sau chi phí còn 170 triệu đồng/năm; tỷ suất tương ứng khoảng 2,83% và 2,36%. Nếu căn chưa thể khai thác, phải đưa thời gian chờ và các chi phí phát sinh vào dòng tiền từ cùng mốc bắt đầu. Tỷ suất một năm ổn định trong bảng chưa mô tả hiệu quả toàn bộ thời gian nắm giữ, cũng không phải tỷ suất hoàn vốn nội bộ.",
+        "id": "comparison-20261206-32"
+      },
+      {
+        "type": "paragraph",
+        "body": "Với hai dự án, hồ sơ thuê cần có ngày giao dịch, diện tích thông thủy, tầng, hướng, gói nội thất, thời hạn và khoản chủ nhà thực thu. Giá chào trên tin đăng có thể khác giá đã ký. Tài sản đối chứng thuộc khu đang vận hành chỉ dùng sau khi điều chỉnh khác biệt về chất lượng, vị trí và thời điểm bàn giao; không chuyển nguyên tiền thuê của một khu lân cận sang căn chưa nhận nhà.",
+        "id": "comparison-20261206-33"
+      },
+      {
+        "type": "heading",
+        "title": "6. Điều kiện lựa chọn theo nhu cầu ở và khai thác",
+        "id": "comparison-20261206-34"
+      },
+      {
+        "type": "paragraph",
+        "body": "Nếu ưu tiên số căn dùng chung tầng thấp, Palm River tạo một điểm bắt đầu khảo sát từ thông số công bố 4–6 căn. Người mua cần kiểm tra lợi thế đó có hiện diện ở đúng tháp và đúng tầng đang được báo giá hay không, rồi đối chiếu đường đi, công năng và ngân sách hoàn thiện. Quy mô toàn khu lớn hơn không tự bảo đảm mọi tiện ích sẵn sàng hoặc thuộc quyền sử dụng riêng của phân khu.",
+        "id": "comparison-20261206-35"
+      },
+      {
+        "type": "paragraph",
+        "body": "Nếu lịch sinh hoạt gắn với khu Nam, Vlasta Premier đáng được đưa vào cùng một chuyến khảo sát tuyến Đào Trí và Nguyễn Văn Linh. Hai tháp trên một khu đất gọn hơn đòi hỏi đọc kỹ phân luồng khối thương mại và cư dân, thay vì chỉ so số lượng tiện ích. Khoản chênh giá cho vị trí hoặc tầm nhìn chỉ có ý nghĩa khi người mua sử dụng được lợi thế đó hoặc có chứng cứ nhóm khách thuê sẽ trả thêm.",
+        "id": "comparison-20261206-36"
+      },
+      {
+        "type": "paragraph",
+        "body": "Trước khi chọn, nên đặt ba điều kiện bắt buộc: hồ sơ sản phẩm đủ để thẩm định giao dịch, nguồn tiền đáp ứng từng kỳ và mặt bằng phù hợp nhu cầu. Sau đó mới chấm vị trí, vận hành và khả năng cho thuê. Với nguồn đã đọc, bài chưa có cơ sở xác nhận dự án nào có giá rẻ hơn, pháp lý tốt hơn toàn diện hoặc lợi suất cao hơn; kết luận lựa chọn phải đi đến căn, tổng vốn và ngày có thể khai thác.",
+        "id": "comparison-20261206-37"
+      }
+    ],
+    "faq": [
+      {
+        "question": "4–6 căn mỗi tầng có bảo đảm chờ thang ít hơn 11 căn không?",
+        "answer": "Chưa đủ cơ sở. Cần biết số thang thực phục vụ, tải trọng, phân vùng và vận hành ở đúng tháp, tầng; số căn chỉ là một đầu vào."
+      },
+      {
+        "question": "Có thể dùng 26% và 47% để xếp hạng độ thoáng không?",
+        "answer": "Chưa nên. Một số là tỷ lệ Savills giới thiệu, số còn lại là tỷ số tác giả tính từ diện tích trong báo cáo Văn Phú. Bài chưa xác nhận cùng định nghĩa quy hoạch."
+      },
+      {
+        "question": "Tỷ suất 3,17% và 2,64% có phải mức thuê của hai dự án?",
+        "answer": "Không. Hai kết quả thuộc mô hình giả định tổng vốn 6 và 7,2 tỷ đồng, tiền thuê 20 triệu đồng/tháng, 11 tháng có khách và chi phí 30 triệu đồng/năm."
+      },
+      {
+        "question": "Cần kiểm tra gì trước khi trả thêm cho căn hướng sông?",
+        "answer": "Kiểm tra tầm nhìn ở đúng tầng, quy hoạch xung quanh, diện tích sử dụng, gói bàn giao và tổng vốn. Nếu mua cho thuê, cần bằng chứng giao dịch cho khoản tiền thuê tăng thêm."
+      }
+    ]
+  },
+  {
+    "id": "staging-finance-20261206-tra-bot-goc",
+    "slug": "tra-bot-goc-hay-giu-du-phong-the-prive-vlasta-premier-20261206",
+    "legacySlugs": [],
+    "title": "Trả bớt gốc hay giữ quỹ dự phòng? Bài toán The Privé và Vlasta Premier",
+    "summary": "Trả trước 300 triệu đồng có thể giảm lãi, nhưng cũng khiến quỹ tiền mặt từ 500 triệu còn 194 triệu đồng. Mô hình dư nợ 3 tỷ đồng cho thấy cần kiểm tra thanh khoản cùng lịch trả nợ sau điều chỉnh.",
+    "topic": "finance",
+    "contentType": "analysis",
+    "status": "staging",
+    "workflow_status": "staging",
+    "originalUrl": "https://staging.realness.vn/phan-tich/tra-bot-goc-hay-giu-du-phong-the-prive-vlasta-premier-20261206/",
+    "sourceName": "Hoàng Bách",
+    "authorName": "Hoàng Bách",
+    "authorId": "hoang-bach",
+    "readingTime": "9 phút",
+    "sourceRefs": [
+      "https://realness.vn/du-an/the-prive/",
+      "https://realness.vn/du-an/vlasta-premier/",
+      "https://techcombank.com/khach-hang-ca-nhan/vay/vay-mua-nha/vay-mua-nha-du-an-truc-tiep-tu-chu-dau-tu"
+    ],
+    "publishedAt": "06/12/2026",
+    "modifiedAt": "06/12/2026",
+    "relatedEntityIds": [
+      "the-prive",
+      "vlasta-premier"
+    ],
+    "parentProjectSlug": "the-prive",
+    "parentProjectName": "The Privé & Vlasta Premier",
+    "disclosure": "Số liệu là giả định mô phỏng; ảnh chính sách chưa xác minh hiệu lực với căn hộ cụ thể.",
+    "canonical": true,
+    "heroImage": "/assets/the-prive/gia-ban-chinh-sach.jpg",
+    "heroImageUrl": "https://staging.realness.vn/assets/the-prive/gia-ban-chinh-sach.jpg",
+    "secondaryImageUrl": "https://staging.realness.vn/assets/vlasta-premier/media/vlasta-5-chinh-sach-ban-hang.jpg",
+    "images": [
+      {
+        "src": "/assets/the-prive/gia-ban-chinh-sach.jpg",
+        "alt": "Bảng giá và chính sách thanh toán The Privé trong kho dự án",
+        "caption": "Tư liệu The Privé ghi vay 70%, hỗ trợ lãi 0% trong 24 tháng và ân hạn gốc 5 năm. Chưa xác minh hiệu lực cho căn hộ cụ thể; ảnh không quy định phí trả trước một phần.",
+        "url": "https://staging.realness.vn/assets/the-prive/gia-ban-chinh-sach.jpg",
+        "aspectRatio": "16:9",
+        "cleanUrl": "/assets/the-prive/gia-ban-chinh-sach.jpg"
+      },
+      {
+        "src": "/assets/vlasta-premier/media/vlasta-5-chinh-sach-ban-hang.jpg",
+        "alt": "Bảng giá và chính sách hỗ trợ vay Vlasta Premier trong kho dự án",
+        "caption": "Tư liệu Vlasta Premier ghi vay 65%, hỗ trợ lãi 0% đến 31/12/2028 và ân hạn gốc 3–5 năm. Cần đối chiếu văn bản được ký; ảnh không xác định lịch trả nợ sau trả trước.",
+        "url": "https://staging.realness.vn/assets/vlasta-premier/media/vlasta-5-chinh-sach-ban-hang.jpg",
+        "aspectRatio": "16:9",
+        "cleanUrl": "/assets/vlasta-premier/media/vlasta-5-chinh-sach-ban-hang.jpg"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "heading",
+        "id": "finance-20261206-01",
+        "title": "1. Khoản tiền nhàn rỗi phải đi qua hai phép thử"
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261206-02",
+        "body": "Một khoản thưởng 500 triệu đồng tạo cơ hội giảm dư nợ mua nhà. Tuy nhiên, trả 300 triệu đồng cho ngân hàng chưa chắc là mức phù hợp nếu gia đình còn nghĩa vụ thanh toán căn hộ, hoàn thiện nội thất và chi tiêu thiết yếu. Cần so đồng thời chi phí lãi giảm được và số tiền có thể sử dụng ngay sau giao dịch."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261206-03",
+        "body": "Tại The Privé, ảnh chính sách trong kho dự án ghi vay 70%, hỗ trợ lãi 0% trong 24 tháng và ân hạn gốc 5 năm. Ảnh Vlasta Premier ghi vay 65%, hỗ trợ lãi 0% đến 31/12/2028 và ân hạn gốc 3–5 năm. Đây là tư liệu giới thiệu, chưa đủ để xác định ưu đãi còn áp dụng cho căn hộ nào hoặc nghĩa vụ của người vay khi trả bớt gốc. Bài không coi các thông tin trên ảnh là cam kết tín dụng đang có hiệu lực."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261206-04",
+        "body": "Bài toán dưới đây đặt ở thời điểm người mua đã hết hỗ trợ và bắt đầu trả cả gốc lẫn lãi. Dư nợ 3 tỷ đồng là đầu vào minh họa dùng chung để thử ngân sách, không suy ra giá bán, diện tích hay hạn mức được duyệt tại hai dự án."
+      },
+      {
+        "type": "heading",
+        "id": "finance-20261206-05",
+        "title": "2. Cùng trả 300 triệu, hai lịch trả nợ cho kết quả khác nhau"
+      },
+      {
+        "type": "table",
+        "id": "finance-20261206-06",
+        "caption": "Bộ giả định tại thời điểm trả trước",
+        "headers": [
+          "Đầu vào",
+          "Giá trị",
+          "Phạm vi"
+        ],
+        "rows": [
+          [
+            "Dư nợ, số kỳ còn lại",
+            "3.000 triệu đồng; 180 tháng",
+            "Gốc đều, trả cuối tháng"
+          ],
+          [
+            "Lãi suất",
+            "10%/năm",
+            "Giữ cố định để so sánh; không phải lãi suất chào vay"
+          ],
+          [
+            "Tiền có thể sử dụng",
+            "500 triệu đồng",
+            "Đã tách tiền thanh toán dự án, thuế phí và nội thất đến hạn"
+          ],
+          [
+            "Trả trước; phí giả định",
+            "300 triệu đồng; 2% số trả trước",
+            "Phí 6 triệu, trả ngay bằng tiền mặt"
+          ],
+          [
+            "Chi thiết yếu ngoài khoản vay",
+            "25 triệu đồng/tháng",
+            "Không có khoản nợ khác trong mô hình"
+          ],
+          [
+            "Mức dự phòng tự chọn",
+            "6 lần chi thiết yếu và kỳ trả nợ đầu",
+            "Phép thử khi mất thu nhập; không phải chuẩn ngân hàng"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261206-07",
+        "body": "Mỗi tháng được quy ước bằng 1/12 năm. Trước khi trả thêm, gốc định kỳ bằng 3.000/180 = 16,67 triệu đồng; lãi kỳ đầu bằng 3.000 × 10%/12 = 25 triệu đồng. Tổng kỳ đầu là 41,67 triệu đồng. Số thực thu theo hợp đồng có thể khác do số ngày tính lãi, ngày ghi giảm dư nợ và quy tắc làm tròn."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261206-08",
+        "body": "Phương án A giả định ngân hàng đồng ý chia lại 2.700 triệu đồng dư nợ cho 180 kỳ còn lại. Phương án B giả định giữ mức gốc định kỳ ban đầu 16,67 triệu đồng và rút thời gian còn 162 tháng. Hai phương án là lịch mô phỏng cần được ngân hàng chấp thuận, không phải quyền lựa chọn tự động của người vay. Phương án B giữ số gốc mỗi tháng, không giữ tổng gốc cộng lãi cố định."
+      },
+      {
+        "type": "table",
+        "id": "finance-20261206-09",
+        "caption": "So sánh lịch gốc đều sau trả trước — đơn vị triệu đồng, trừ số tháng",
+        "headers": [
+          "Chỉ tiêu",
+          "Chưa trả thêm",
+          "A: chia lại 180 kỳ",
+          "B: giữ gốc định kỳ"
+        ],
+        "rows": [
+          [
+            "Dư nợ sau giao dịch",
+            "3.000",
+            "2.700",
+            "2.700"
+          ],
+          [
+            "Số tháng còn lại",
+            "180",
+            "180",
+            "162"
+          ],
+          [
+            "Gốc kỳ đầu",
+            "16,67",
+            "15,00",
+            "16,67"
+          ],
+          [
+            "Lãi kỳ đầu",
+            "25,00",
+            "22,50",
+            "22,50"
+          ],
+          [
+            "Tổng kỳ đầu",
+            "41,67",
+            "37,50",
+            "39,17"
+          ],
+          [
+            "Tổng lãi các kỳ còn lại",
+            "2.262,50",
+            "2.036,25",
+            "1.833,75"
+          ],
+          [
+            "Lãi giảm, trừ phí 6 triệu",
+            "—",
+            "220,25",
+            "422,75"
+          ],
+          [
+            "Tiền mặt còn lại",
+            "500",
+            "194",
+            "194"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261206-10",
+        "body": "Tổng lãi của lịch gốc đều được tính bằng dư nợ đầu kỳ × lãi suất tháng × (số kỳ + 1)/2. Con số 422,75 triệu đồng là chênh lệch danh nghĩa cộng dồn trong toàn bộ thời gian giả định; chưa chiết khấu về hiện tại, chưa tính lợi tức của tiền giữ lại và chưa phản ánh lãi suất thả nổi. Vì vậy, không thể coi đây là khoản lợi nhuận nhận ngay khi trả trước."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261206-11",
+        "body": "Ở phương án A, số trả kỳ đầu giảm 4,17 triệu đồng, gồm 1,67 triệu đồng gốc và 2,50 triệu đồng lãi. Chỉ phần lãi giảm là giảm chi phí vay. Gốc định kỳ giảm giúp nhẹ dòng tiền nhưng không phải khoản chi phí được xóa. Phương án B tiết kiệm lãi nhiều hơn trong mô hình vì dư nợ được trả hết sớm 18 tháng, đổi lại nghĩa vụ đầu kỳ cao hơn A."
+      },
+      {
+        "type": "image",
+        "id": "finance-20261206-12",
+        "src": "/assets/vlasta-premier/media/vlasta-5-chinh-sach-ban-hang.jpg",
+        "url": "https://staging.realness.vn/assets/vlasta-premier/media/vlasta-5-chinh-sach-ban-hang.jpg",
+        "alt": "Bảng giá và chính sách hỗ trợ vay Vlasta Premier trong kho dự án",
+        "caption": "Tư liệu Vlasta Premier ghi vay 65%, hỗ trợ lãi 0% đến 31/12/2028 và ân hạn gốc 3–5 năm. Cần đối chiếu văn bản được ký; ảnh không xác định lịch trả nợ sau trả trước."
+      },
+      {
+        "type": "heading",
+        "id": "finance-20261206-13",
+        "title": "3. Tiết kiệm lãi dài hạn có thể đi cùng thiếu tiền ngắn hạn"
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261206-14",
+        "body": "Sau khi trả trước 300 triệu đồng và phí 6 triệu đồng, gia đình còn 194 triệu đồng. Với phương án A, tổng chi kỳ đầu gồm sinh hoạt và trả nợ là 62,50 triệu đồng. Khoản tiền còn lại chỉ bằng 3,10 lần mức chi đó; chưa đạt mục tiêu dự phòng sáu tháng đã tự đặt ra."
+      },
+      {
+        "type": "table",
+        "id": "finance-20261206-15",
+        "caption": "Kiểm tra quỹ dự phòng theo 6 lần mức chi kỳ đầu — triệu đồng",
+        "headers": [
+          "Chỉ tiêu",
+          "Chưa trả thêm",
+          "Phương án A",
+          "Phương án B"
+        ],
+        "rows": [
+          [
+            "Chi thiết yếu + trả nợ kỳ đầu",
+            "66,67",
+            "62,50",
+            "64,17"
+          ],
+          [
+            "Quỹ mục tiêu, tính trước làm tròn",
+            "400,00",
+            "375,00",
+            "385,00"
+          ],
+          [
+            "Tiền mặt sau giao dịch",
+            "500,00",
+            "194,00",
+            "194,00"
+          ],
+          [
+            "Dư hoặc thiếu so với mục tiêu",
+            "Dư 100,00",
+            "Thiếu 181,00",
+            "Thiếu 191,00"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261206-16",
+        "body": "Đây là cách đặt quỹ thận trọng bằng sáu lần kỳ chi đầu, không phải tổng chính xác sáu kỳ trả nợ vì lãi giảm dần. Chưa đưa tiền thuê hay thưởng tương lai vào nguồn bù. Nếu khoản 500 triệu đồng còn phải dùng để trả đợt thanh toán dự án hoặc mua nội thất, cần trừ các khoản ấy trước khi tính khả năng trả bớt gốc."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261206-17",
+        "body": "Có thể giải ngược số trả trước tối đa theo phương án A. Gọi x là số triệu đồng trả thêm; tiền còn lại là 500 − 1,02x. Mức chi kỳ đầu là 25 + (3.000 − x) × (1/180 + 10%/12). Điều kiện giữ quỹ sáu lần mức chi là 500 − 1,02x ≥ 6 × [25 + (3.000 − x) × (1/180 + 10%/12)]. Kết quả x không vượt khoảng 106,76 triệu đồng, thay vì 300 triệu đồng. Mức này chỉ đúng với bộ giả định và lịch chia lại dư nợ đang xét."
+      },
+      {
+        "type": "heading",
+        "id": "finance-20261206-18",
+        "title": "4. Đọc điều khoản trả trước trước khi chuyển tiền"
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261206-19",
+        "body": "Theo trang vay mua nhà dự án của Techcombank, trả trước toàn bộ hoặc một phần và phí áp dụng tuân theo hợp đồng tín dụng. Trang cũng mô tả một cách xử lý là bù số gốc đã trả trước vào các kỳ tiếp theo, đồng thời cho phép khách hàng yêu cầu điều chỉnh lịch. Nguồn tham khảo: https://techcombank.com/khach-hang-ca-nhan/vay/vay-mua-nha/vay-mua-nha-du-an-truc-tiep-tu-chu-dau-tu"
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261206-20",
+        "body": "Cơ chế thực tế có thể khác hai lịch mô phỏng trong bảng. Cần lấy lịch trả nợ mới bằng văn bản, xác nhận ngày tiền được ghi giảm gốc và số phải trả từng kỳ. Tham chiếu Techcombank ở đây không xác nhận ngân hàng đang tài trợ The Privé hoặc Vlasta Premier."
+      },
+      {
+        "type": "table",
+        "id": "finance-20261206-21",
+        "caption": "Những thông tin cần chốt với bên cho vay",
+        "headers": [
+          "Nội dung",
+          "Câu hỏi phải có đáp án"
+        ],
+        "rows": [
+          [
+            "Phí",
+            "Tỷ lệ tính trên số gốc trả trước hay cơ sở khác? Có mức tối thiểu và ngày đổi bậc phí không?"
+          ],
+          [
+            "Ưu đãi",
+            "Trả trước có làm thay đổi hỗ trợ lãi hoặc phát sinh hoàn trả ưu đãi không?"
+          ],
+          [
+            "Lịch mới",
+            "Giảm gốc định kỳ, rút kỳ hạn hay bù vào kỳ gốc sắp tới? Khi nào bắt đầu thu gốc trở lại?"
+          ],
+          [
+            "Nguồn tiền",
+            "Quỹ sau trả trước còn đủ cho lịch HĐMB, chi thiết yếu và các khoản đến hạn riêng không?"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261206-22",
+        "body": "Nếu người mua đang được hỗ trợ toàn bộ lãi hợp lệ, phần lãi tự trả có thể bằng không trong giai đoạn đó. Trả sớm vì muốn tiết kiệm lãi cần tính lại theo phần chi phí thực sự do mình chịu, thời điểm hết hỗ trợ và phí phát sinh. Ảnh quảng bá 0% không cung cấp đủ dữ liệu cho phép tính này; phải dùng điều khoản của căn hộ và khoản vay đã ký."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261206-23",
+        "body": "Với trường hợp minh họa, trả trước 300 triệu đồng không đáp ứng mục tiêu quỹ dự phòng sáu tháng dù giảm tổng lãi. Hướng xử lý là giảm số trả trước hoặc chờ tích lũy thêm tiền, rồi yêu cầu ngân hàng tính lại lịch. Thứ tự quyết định bắt đầu từ các khoản phải thanh toán và mức tiền cần giữ, sau đó mới chọn cách giảm dư nợ."
+      },
+      {
+        "type": "heading",
+        "id": "finance-20261206-24",
+        "title": "Câu hỏi thường gặp"
+      },
+      {
+        "type": "subheading",
+        "id": "finance-20261206-25",
+        "title": "Trả trước 300 triệu đồng có tự động rút ngắn kỳ hạn không?"
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261206-26",
+        "body": "Không thể suy ra điều đó. Hai lịch trong bài là giả định; cần xác nhận cách phân bổ khoản trả trước và lịch mới với ngân hàng."
+      },
+      {
+        "type": "subheading",
+        "id": "finance-20261206-27",
+        "title": "Mức phí 2% và lãi suất 10% có phải điều kiện của hai dự án?"
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261206-28",
+        "body": "Không. Đây là đầu vào mô phỏng, không phải báo giá hoặc điều kiện tín dụng đã được phê duyệt cho The Privé hay Vlasta Premier."
+      },
+      {
+        "type": "subheading",
+        "id": "finance-20261206-29",
+        "title": "Vì sao mô hình chỉ cho trả trước khoảng 106,76 triệu đồng?"
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261206-30",
+        "body": "Đó là mức tối đa theo phương án chia lại 180 kỳ, phí 2%, tiền mặt 500 triệu và mục tiêu giữ sáu lần mức chi kỳ đầu. Thay đầu vào hoặc lịch trả nợ sẽ thay kết quả."
+      },
+      {
+        "type": "heading",
+        "id": "finance-20261206-31",
+        "title": "Nguồn và phạm vi tính toán"
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261206-32",
+        "body": "Đối chiếu ngày 06/12/2026: hai ảnh chính sách có sẵn trong kho Realness.vn và trang sản phẩm chính thức Techcombank được dẫn ở trên. Ảnh là tư liệu giới thiệu chưa xác minh hiệu lực. Mọi số tiền vay, tiền dự phòng, chi sinh hoạt, lãi suất, phí và lịch điều chỉnh trong bảng là giả định phân tích. Mô hình không định giá căn hộ, không xác nhận hạn mức hoặc ưu đãi hiện hành; chưa tính lợi tức giữ tiền, lạm phát, chi phí khác và thay đổi lãi suất."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Trả trước 300 triệu đồng có tự động rút ngắn kỳ hạn không?",
+        "answer": "Không thể suy ra điều đó. Hai lịch trong bài là giả định; cần xác nhận cách phân bổ khoản trả trước và lịch mới với ngân hàng."
+      },
+      {
+        "question": "Mức phí 2% và lãi suất 10% có phải điều kiện của hai dự án?",
+        "answer": "Không. Đây là đầu vào mô phỏng, không phải báo giá hoặc điều kiện tín dụng đã được phê duyệt cho The Privé hay Vlasta Premier."
+      },
+      {
+        "question": "Vì sao mô hình chỉ cho trả trước khoảng 106,76 triệu đồng?",
+        "answer": "Đó là mức tối đa theo phương án chia lại 180 kỳ, phí 2%, tiền mặt 500 triệu và mục tiêu giữ sáu lần mức chi kỳ đầu. Thay đầu vào hoặc lịch trả nợ sẽ thay kết quả."
+      }
+    ]
+  },
+  {
+    "id": "staging-macro-20261206-palm-river-metro-23h",
+    "slug": "palm-river-metro-so-1-23h-ket-noi-cu-tru-va-von-ngoai-20261206",
+    "legacySlugs": [],
+    "title": "Metro số 1 chạy đến 23h: Palm River cần gì để chuyển kết nối vùng thành lợi ích cư trú?",
+    "summary": "Biểu đồ tàu mới từ 02/12/2026 mở rộng thời gian phục vụ cuối tuần. Với Palm River, lợi ích còn phụ thuộc hành trình đến ga và phương tiện chiều về. Lịch sử Keppel tại Palm City cũng cần cập nhật theo giao dịch thoái vốn đã công bố khi đánh giá dòng vốn ngoại.",
+    "topic": "macro",
+    "contentType": "analysis",
+    "status": "staging",
+    "workflow_status": "staging",
+    "originalUrl": "https://staging.realness.vn/phan-tich/palm-river-metro-so-1-23h-ket-noi-cu-tru-va-von-ngoai-20261206/",
+    "sourceName": "Lan Khuê",
+    "authorName": "Lan Khuê",
+    "authorId": "lan-khue",
+    "readingTime": "8 phút đọc",
+    "sourceRefs": [
+      "https://tphcm.baochinhphu.vn/metro-so-1-keo-dai-thoi-gian-hoat-dong-den-23h-vao-cuoi-tuan-101261201214943929.htm",
+      "https://vov.gov.vn/metro-so-1-tphcm-tang-luot-tau-chay-den-23h-tu-thu-sau-den-chu-nhat-dtnew-1176885",
+      "https://www.keppel.com/media/keppel-unlocks-s1414-million-from-divestment-of-palm-city-in-vietnam/",
+      "https://realness.vn/du-an/palm-river/"
+    ],
+    "publishedAt": "06/12/2026",
+    "modifiedAt": "06/12/2026",
+    "relatedEntityIds": [
+      "palm-river"
+    ],
+    "parentProjectSlug": "palm-river",
+    "parentProjectName": "Palm River",
+    "disclosure": "",
+    "canonical": true,
+    "heroImage": "/assets/palm-river/document/palm-river-connectivity-map.jpg",
+    "heroImageUrl": "https://staging.realness.vn/assets/palm-river/document/palm-river-connectivity-map.jpg",
+    "secondaryImageUrl": "https://staging.realness.vn/assets/palm-river/sales/palm-river-master-aerial-super-hd.jpg",
+    "images": [
+      {
+        "src": "/assets/palm-river/document/palm-river-connectivity-map.jpg",
+        "alt": "Sơ đồ Palm City, các trục giao thông phía đông và định hướng đường sắt trong kho Palm River",
+        "caption": "Sơ đồ kết nối vùng trong kho tư liệu Palm River. Thời gian di chuyển và một số công trình trên hình thuộc thông tin giới thiệu, gồm cả định hướng tương lai; không dùng hình để xác nhận lối đi bộ tới ga hoặc tình trạng vận hành từng tuyến.",
+        "url": "https://staging.realness.vn/assets/palm-river/document/palm-river-connectivity-map.jpg",
+        "aspectRatio": "16:9",
+        "cleanUrl": "/assets/palm-river/document/palm-river-connectivity-map.jpg"
+      },
+      {
+        "src": "/assets/palm-river/sales/palm-river-master-aerial-super-hd.jpg",
+        "alt": "Phối cảnh tổng thể Palm River ven mặt nước và các khu vực quy hoạch lân cận",
+        "caption": "Phối cảnh tổng thể Palm River lấy từ kho ảnh dự án. Các khối công trình mờ và khu thể thao phía xa là minh họa định hướng, chưa xác nhận hoàn thành; hình không thể hiện một lối kết nối metro đã nghiệm thu.",
+        "url": "https://staging.realness.vn/assets/palm-river/sales/palm-river-master-aerial-super-hd.jpg",
+        "aspectRatio": "16:9",
+        "cleanUrl": "/assets/palm-river/sales/palm-river-master-aerial-super-hd.jpg"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "heading",
+        "title": "1. Thay đổi đã áp dụng: lịch tàu mở rộng vào cuối tuần",
+        "id": "macro-20261206-01"
+      },
+      {
+        "type": "paragraph",
+        "body": "Theo Báo Điện tử Chính phủ ngày 02/12/2026, metro số 1 áp dụng biểu đồ mới từ cùng ngày. Riêng 10 tháng đầu năm, tuyến phục vụ hơn 20,2 triệu lượt khách, tăng khoảng 21% so với cùng kỳ. Hơn 3,12 triệu lượt sử dụng vé tháng, chiếm 15,43% sản lượng. Đây là lượt đi lại trên toàn tuyến, chưa xác định lượng người cư trú hoặc thuê nhà tại Palm River.",
+        "id": "macro-20261206-02"
+      },
+      {
+        "type": "paragraph",
+        "body": "Nguồn: Báo Điện tử Chính phủ, 02/12/2026. https://tphcm.baochinhphu.vn/metro-so-1-keo-dai-thoi-gian-hoat-dong-den-23h-vao-cuoi-tuan-101261201214943929.htm",
+        "id": "macro-20261206-03"
+      },
+      {
+        "type": "paragraph",
+        "body": "VOV dẫn thông tin đơn vị vận hành về số lượt tàu và khung giờ mới như sau:",
+        "id": "macro-20261206-04"
+      },
+      {
+        "type": "table",
+        "title": "Biểu đồ metro số 1 áp dụng từ 02/12/2026",
+        "columns": [
+          "Ngày phục vụ",
+          "Khung giờ",
+          "Lượt tàu/ngày"
+        ],
+        "rows": [
+          [
+            "Thứ Hai–thứ Năm",
+            "5h–22h",
+            "246"
+          ],
+          [
+            "Thứ Sáu",
+            "5h–23h",
+            "254"
+          ],
+          [
+            "Thứ Bảy, Chủ nhật",
+            "5h–23h",
+            "250"
+          ],
+          [
+            "24/12 và 31/12/2026",
+            "5h–23h",
+            "264"
+          ]
+        ],
+        "id": "macro-20261206-05"
+      },
+      {
+        "type": "paragraph",
+        "body": "Nguồn: VOV, thông tin biểu đồ chạy tàu áp dụng từ 02/12/2026. https://vov.gov.vn/metro-so-1-tphcm-tang-luot-tau-chay-den-23h-tu-thu-sau-den-chu-nhat-dtnew-1176885",
+        "id": "macro-20261206-06"
+      },
+      {
+        "type": "paragraph",
+        "body": "Thay đổi khung giờ có ý nghĩa khác nhau theo lịch sinh hoạt. Người làm việc muộn hoặc tham gia hoạt động buổi tối có thêm lựa chọn trên tuyến đường sắt. Để trở thành lựa chọn thường xuyên, phương án đi lại phải khép kín từ nhà đến điểm đến và trở lại nhà. Một dịch vụ trung chuyển kết thúc sớm có thể làm mất lợi ích của việc tàu chạy muộn hơn.",
+        "id": "macro-20261206-07"
+      },
+      {
+        "type": "heading",
+        "title": "2. Palm River: đánh giá chặng tiếp cận trước khi định giá kết nối",
+        "id": "macro-20261206-08"
+      },
+      {
+        "type": "paragraph",
+        "body": "Sơ đồ Palm River thể hiện tương quan Palm City với An Phú, Mai Chí Thọ và các hướng kết nối phía đông. Đây là tài liệu định vị vùng. Hình chưa cung cấp hồ sơ lối đi bộ, điểm đón xe hoặc hành trình có thể sử dụng từ từng cổng dự án tới cửa ga. Bài chưa có khảo sát để khẳng định một ga cụ thể là phương án gần nhất hoặc thuận tiện nhất.",
+        "id": "macro-20261206-09"
+      },
+      {
+        "type": "paragraph",
+        "body": "Tổng thời gian chuyến đi gồm chặng tiếp cận ga, chờ và chuyển phương tiện, thời gian trên tàu, rồi chặng cuối tới nơi làm việc. Người mua cần so sánh toàn bộ hành trình theo cùng khung giờ. Đường tiếp cận dễ ùn tắc, đoạn sang đường khó đi hoặc nơi gửi xe hạn chế có thể làm kết quả khác đáng kể so với một con số thời gian trên bản đồ giới thiệu.",
+        "id": "macro-20261206-10"
+      },
+      {
+        "type": "paragraph",
+        "body": "Chiều về cần kiểm tra độc lập. Điểm đón xe có thể đổi theo hướng lưu thông; một đoạn thuận tiện ban ngày chưa chắc phù hợp khi trời mưa hoặc về muộn. Hộ gia đình có trẻ nhỏ, người cao tuổi hoặc cần mang theo đồ đạc cũng có tiêu chí tiếp cận khác người đi làm một mình. Khả năng sử dụng đều đặn phụ thuộc các điều kiện đó.",
+        "id": "macro-20261206-11"
+      },
+      {
+        "type": "paragraph",
+        "body": "Báo Điện tử Chính phủ ghi nhận toàn tuyến có 68 tuyến xe buýt kết nối trực tiếp với 14 ga và 11 bãi giữ xe. Các số liệu mạng lưới này chưa xác nhận có chuyến phù hợp ngay cổng Palm River. Cần đối chiếu đúng tuyến, điểm dừng, chiều đi và thời gian phục vụ trước khi đưa vào phương án cư trú.",
+        "id": "macro-20261206-12"
+      },
+      {
+        "type": "paragraph",
+        "body": "Nguồn: Báo Điện tử Chính phủ, 02/12/2026. https://tphcm.baochinhphu.vn/metro-so-1-keo-dai-thoi-gian-hoat-dong-den-23h-vao-cuoi-tuan-101261201214943929.htm",
+        "id": "macro-20261206-13"
+      },
+      {
+        "type": "heading",
+        "title": "3. Quy hoạch tổng thể và bằng chứng vận hành phục vụ hai câu hỏi khác nhau",
+        "id": "macro-20261206-14"
+      },
+      {
+        "type": "paragraph",
+        "body": "Phối cảnh giúp hình dung tổ chức khối nhà, không gian ven nước và tương quan với đô thị xung quanh. Để đánh giá khả năng dùng giao thông công cộng, cần thêm mặt bằng cổng ra vào, đường nội bộ, lối đi bộ và vị trí đón trả khách. Một góc nhìn tổng thể đẹp chưa trả lời các câu hỏi về cao độ, hàng rào, quyền tiếp cận hoặc thời điểm hoàn thành từng đường nối.",
+        "id": "macro-20261206-15"
+      },
+      {
+        "type": "paragraph",
+        "body": "Khi đối chiếu hồ sơ bán hàng, nên yêu cầu thể hiện rõ hạng mục nằm trong phạm vi dự án và hạng mục phụ thuộc đơn vị bên ngoài. Nếu việc tới ga dựa vào một đường kết nối chưa đưa vào sử dụng, lợi ích đó cần đặt trong kịch bản tương lai. Phương án sinh hoạt hiện tại phải có hành trình thay thế và chi phí tương ứng để so sánh.",
+        "id": "macro-20261206-16"
+      },
+      {
+        "type": "paragraph",
+        "body": "Trong đánh giá khả năng cho thuê, cần tách tiện ích giao thông khỏi nhu cầu thuê thực tế. Người thuê lựa chọn theo nơi làm việc, ngân sách và trải nghiệm từ cửa nhà tới điểm đến. Sản lượng hành khách metro tăng là tín hiệu cấp mạng lưới; bằng chứng tại dự án phải đến từ căn đã có người ở, hợp đồng thuê và thời gian tìm được khách của sản phẩm tương đồng.",
+        "id": "macro-20261206-17"
+      },
+      {
+        "type": "heading",
+        "title": "4. Dòng vốn ngoại tại Palm City cần đọc theo đúng thời điểm",
+        "id": "macro-20261206-18"
+      },
+      {
+        "type": "paragraph",
+        "body": "Keppel công bố đã bán toàn bộ 42% vốn tại South Rach Chiec City LLC, đơn vị phát triển Palm City, cho Gateway Thu Thiem. Giao dịch hoàn tất tháng 3/2025, tổng tiền thu về 2.612 tỷ đồng, gồm 1.702 tỷ đồng chuyển nhượng vốn và 910 tỷ đồng chuyển nhượng trái phiếu. Đây là thông tin lịch sử đã công bố, không phải vốn ngoại mới giải ngân trong tháng 12/2026.",
+        "id": "macro-20261206-19"
+      },
+      {
+        "type": "paragraph",
+        "body": "Nguồn: Keppel, công bố thoái vốn Palm City hoàn tất tháng 3/2025. https://www.keppel.com/media/keppel-unlocks-s1414-million-from-divestment-of-palm-city-in-vietnam/",
+        "id": "macro-20261206-20"
+      },
+      {
+        "type": "paragraph",
+        "body": "Với Palm River, lịch sử tham gia của một tập đoàn quốc tế cần được phân biệt với trách nhiệm của pháp nhân đang ký hợp đồng. Để đánh giá nguồn lực thực hiện, cần hồ sơ chủ đầu tư hiện hành, cơ cấu vốn và nghĩa vụ tài chính gắn với đúng sản phẩm. Bài chưa có đủ tài liệu để xác nhận toàn bộ cấu trúc sở hữu hiện tại hoặc trách nhiệm bảo đảm bàn giao.",
+        "id": "macro-20261206-21"
+      },
+      {
+        "type": "paragraph",
+        "body": "Giao dịch chuyển nhượng vốn cũng không tự động làm thay đổi chất lượng khai thác của một tuyến giao thông. Đánh giá dự án cần theo dõi song song năng lực thực hiện nhà ở và khả năng tiếp cận hạ tầng. Cả hai có thể ảnh hưởng quyết định cư trú, nhưng mỗi nhận định cần loại bằng chứng riêng thay vì cộng thành một nhãn lợi thế chung.",
+        "id": "macro-20261206-22"
+      },
+      {
+        "type": "heading",
+        "title": "5. Ba điều kiện để lợi ích đi lại trở thành dữ liệu định giá",
+        "id": "macro-20261206-23"
+      },
+      {
+        "type": "paragraph",
+        "body": "Thứ nhất, hành trình phải kiểm tra được trên thực địa, gồm cả giờ cao điểm và chiều về buổi tối. Thứ hai, điều kiện tiếp cận phải sử dụng được khi căn hộ có người ở, có xác nhận phạm vi và thời điểm bàn giao. Thứ ba, mức chênh giá cần được đối chiếu với giao dịch căn hộ có đặc tính và vị trí phục vụ tương đồng.",
+        "id": "macro-20261206-24"
+      },
+      {
+        "type": "paragraph",
+        "body": "Khi chưa có bộ dữ liệu đó, bài chưa quy đổi lịch tàu mới thành tỷ lệ tăng giá, tiền thuê hoặc số phút tiết kiệm tại Palm River. Mốc vận hành mới là cơ sở cập nhật phương án đi lại; giá trị tại căn hộ còn phụ thuộc mức độ sử dụng được, tổng chi phí và lựa chọn thay thế của hộ gia đình.",
+        "id": "macro-20261206-25"
+      },
+      {
+        "type": "heading",
+        "title": "Nguồn và phạm vi",
+        "id": "macro-20261206-26"
+      },
+      {
+        "type": "paragraph",
+        "body": "Đối chiếu ngày 06/12/2026 từ bản tin Chính phủ, thông tin VOV dẫn đơn vị vận hành, công bố Keppel và tư liệu dự án trên Realness. Hai ảnh đã xem trực quan và kiểm tra tệp gốc trong kho. Chưa đo hành trình, khảo sát người thuê hoặc xác minh cấu trúc sở hữu hiện hành. Các điều kiện đánh giá kết nối và cơ chế tác động là phân tích của tác giả.",
+        "id": "macro-20261206-27"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Lịch metro mới có đồng nghĩa Palm River đã có kết nối trực tiếp tới ga?",
+        "answer": "Không. Cần xác minh lối tiếp cận, phương tiện trung chuyển và hành trình thực tế từ dự án tới cửa ga."
+      },
+      {
+        "question": "Keppel còn nắm 42% tại đơn vị phát triển Palm City theo công bố được dẫn không?",
+        "answer": "Công bố xác nhận Keppel đã thoái toàn bộ phần vốn đó. Bài chưa xác minh đầy đủ cơ cấu sở hữu hiện hành của dự án."
+      },
+      {
+        "question": "Bài có dự báo mức tăng giá căn hộ sau khi đổi lịch tàu không?",
+        "answer": "Không. Chưa có dữ liệu hành trình và giao dịch tương đồng để lượng hóa mức tác động tại Palm River."
+      }
+    ]
+  },
+  {
     "id": "staging-comparison-20261205-happy-one-elite-green-skyline",
     "slug": "so-sanh-happy-one-elite-green-skyline-quy-mo-ban-giao-khai-thac-20261205",
     "legacySlugs": [],
