@@ -1,5 +1,911 @@
 [
   {
+    "id": "staging-comparison-20261207-tt-genesis-green-skyline",
+    "slug": "so-sanh-tt-genesis-green-skyline-cong-nang-ban-giao-chi-phi-cho-20261207",
+    "legacySlugs": [],
+    "title": "TT Genesis và Green Skyline: công năng, bàn giao và chi phí của thời gian chờ",
+    "summary": "TT Genesis được giới thiệu tại khu Nam; Green Skyline đã công bố bàn giao tại cửa ngõ Đông Bắc. Đối chiếu bảy tiêu chí và mô hình thu nhập trong 24 tháng để chọn theo nhu cầu sử dụng.",
+    "topic": "project",
+    "contentType": "analysis",
+    "status": "staging",
+    "workflow_status": "staging",
+    "originalUrl": "https://staging.realness.vn/phan-tich/so-sanh-tt-genesis-green-skyline-cong-nang-ban-giao-chi-phi-cho-20261207/",
+    "sourceName": "Việt Hoàng",
+    "authorName": "Việt Hoàng",
+    "authorId": "viet-hoang",
+    "readingTime": "11 phút đọc",
+    "publishedAt": "07/12/2026",
+    "modifiedAt": "07/12/2026",
+    "sourceRefs": [
+      "https://ttgenesis.vn/",
+      "https://ttcapital.vn/",
+      "https://tbsland.vn/products/green-skyline",
+      "https://green-skyline.net/tin-tuc/",
+      "https://realness.vn/du-an/ttgenesis2/",
+      "https://realness.vn/du-an/green-skyline/"
+    ],
+    "relatedEntityIds": [
+      "tt-genesis",
+      "green-skyline"
+    ],
+    "parentProjectSlug": "ttgenesis2",
+    "parentProjectName": "TT Genesis & Green Skyline",
+    "disclosure": "Nguồn công khai đọc ngày 07/12/2026; chưa khảo sát hiện trường hoặc xác nhận hồ sơ theo mã căn. Mô hình tiền thuê và thời gian chờ là giả định, không phải giá thị trường hoặc tiến độ cam kết của hai dự án.",
+    "canonical": true,
+    "heroImage": "/du-an/ttgenesis2/wp-content/uploads/2026/08/TT-Genesis-can-ho-tinh-tuyen-nhat-ban-nam-sai-gon.jpg",
+    "heroImageUrl": "https://staging.realness.vn/du-an/ttgenesis2/wp-content/uploads/2026/08/TT-Genesis-can-ho-tinh-tuyen-nhat-ban-nam-sai-gon.jpg",
+    "secondaryImageUrl": "https://staging.realness.vn/assets/green-skyline/phoi-canh-thap-green-skyline.jpg",
+    "images": [
+      {
+        "src": "/du-an/ttgenesis2/wp-content/uploads/2026/08/TT-Genesis-can-ho-tinh-tuyen-nhat-ban-nam-sai-gon.jpg",
+        "alt": "Phối cảnh tổng thể hai cụm tháp TT Genesis nhìn qua không gian mặt nước",
+        "caption": "TT Genesis: phối cảnh tổng thể có nhận diện dự án trong kho ảnh Realness.vn. Đây là minh họa thiết kế; mặt nước và cảnh quan chưa xác nhận hiện trạng thi công hoặc phạm vi bàn giao.",
+        "url": "https://staging.realness.vn/du-an/ttgenesis2/wp-content/uploads/2026/08/TT-Genesis-can-ho-tinh-tuyen-nhat-ban-nam-sai-gon.jpg",
+        "cleanUrl": "/du-an/ttgenesis2/wp-content/uploads/2026/08/TT-Genesis-can-ho-tinh-tuyen-nhat-ban-nam-sai-gon.jpg",
+        "aspectRatio": "16:9"
+      },
+      {
+        "src": "/assets/green-skyline/phoi-canh-thap-green-skyline.jpg",
+        "alt": "Phối cảnh tổng thể bốn tháp Green Skyline với nhận diện dự án trên công trình",
+        "caption": "Green Skyline: phối cảnh tổng thể bốn tháp từ kho ảnh dự án Realness.vn. Hình minh họa kiến trúc, không thay thế ảnh hiện trạng, biên bản nghiệm thu hoặc xác nhận giao nhận của mã căn.",
+        "url": "https://staging.realness.vn/assets/green-skyline/phoi-canh-thap-green-skyline.jpg",
+        "cleanUrl": "/assets/green-skyline/phoi-canh-thap-green-skyline.jpg",
+        "aspectRatio": "16:9"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "heading",
+        "title": "1. Khác biệt đầu tiên là phần chất lượng có thể kiểm tra ngay",
+        "id": "comparison-20261207-01"
+      },
+      {
+        "type": "paragraph",
+        "body": "TT Genesis và Green Skyline thuộc hai vùng sinh hoạt khác nhau của TP.HCM. Vì thế một bảng xếp hạng chung chỉ dựa vào đơn giá hoặc số tiện ích dễ bỏ qua điều quyết định: căn hộ có đáp ứng hành trình hàng ngày và thời điểm cần nhà của người mua hay không. Bài đối chiếu quy mô, mật độ, vị trí, mặt bằng, bàn giao, hồ sơ và khai thác, đồng thời tách thông tin công bố khỏi phần chưa kiểm chứng theo mã căn.",
+        "id": "comparison-20261207-02"
+      },
+      {
+        "type": "paragraph",
+        "body": "Website TT Genesis, được liên kết trực tiếp từ trang TT Capital, giới thiệu quỹ đất khoảng 1,9 ha, hai tòa tháp đôi cao 30 tầng và hai tầng hầm. Phần mô tả ghi 1.438 căn hộ. Bài giữ nguyên cách gọi của nguồn, chưa xác nhận cơ cấu sản phẩm từ hồ sơ phê duyệt. Các bộ đếm đang hiển thị số 0 trong nội dung trang không được dùng thay cho thông số ở phần mô tả.",
+        "id": "comparison-20261207-03"
+      },
+      {
+        "type": "source",
+        "title": "TT Genesis: thông tin quy mô trên website được TT Capital liên kết",
+        "url": "https://ttgenesis.vn/",
+        "id": "comparison-20261207-04"
+      },
+      {
+        "type": "source",
+        "title": "TT Capital: liên kết chính thức tới TT Genesis",
+        "url": "https://ttcapital.vn/",
+        "id": "comparison-20261207-05"
+      },
+      {
+        "type": "paragraph",
+        "body": "TBS Land công bố Green Skyline gồm bốn tháp, 1.296 căn hộ; T1–T2 cao 28 tầng, T3A–T3B cao 40 tầng, tại Quốc lộ 1K và GS1. Số lượng và chiều cao giúp nhận diện tổ chức toàn khu, nhưng chưa cho biết thời gian chờ thang, sự riêng tư hoặc chất lượng sử dụng của từng tầng. Không lấy tổng số căn chia số tháp để suy ra mặt bằng điển hình.",
+        "id": "comparison-20261207-06"
+      },
+      {
+        "type": "source",
+        "title": "TBS Land: quy mô và vị trí Green Skyline",
+        "url": "https://tbsland.vn/products/green-skyline",
+        "id": "comparison-20261207-07"
+      },
+      {
+        "type": "table",
+        "title": "Bảy tiêu chí đối chiếu; cập nhật nguồn ngày 07/12/2026",
+        "rows": [
+          [
+            "Tiêu chí",
+            "TT Genesis",
+            "Green Skyline"
+          ],
+          [
+            "Quy mô",
+            "Nguồn dự án: khoảng 1,9 ha, hai tháp đôi 30 tầng; mô tả 1.438 căn hộ",
+            "TBS Land: bốn tháp, 1.296 căn hộ; cao 28 và 40 tầng"
+          ],
+          [
+            "Mật độ xây dựng",
+            "Chưa có hồ sơ phê duyệt cùng định nghĩa để đối chiếu",
+            "Chưa có hồ sơ phê duyệt cùng định nghĩa để đối chiếu"
+          ],
+          [
+            "Vị trí sử dụng",
+            "Nhóm hành trình khu Nam; cần đo từ cổng đến điểm đến thực tế",
+            "Trục QL1K–GS1; cần đo tuyến sinh hoạt Đông Bắc"
+          ],
+          [
+            "Mặt bằng",
+            "Cần bản vẽ đúng mã căn, diện tích và cụm tháp",
+            "Cần bản vẽ đúng mã căn, tầng và gói hoàn thiện"
+          ],
+          [
+            "Bàn giao",
+            "Chưa xác nhận mốc giao nhận và phụ lục theo căn",
+            "Website dự án công bố bắt đầu bàn giao tháng 10/2026"
+          ],
+          [
+            "Pháp lý",
+            "Chưa kiểm tra bộ hồ sơ điều kiện giao dịch theo sản phẩm",
+            "Có công bố sổ hồng đầu tiên tháng 11/2026; chưa xác nhận mọi căn"
+          ],
+          [
+            "Khai thác",
+            "Cần tính lịch chờ, hoàn thiện và thời gian tìm khách",
+            "Có thể bắt đầu khảo sát căn đã giao; chưa đủ dữ liệu xác nhận lợi suất"
+          ]
+        ],
+        "id": "comparison-20261207-08"
+      },
+      {
+        "type": "paragraph",
+        "body": "Thông tin tổng quy mô chưa phải số căn còn bán hoặc số căn cùng cạnh tranh cho thuê. Khi nhận giỏ hàng, cần tách chức năng sản phẩm, loại căn, diện tích thông thủy và giai đoạn giao nhận. Chỉ một bộ dữ liệu thống nhất mới giúp so tổng chi phí giữa hai lựa chọn; bài không suy ra chênh lệch nguồn cung cạnh tranh từ hai con số giới thiệu toàn dự án.",
+        "id": "comparison-20261207-09"
+      },
+      {
+        "type": "heading",
+        "title": "2. Mật độ và mặt bằng: đánh giá phần sử dụng thay vì chọn tỷ lệ thấp hơn",
+        "id": "comparison-20261207-10"
+      },
+      {
+        "type": "paragraph",
+        "body": "Trong phạm vi nguồn đã đọc, bài chưa có hai bản quy hoạch phê duyệt dùng cùng định nghĩa mật độ xây dựng. Vì vậy chưa xếp hạng độ thoáng bằng tỷ lệ được giới thiệu rời rạc. Mật độ khối đế, mật độ khối tháp, diện tích cây xanh và dân số thiết kế là những chỉ tiêu khác nhau. Phần đất không xây công trình vẫn có thể là đường kỹ thuật hoặc sân, không mặc nhiên là công viên cư dân.",
+        "id": "comparison-20261207-11"
+      },
+      {
+        "type": "paragraph",
+        "body": "Với TT Genesis, cách gọi hai tháp đôi cần được đọc cùng sơ đồ từng lõi thang. Người mua nên đánh dấu số cửa căn dùng chung sảnh, đường tới thang khách, thang hàng và phòng rác; kiểm tra các tuyến phục vụ có giao cắt không. Không đổi cách gọi tháp trong tài liệu quảng bá thành một kết luận về số người dùng thang hoặc mật độ hành lang khi chưa xem bản vẽ.",
+        "id": "comparison-20261207-12"
+      },
+      {
+        "type": "paragraph",
+        "body": "Với Green Skyline, các nhóm tháp có chiều cao khác nhau đòi hỏi kiểm tra mặt bằng và chế độ vận hành riêng. Số thang toàn tổ hợp chưa cho biết bao nhiêu thang thực sự phục vụ căn đang chọn. Nếu một thang bảo trì, lối di chuyển và khả năng vận chuyển đồ lớn có thể thay đổi; đây là điều nên hỏi đơn vị vận hành hoặc quan sát tại công trình đã giao.",
+        "id": "comparison-20261207-13"
+      },
+      {
+        "type": "paragraph",
+        "body": "Hai căn cùng số phòng ngủ nên được so trên diện tích thông thủy và cùng nhu cầu bố trí đồ. Đặt thử kích thước giường, tủ, bàn ăn và bàn làm việc lên bản vẽ, rồi kiểm tra lối mở cửa, chiều sâu bếp, vị trí máy giặt và dàn nóng. Một ban công lớn không bù được phòng ngủ khó kê đồ; căn góc có thêm mặt thoáng vẫn cần đánh giá nắng, kính và che chắn.",
+        "id": "comparison-20261207-14"
+      },
+      {
+        "type": "heading",
+        "title": "3. Vị trí: chi phí di chuyển không dừng ở khoảng cách bản đồ",
+        "id": "comparison-20261207-15"
+      },
+      {
+        "type": "paragraph",
+        "body": "Người làm việc hoặc có con học tại khu Nam có thể bắt đầu khảo sát TT Genesis theo lịch sinh hoạt của gia đình. Nhóm làm việc trên trục Đông Bắc có thể bắt đầu với Green Skyline. Đây là thứ tự khảo sát theo nhu cầu, chưa phải kết luận dự án gần mọi điểm đến hơn. Cần đo hành trình từ vị trí đỗ xe tới nơi làm việc hoặc trường học, thay vì chỉ so hai chấm trên bản đồ.",
+        "id": "comparison-20261207-16"
+      },
+      {
+        "type": "paragraph",
+        "body": "Một nhật ký tuyến nên ghi chiều đi và chiều về vào giờ cao điểm, thời gian vào hầm, đoạn quay đầu, chỗ đón xe và điều kiện đi bộ. Nếu thường dùng phương tiện công cộng, phải tính cả chặng tiếp cận, chờ chuyến và chặng cuối. Các mốc thời gian trên sơ đồ quảng bá chưa thay thế khảo sát; hạ tầng quy hoạch phải được đặt trong kịch bản riêng với tiến độ có căn cứ.",
+        "id": "comparison-20261207-17"
+      },
+      {
+        "type": "paragraph",
+        "body": "Môi trường gần đường lớn và không gian gần mặt nước cũng có đánh đổi. Cần kiểm tra tiếng ồn ở trạng thái cửa đóng, hướng nắng, độ che chắn và khoảng cách tới công trình đối diện. Phối cảnh toàn khu chỉ hỗ trợ hình dung thiết kế; chưa chứng minh quyền nhìn lâu dài, chất lượng không khí hoặc phạm vi sử dụng riêng của cảnh quan xung quanh.",
+        "id": "comparison-20261207-18"
+      },
+      {
+        "type": "heading",
+        "title": "4. Bàn giao và pháp lý: phân biệt công bố dự án với quyền của từng căn",
+        "id": "comparison-20261207-19"
+      },
+      {
+        "type": "image",
+        "src": "/assets/green-skyline/phoi-canh-thap-green-skyline.jpg",
+        "alt": "Phối cảnh tổng thể bốn tháp Green Skyline với nhận diện dự án trên công trình",
+        "caption": "Green Skyline: phối cảnh tổng thể bốn tháp từ kho ảnh dự án Realness.vn. Hình minh họa kiến trúc, không thay thế ảnh hiện trạng, biên bản nghiệm thu hoặc xác nhận giao nhận của mã căn.",
+        "url": "https://staging.realness.vn/assets/green-skyline/phoi-canh-thap-green-skyline.jpg",
+        "cleanUrl": "/assets/green-skyline/phoi-canh-thap-green-skyline.jpg",
+        "id": "comparison-20261207-20"
+      },
+      {
+        "type": "paragraph",
+        "body": "Mục tin tức ngày 28/11/2026 trên website Green Skyline công bố dự án bắt đầu bàn giao tháng 10 và hoàn tất những sổ hồng đầu tiên tháng 11. Bài ghi nhận đây là thông tin do phía dự án công bố, chưa phải kiểm tra độc lập toàn bộ căn hộ. Người mua có thể dùng mốc này để yêu cầu xem căn, biên bản và tình trạng giấy tờ của sản phẩm được đề xuất.",
+        "id": "comparison-20261207-21"
+      },
+      {
+        "type": "source",
+        "title": "Green Skyline: công bố bàn giao và những sổ hồng đầu tiên ngày 28/11/2026",
+        "url": "https://green-skyline.net/tin-tuc/",
+        "id": "comparison-20261207-22"
+      },
+      {
+        "type": "paragraph",
+        "body": "Thông tin có giấy chứng nhận đầu tiên không đồng nghĩa mọi căn đã có giấy hoặc mọi giỏ hàng đều nhận ngay. Cần kiểm tra căn cụ thể, nghĩa vụ thanh toán còn lại, thời điểm giao nhận và phạm vi hồ sơ. Tương tự, khi TT Genesis được giới thiệu với các đối tác quốc tế, tên đối tác chưa thay thế việc xác định pháp nhân ký hợp đồng và nghĩa vụ thực hiện đối với người mua.",
+        "id": "comparison-20261207-23"
+      },
+      {
+        "type": "paragraph",
+        "body": "Bài chưa có phụ lục bàn giao theo mã căn ở cả hai dự án để so ngang chất lượng hoàn thiện. Danh mục cần gồm sàn, trần, cửa, kính, bếp, điều hòa, thiết bị vệ sinh và hệ điện nước, ghi rõ số lượng, tiêu chuẩn thay thế và bảo hành. Không suy ra gói của căn đang chọn từ ảnh nhà mẫu hoặc một logo thương hiệu trên trang giới thiệu.",
+        "id": "comparison-20261207-24"
+      },
+      {
+        "type": "paragraph",
+        "body": "Ngân sách đưa nhà vào sử dụng cần cộng các hạng mục còn thiếu: thiết kế, nội thất rời, thiết bị, vận chuyển và thời gian thi công. Nếu một lựa chọn bàn giao nhiều đồ hơn, phải so chất lượng và tính phù hợp trước khi coi toàn bộ là khoản tiết kiệm. Chi phí sửa chữa phát sinh hoặc thời gian chờ hoàn thiện có thể làm thay đổi ngày bắt đầu ở hay cho thuê.",
+        "id": "comparison-20261207-25"
+      },
+      {
+        "type": "paragraph",
+        "body": "Hồ sơ thẩm định cho mỗi sản phẩm cần đối chiếu tên pháp lý, chức năng, tháp, tầng, quyền sử dụng đất, quy hoạch, xây dựng và điều kiện giao dịch phù hợp. Bài chưa kiểm tra đầy đủ các văn bản này nên không xác nhận sản phẩm đủ điều kiện mua bán, không kết luận dự án nào an toàn pháp lý hơn toàn diện. Tài liệu của dự án hoặc giai đoạn khác không được chuyển sang thay cho căn được chào.",
+        "id": "comparison-20261207-26"
+      },
+      {
+        "type": "heading",
+        "title": "5. Hiệu suất: cùng tỷ suất năm ổn định, khác thu nhập trong 24 tháng",
+        "id": "comparison-20261207-27"
+      },
+      {
+        "type": "paragraph",
+        "body": "Bài chưa có tập hợp giá mua thực trả và hợp đồng thuê thực nhận đủ so ngang tại hai dự án. Mô hình sau do tác giả đặt, không gán cho TT Genesis hoặc Green Skyline. Giả định tổng vốn mua và chuẩn bị khai thác cùng là 4 tỷ đồng, thuê 14 triệu đồng/tháng, có khách 10 tháng mỗi năm vận hành và chi phí chủ nhà chịu 20 triệu đồng/năm. Chưa tính thuế, vay, tăng giá, chi phí bán hoặc chi phí cơ hội vốn.",
+        "id": "comparison-20261207-28"
+      },
+      {
+        "type": "table",
+        "title": "Hai thời điểm khai thác giả định từ cùng một mốc bắt đầu",
+        "rows": [
+          [
+            "Đầu vào / kết quả",
+            "Sẵn sàng khai thác đầu kỳ",
+            "Chờ 12 tháng rồi khai thác"
+          ],
+          [
+            "Thu nhập sau chi phí trong năm vận hành",
+            "14 × 10 − 20 = 120 triệu đồng",
+            "14 × 10 − 20 = 120 triệu đồng"
+          ],
+          [
+            "Tỷ suất năm vận hành ổn định",
+            "120 / 4.000 = 3,00%",
+            "120 / 4.000 = 3,00%"
+          ],
+          [
+            "Thu nhập cộng dồn 24 tháng",
+            "240 triệu đồng, hai năm vận hành",
+            "120 triệu đồng, một năm vận hành"
+          ],
+          [
+            "Thu nhập cộng dồn / tổng vốn trong 24 tháng",
+            "6,00%; không phải tỷ suất năm",
+            "3,00%; không phải tỷ suất năm"
+          ]
+        ],
+        "id": "comparison-20261207-29"
+      },
+      {
+        "type": "paragraph",
+        "body": "Mô hình giữ tổng vốn cố định và đặt chi phí năm chờ bằng 0 để nhìn riêng phần thu nhập bỏ lỡ. Trong thực tế, chi phí tài trợ hoặc các khoản khác có thể phát sinh trong thời gian chưa có khách. Bảng chưa mô phỏng lịch nộp tiền nên không phải phép so giá trị hiện tại hoặc tỷ suất hoàn vốn nội bộ. Mốc chờ 12 tháng cũng không phải dự báo tiến độ giao nhà của bất kỳ dự án nào.",
+        "id": "comparison-20261207-30"
+      },
+      {
+        "type": "paragraph",
+        "body": "Nếu chỉ nhìn tỷ suất ổn định 3,00%, hai lựa chọn có vẻ tương đương; tại cùng mốc 24 tháng, thu nhập mô hình chênh 120 triệu đồng. Khoản giảm giá mua 100 triệu đồng trong một ví dụ thương lượng giả định chưa tự bù được phần thu nhập này, trước khi tính chi phí vốn và điều kiện thanh toán. Người mua cần đặt giá, lịch chi và ngày khai thác lên cùng một trục thời gian.",
+        "id": "comparison-20261207-31"
+      },
+      {
+        "type": "paragraph",
+        "body": "Nếu số tháng có khách chỉ còn 9, thu nhập năm vận hành còn 106 triệu đồng và tỷ suất khoảng 2,65%. Nếu vốn chuẩn bị khai thác tăng thêm 200 triệu đồng, giữ thu nhập 120 triệu, tỷ suất trên tổng 4,2 tỷ đồng còn khoảng 2,86%. Đây là kiểm tra độ nhạy, không phải dữ liệu thuê tại hai dự án. Khoản mua nội thất đã nằm trong tổng vốn, không trừ toàn bộ lần nữa vào chi phí năm.",
+        "id": "comparison-20261207-32"
+      },
+      {
+        "type": "paragraph",
+        "body": "Khảo sát cho thuê cần ghi diện tích, tầng, hướng, nội thất, thời hạn thuê, giá đã ký và khoản chủ nhà thực nhận. Giá chào trên tin đăng chưa đủ làm đầu vào. Căn đã giao cũng chưa bảo đảm có khách ngay; căn trong giai đoạn phát triển cần thêm kịch bản giao muộn, hoàn thiện lâu hơn và thời gian tìm khách. Mỗi nhóm khách phải được chứng minh bằng nhu cầu và giao dịch phù hợp, thay vì suy trực tiếp từ vốn FDI của khu vực.",
+        "id": "comparison-20261207-33"
+      },
+      {
+        "type": "heading",
+        "title": "6. Lựa chọn theo thời hạn cần nhà và khả năng giữ vốn",
+        "id": "comparison-20261207-34"
+      },
+      {
+        "type": "paragraph",
+        "body": "Người cần nhà sớm có thể ưu tiên khảo sát những căn Green Skyline đã có lịch giao nhận xác nhận được. Lợi thế của sản phẩm có thể xem trực tiếp là đo chất lượng hoàn thiện và môi trường vận hành; việc chọn mua vẫn phụ thuộc tổng chi phí, hồ sơ và hành trình sinh hoạt. Thông báo bàn giao của toàn dự án chỉ mở đầu bước kiểm tra này.",
+        "id": "comparison-20261207-35"
+      },
+      {
+        "type": "paragraph",
+        "body": "Người có nhu cầu cư trú khu Nam và chấp nhận thời gian chờ có thể đưa TT Genesis vào danh sách, với điều kiện kiểm tra hợp đồng, lịch thu tiền và mốc giao nhận của căn được chọn. Nguồn tiền cần đủ cho từng kỳ, đồng thời giữ khả năng chi trả sinh hoạt và chi phí ở hiện tại. Chênh giá không có ý nghĩa nếu phương án buộc gia đình thiếu thanh khoản trước khi nhận nhà.",
+        "id": "comparison-20261207-36"
+      },
+      {
+        "type": "paragraph",
+        "body": "Một lựa chọn chỉ nên đi đến bước so lợi suất sau khi đạt ba điều kiện: hồ sơ giao dịch đủ để thẩm định, mặt bằng đáp ứng nhu cầu và tiền sẵn có theo lịch. Sau đó mới lượng hóa đánh đổi giữa công năng, vị trí và thời gian chờ. Với nguồn hiện có, bài chưa có cơ sở xếp hạng giá rẻ hơn hoặc hiệu quả cho thuê cao hơn cho toàn dự án; quyết định cần gắn với mã căn và tổng vốn cụ thể.",
+        "id": "comparison-20261207-37"
+      }
+    ],
+    "faq": [
+      {
+        "question": "TT Genesis có thể so trực tiếp tổng số căn với Green Skyline không?",
+        "answer": "Cần thống nhất phạm vi sản phẩm, chức năng và giai đoạn trước. Bài giữ cách gọi của từng nguồn công bố, chưa xác nhận cơ cấu từ hồ sơ phê duyệt."
+      },
+      {
+        "question": "Green Skyline công bố bàn giao có nghĩa mọi căn đều sẵn sàng ở?",
+        "answer": "Không. Cần kiểm tra lịch giao nhận, gói hoàn thiện, hồ sơ và nghĩa vụ thanh toán của đúng mã căn."
+      },
+      {
+        "question": "Hai tỷ suất 3,00% trong mô hình có phải số liệu thị trường?",
+        "answer": "Không. Đây là kết quả giả định thu nhập sau chi phí 120 triệu đồng/năm trên tổng vốn 4 tỷ đồng, trước thuế và lãi vay."
+      },
+      {
+        "question": "Vì sao phải so thu nhập từ cùng mốc thời gian?",
+        "answer": "Một năm vận hành ổn định bỏ qua giai đoạn chờ. Trong mô hình 24 tháng, chờ 12 tháng làm thu nhập cộng dồn giảm 120 triệu đồng, với các giả định đã nêu."
+      }
+    ]
+  },
+  {
+    "id": "staging-finance-20261207-lai-suat-tang",
+    "slug": "lai-suat-tang-ngan-sach-vay-the-prive-palm-river-20261207",
+    "legacySlugs": [],
+    "title": "Lãi suất tăng, nên vay bao nhiêu? Kiểm tra ngân sách The Privé và Palm River",
+    "summary": "Trên cùng giá trị giả định 5 tỷ đồng, vay 70% hoặc 75% tạo nghĩa vụ trả nợ khác nhau sau hỗ trợ. Với thu nhập 90 triệu đồng/tháng, kịch bản lãi 12% cho thấy cần kiểm tra cả tỷ lệ trả nợ và tiền còn lại sau sinh hoạt.",
+    "topic": "finance",
+    "contentType": "analysis",
+    "status": "staging",
+    "workflow_status": "staging",
+    "originalUrl": "https://staging.realness.vn/phan-tich/lai-suat-tang-ngan-sach-vay-the-prive-palm-river-20261207/",
+    "sourceName": "Mai Phương",
+    "authorName": "Mai Phương",
+    "authorId": "mai-phuong",
+    "readingTime": "9 phút",
+    "sourceRefs": [
+      "https://realness.vn/du-an/the-prive/",
+      "https://realness.vn/du-an/palm-river/",
+      "https://techcombank.com/khach-hang-ca-nhan/vay/vay-mua-nha/vay-mua-nha-du-an-truc-tiep-tu-chu-dau-tu"
+    ],
+    "publishedAt": "07/12/2026",
+    "modifiedAt": "07/12/2026",
+    "relatedEntityIds": [
+      "the-prive",
+      "palm-river"
+    ],
+    "parentProjectSlug": "the-prive",
+    "parentProjectName": "The Privé & Palm River",
+    "disclosure": "Các số liệu là giả định thử ngân sách; ảnh chính sách chưa xác minh hiệu lực cho căn hộ cụ thể.",
+    "canonical": true,
+    "heroImage": "/assets/the-prive/gia-ban-chinh-sach.jpg",
+    "heroImageUrl": "https://staging.realness.vn/assets/the-prive/gia-ban-chinh-sach.jpg",
+    "secondaryImageUrl": "https://staging.realness.vn/assets/palm-river/uploads/2026/10/palm-river-gia-ban-chinh-sach.png",
+    "images": [
+      {
+        "src": "/assets/the-prive/gia-ban-chinh-sach.jpg",
+        "alt": "Bảng giá và chính sách The Privé ghi hỗ trợ vay 70%",
+        "caption": "Tư liệu The Privé ghi hỗ trợ vay 70%, ưu đãi lãi 0% trong 24 tháng và ân hạn gốc 5 năm. Cần đối chiếu hiệu lực và lịch vay cho căn hộ cụ thể.",
+        "url": "https://staging.realness.vn/assets/the-prive/gia-ban-chinh-sach.jpg",
+        "aspectRatio": "16:9",
+        "cleanUrl": "/assets/the-prive/gia-ban-chinh-sach.jpg"
+      },
+      {
+        "src": "/assets/palm-river/uploads/2026/10/palm-river-gia-ban-chinh-sach.png",
+        "alt": "Bảng giá và chính sách Palm River ghi hỗ trợ vay 75%",
+        "caption": "Tư liệu Palm River ghi hỗ trợ vay 75%, ưu đãi lãi 0% trong 24 tháng và ân hạn gốc 5 năm. Ảnh giới thiệu chưa xác nhận hạn mức hay ưu đãi được duyệt.",
+        "url": "https://staging.realness.vn/assets/palm-river/uploads/2026/10/palm-river-gia-ban-chinh-sach.png",
+        "aspectRatio": "16:9",
+        "cleanUrl": "/assets/palm-river/uploads/2026/10/palm-river-gia-ban-chinh-sach.png"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "heading",
+        "id": "finance-20261207-01",
+        "title": "1. Vay được theo tỷ lệ giới thiệu chưa đủ để chốt ngân sách"
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261207-02",
+        "body": "Người mua căn hộ thường bắt đầu từ phần vốn cần nộp ban đầu. Với khoản vay dài hạn, phép tính cần đi tiếp tới kỳ trả nợ sau hỗ trợ: khi người mua tự trả lãi, và khi bắt đầu hoàn trả gốc. Một ngân sách vừa đủ trong giai đoạn đầu có thể thiếu tiền ở giai đoạn sau ngay cả khi thu nhập không giảm."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261207-03",
+        "body": "Hai ảnh chính sách đang có trong kho Realness.vn ghi hỗ trợ vay 70% tại The Privé và 75% tại Palm River; cùng giới thiệu lãi 0% trong 24 tháng và ân hạn gốc 5 năm. Ảnh Palm River còn ghi tên OCB. Đây là tư liệu tiếp thị, chưa chứng minh hiệu lực với căn hộ cụ thể, cơ sở định giá cho vay hay ngân hàng đã duyệt khoản vay. Bài dùng các tỷ lệ này để xây dựng tình huống so sánh, không xác nhận ưu đãi hiện hành."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261207-04",
+        "body": "Đặt cùng giá trị tính toán 5 tỷ đồng để tách tác động của tỷ lệ vay. Con số 5 tỷ là giá trị chuẩn hóa do bài chọn, không phải giá bán khảo sát hoặc báo giá của hai dự án. Khoản vay tương ứng là 3,5 tỷ và 3,75 tỷ đồng; vay thêm 250 triệu đồng giảm vốn mua ban đầu cùng mức đó, đồng thời tăng nghĩa vụ trả nợ về sau."
+      },
+      {
+        "type": "heading",
+        "id": "finance-20261207-05",
+        "title": "2. Hết hỗ trợ lãi và hết ân hạn gốc là hai mốc khác nhau"
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261207-06",
+        "body": "Trong mô hình, nếu lãi được bên hỗ trợ chi trả đầy đủ và gốc chưa đến hạn, người mua chưa tự chi gốc, lãi của khoản vay đó. Sau khi hỗ trợ lãi chấm dứt nhưng còn ân hạn gốc, người mua đã phải trả lãi trên dư nợ. Chỉ khi cả hai giai đoạn kết thúc mới tính đồng thời gốc định kỳ và lãi. Không cộng thời gian hỗ trợ và ân hạn thành một thời gian miễn trả nợ."
+      },
+      {
+        "type": "table",
+        "id": "finance-20261207-07",
+        "caption": "Ba trạng thái dòng tiền tại lãi giả định 12%/năm — triệu đồng/tháng",
+        "headers": [
+          "Trạng thái",
+          "Vay 3.500 triệu",
+          "Vay 3.750 triệu"
+        ],
+        "rows": [
+          [
+            "Được chi trả toàn bộ lãi, gốc chưa đến hạn",
+            "0",
+            "0"
+          ],
+          [
+            "Tự trả lãi, chưa trả gốc",
+            "35,00",
+            "37,50"
+          ],
+          [
+            "Trả đủ gốc đều và lãi, 240 kỳ còn lại",
+            "49,58",
+            "53,13"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261207-08",
+        "body": "Các ô 0 chỉ tính gốc và lãi người mua tự trả trong điều kiện hỗ trợ đầy đủ của mô hình; không bao gồm tiền mua nhà theo lịch HĐMB, bảo hiểm, phí và nghĩa vụ khác. Mốc kết thúc và điều kiện hỗ trợ phải đọc từ hồ sơ đã ký. Hai con số 49,58 và 53,13 được tính tại kỳ đầu khi bắt đầu trả đủ cả gốc lẫn lãi, với dư nợ chưa giảm trước đó."
+      },
+      {
+        "type": "heading",
+        "id": "finance-20261207-09",
+        "title": "3. Lãi tăng hai điểm phần trăm làm tăng bao nhiêu tiền mỗi tháng?"
+      },
+      {
+        "type": "table",
+        "id": "finance-20261207-10",
+        "caption": "Đầu vào của phép thử ngân sách",
+        "headers": [
+          "Biến số",
+          "Giả định"
+        ],
+        "rows": [
+          [
+            "Giá trị tính toán",
+            "5.000 triệu đồng, dùng chung cho hai tình huống"
+          ],
+          [
+            "Dư nợ khi bắt đầu trả gốc",
+            "70% = 3.500 triệu; 75% = 3.750 triệu đồng"
+          ],
+          [
+            "Thời hạn còn lại tại thời điểm đó",
+            "240 tháng; gốc chia đều, trả cuối kỳ"
+          ],
+          [
+            "Lãi suất thử",
+            "10%, 12%, 14%/năm; không phải dự báo hay biểu lãi suất ngân hàng"
+          ],
+          [
+            "Thu nhập thực nhận của gia đình",
+            "90 triệu đồng/tháng, chưa tính tiền thuê hay thưởng kỳ vọng"
+          ],
+          [
+            "Nợ khác; sinh hoạt thiết yếu",
+            "5 triệu và 30 triệu đồng/tháng"
+          ],
+          [
+            "Mục tiêu tỷ lệ trả nợ tự chọn",
+            "40% thu nhập thực nhận; không phải quy định phê duyệt tín dụng"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261207-11",
+        "body": "Công thức kỳ đầu: tiền gốc = dư nợ/240; tiền lãi = dư nợ × lãi suất/12. Tổng trả nợ gồm khoản mua nhà cộng 5 triệu đồng nợ khác. Bài quy ước tháng bằng 1/12 năm để so sánh; không đồng nhất 240 kỳ còn lại với thời hạn ban đầu ghi trong hợp đồng sau khi trừ ân hạn."
+      },
+      {
+        "type": "table",
+        "id": "finance-20261207-12",
+        "caption": "Kỳ đầu trả đủ gốc và lãi — triệu đồng, tỷ lệ tính trước làm tròn",
+        "headers": [
+          "Lãi giả định",
+          "Vay 70%: gốc + lãi",
+          "Vay 75%: gốc + lãi",
+          "Tỷ lệ trả nợ/thu nhập: 70% / 75%"
+        ],
+        "rows": [
+          [
+            "10%",
+            "43,75",
+            "46,88",
+            "54,17% / 57,64%"
+          ],
+          [
+            "12%",
+            "49,58",
+            "53,13",
+            "60,65% / 64,58%"
+          ],
+          [
+            "14%",
+            "55,42",
+            "59,38",
+            "67,13% / 71,53%"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261207-13",
+        "body": "Ở cùng dư nợ đầu kỳ, mỗi lần lãi tăng hai điểm phần trăm làm số trả tháng đầu tăng 5,83 triệu đồng với khoản vay 3,5 tỷ, và 6,25 triệu đồng với khoản vay 3,75 tỷ. Mức tăng này là phần lãi; gốc định kỳ không đổi trong lịch giả định. Khi dư nợ đã giảm, phải tính tác động trên dư nợ thực tế tại ngày điều chỉnh, không dùng lại dư nợ ban đầu."
+      },
+      {
+        "type": "image",
+        "id": "finance-20261207-14",
+        "src": "/assets/palm-river/uploads/2026/10/palm-river-gia-ban-chinh-sach.png",
+        "alt": "Bảng giá và chính sách Palm River ghi hỗ trợ vay 75%",
+        "caption": "Tư liệu Palm River ghi hỗ trợ vay 75%, ưu đãi lãi 0% trong 24 tháng và ân hạn gốc 5 năm. Ảnh giới thiệu chưa xác nhận hạn mức hay ưu đãi được duyệt.",
+        "url": "https://staging.realness.vn/assets/palm-river/uploads/2026/10/palm-river-gia-ban-chinh-sach.png"
+      },
+      {
+        "type": "heading",
+        "id": "finance-20261207-15",
+        "title": "4. Sau trả nợ còn đủ chi tiêu hay không?"
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261207-16",
+        "body": "Tỷ lệ trả nợ cần đi cùng phép trừ tiền mặt. Thu nhập 90 triệu đồng trừ 30 triệu đồng sinh hoạt và 5 triệu đồng nợ khác chỉ còn 55 triệu đồng cho khoản vay mua nhà và phần tích lũy còn lại. Ở mức lãi 12%, gia đình vẫn dư tiền nhưng khoảng dư của phương án vay 75% khá nhỏ."
+      },
+      {
+        "type": "table",
+        "id": "finance-20261207-17",
+        "caption": "Tiền còn lại sau trả nợ và sinh hoạt tại kỳ đầu — triệu đồng/tháng",
+        "headers": [
+          "Tình huống",
+          "Vay 70%",
+          "Vay 75%"
+        ],
+        "rows": [
+          [
+            "Thu nhập 90 triệu; lãi 10%",
+            "Dư 11,25",
+            "Dư 8,13"
+          ],
+          [
+            "Thu nhập 90 triệu; lãi 12%",
+            "Dư 5,42",
+            "Dư 1,88"
+          ],
+          [
+            "Thu nhập 90 triệu; lãi 14%",
+            "Thiếu 0,42",
+            "Thiếu 4,38"
+          ],
+          [
+            "Thu nhập giảm 20% còn 72 triệu; lãi 12%",
+            "Thiếu 12,58",
+            "Thiếu 16,13"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261207-18",
+        "body": "Khoảng dư này chưa dành riêng tiền bảo hiểm, y tế phát sinh, bảo trì, các đợt thanh toán dự án và mục tiêu tiết kiệm khác. Chỉ cần thu nhập giảm 20%, ngay tại lãi giả định 12%, cả hai phương án đều thiếu tiền ở kỳ đầu. Tiền thuê dự kiến chỉ nên đưa vào bảng khi có căn cứ về thời điểm khai thác, tỷ lệ trống và chi phí thực nhận."
+      },
+      {
+        "type": "heading",
+        "id": "finance-20261207-19",
+        "title": "5. Tính ngược dư nợ theo mục tiêu của gia đình"
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261207-20",
+        "body": "Với mục tiêu tự chọn 40%, tổng ngân sách trả mọi khoản nợ là 90 × 40% = 36 triệu đồng/tháng. Trừ 5 triệu đồng nợ khác, khoản vay mua nhà được phân bổ 31 triệu đồng. Dư nợ tối đa theo lịch gốc đều được tính bằng 31/(1/240 + lãi suất/12), đơn vị triệu đồng."
+      },
+      {
+        "type": "table",
+        "id": "finance-20261207-21",
+        "caption": "Giới hạn vay theo tỷ lệ tự chọn 40% và thu nhập 90 triệu",
+        "headers": [
+          "Lãi thử",
+          "Dư nợ tối đa, triệu đồng",
+          "Tỷ lệ trên giá trị chuẩn hóa 5 tỷ"
+        ],
+        "rows": [
+          [
+            "10%",
+            "2.480,00",
+            "49,60%"
+          ],
+          [
+            "12%",
+            "2.188,24",
+            "43,76%"
+          ],
+          [
+            "14%",
+            "1.957,89",
+            "39,16%"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261207-22",
+        "body": "Tại kịch bản 12%, mức dư nợ 2.188,24 triệu đồng thấp hơn khoản vay 70% khoảng 1.311,76 triệu, và thấp hơn khoản vay 75% khoảng 1.561,76 triệu đồng. Để mua tài sản giả định 5 tỷ với mức vay đó, phần vốn mua tài sản là 2.811,76 triệu đồng, chưa gồm các chi phí và quỹ dự phòng. Đây là hệ quả của mục tiêu ngân sách, không phải kết luận dự án hoặc ngân hàng chỉ cho vay 43,76%."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261207-23",
+        "body": "Nếu giữ khoản vay 3,5 tỷ ở lãi 12%, thu nhập cần cho mục tiêu tỷ lệ 40% là (49,5833 + 5)/40% = 136,46 triệu đồng/tháng. Với khoản vay 3,75 tỷ, mức tương ứng là 145,31 triệu đồng. Các giá trị này giữ nguyên nợ khác 5 triệu và kỳ hạn còn lại 240 tháng; chúng sẽ thay đổi nếu cấu trúc khoản vay khác."
+      },
+      {
+        "type": "heading",
+        "id": "finance-20261207-24",
+        "title": "6. Chốt lịch trả nợ bằng hồ sơ, rồi mới chọn quy mô vay"
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261207-25",
+        "body": "Trang vay mua nhà dự án của Techcombank hướng dẫn kiểm tra lịch gốc, lãi trong hợp đồng tín dụng và khế ước nhận nợ; lãi tính theo dư nợ thực tế và số ngày trong kỳ. Nguồn chính thức: https://techcombank.com/khach-hang-ca-nhan/vay/vay-mua-nha/vay-mua-nha-du-an-truc-tiep-tu-chu-dau-tu"
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261207-26",
+        "body": "Nguồn trên dùng để đối chiếu cách đọc lịch vay, không chứng minh Techcombank tài trợ hai dự án. Người mua cần yêu cầu bên cho vay của mình cung cấp dư nợ ở mỗi lần giải ngân, ngày hết hỗ trợ lãi, ngày bắt đầu trả gốc, số kỳ còn lại, cơ chế xác định lãi sau ưu đãi, chu kỳ điều chỉnh và các phí phải trả. Chạy lại bảng theo đúng dữ liệu đó sẽ có giá trị hơn việc chỉ lấy tỷ lệ vay trên ảnh giới thiệu."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261207-27",
+        "body": "Trong bộ giả định này, tăng vay từ 70% lên 75% giúp giảm 250 triệu đồng vốn mua ban đầu nhưng tăng 3,54 triệu đồng tiền trả kỳ đầu ở lãi 12%. Với thu nhập 90 triệu đồng, cả hai tỷ lệ đều vượt mục tiêu trả nợ 40%. Người mua có thể giảm dư nợ, tăng vốn thực có hoặc chọn giá trị tài sản thấp hơn trước khi cam kết, thay vì dựa vào kỳ hỗ trợ đầu để xác định sức mua dài hạn."
+      },
+      {
+        "type": "heading",
+        "id": "finance-20261207-28",
+        "title": "Câu hỏi thường gặp"
+      },
+      {
+        "type": "subheading",
+        "id": "finance-20261207-29",
+        "title": "Các mức 10%, 12% và 14% có phải lãi suất chào vay hôm nay?"
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261207-30",
+        "body": "Không. Đây là ba kịch bản thử ngân sách, không phải biểu lãi suất hiện hành hoặc dự báo của bài."
+      },
+      {
+        "type": "subheading",
+        "id": "finance-20261207-31",
+        "title": "Mốc 40% có phải điều kiện bắt buộc của ngân hàng?"
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261207-32",
+        "body": "Không. Bài chọn mục tiêu này để tính ngược dư nợ theo thu nhập thực nhận; kết quả phê duyệt phụ thuộc hồ sơ và tiêu chí của bên cho vay."
+      },
+      {
+        "type": "subheading",
+        "id": "finance-20261207-33",
+        "title": "Vì sao hết hỗ trợ lãi chưa chắc đã phải trả gốc ngay?"
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261207-34",
+        "body": "Ngày kết thúc hỗ trợ lãi và ngày kết thúc ân hạn gốc có thể khác nhau. Cần đối chiếu hợp đồng, khế ước và thỏa thuận hỗ trợ cho khoản vay cụ thể."
+      },
+      {
+        "type": "heading",
+        "id": "finance-20261207-35",
+        "title": "Nguồn và phạm vi tính toán"
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261207-36",
+        "body": "Đối chiếu ngày 07/12/2026: ảnh chính sách The Privé và Palm River có sẵn trong kho Realness.vn; trang sản phẩm chính thức Techcombank dẫn ở trên. Bài chưa xác minh hiệu lực ưu đãi với căn hộ cụ thể. Giá trị 5 tỷ, dư nợ chuẩn hóa, thu nhập, chi tiêu, tỷ lệ 40%, kỳ hạn và ba mức lãi đều là giả định. Các bảng là phép thử tại cùng một kỳ đầu, không phải diễn biến lãi suất theo thời gian; chưa tính phí và các nghĩa vụ riêng. Tính bằng số chưa làm tròn, trình bày đến hai chữ số thập phân."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Các mức 10%, 12% và 14% có phải lãi suất chào vay hôm nay?",
+        "answer": "Không. Đây là ba kịch bản thử ngân sách, không phải biểu lãi suất hiện hành hoặc dự báo của bài."
+      },
+      {
+        "question": "Mốc 40% có phải điều kiện bắt buộc của ngân hàng?",
+        "answer": "Không. Bài chọn mục tiêu này để tính ngược dư nợ theo thu nhập thực nhận; kết quả phê duyệt phụ thuộc hồ sơ và tiêu chí của bên cho vay."
+      },
+      {
+        "question": "Vì sao hết hỗ trợ lãi chưa chắc đã phải trả gốc ngay?",
+        "answer": "Ngày kết thúc hỗ trợ lãi và ngày kết thúc ân hạn gốc có thể khác nhau. Cần đối chiếu hợp đồng, khế ước và thỏa thuận hỗ trợ cho khoản vay cụ thể."
+      }
+    ]
+  },
+  {
+    "id": "staging-macro-20261207-green-skyline-metro-fdi",
+    "slug": "green-skyline-metro-noi-binh-duong-fdi-va-nhu-cau-thue-20261207",
+    "legacySlugs": [],
+    "title": "Green Skyline và metro nối Bình Dương: khi nào vốn FDI chuyển thành nhu cầu thuê?",
+    "summary": "Hai tuyến metro kết nối khu vực Bình Dương trước đây đang được chuẩn bị mặt bằng, trong khi số liệu 11 tháng ghi nhận vốn ngoại đăng ký và vốn thực hiện cùng tăng. Với Green Skyline, tác động tới nhu cầu thuê cần được kiểm tra qua việc làm, hành trình đi lại và ngân sách của người thuê.",
+    "topic": "macro",
+    "contentType": "analysis",
+    "status": "staging",
+    "workflow_status": "staging",
+    "originalUrl": "https://staging.realness.vn/phan-tich/green-skyline-metro-noi-binh-duong-fdi-va-nhu-cau-thue-20261207/",
+    "sourceName": "Hải Đăng",
+    "authorName": "Hải Đăng",
+    "authorId": "hai-dang",
+    "readingTime": "8 phút đọc",
+    "sourceRefs": [
+      "https://htv.vn/tp-ho-chi-minh-tang-toc-giai-phong-mat-bang-hai-tuyen-metro-222261201124758455.htm",
+      "https://www.nso.gov.vn/bai-top/2026/12/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-muoi-mot-va-11-thang-nam-2026/",
+      "https://realness.vn/du-an/green-skyline/"
+    ],
+    "publishedAt": "07/12/2026",
+    "modifiedAt": "07/12/2026",
+    "relatedEntityIds": [
+      "green-skyline"
+    ],
+    "parentProjectSlug": "green-skyline",
+    "parentProjectName": "Green Skyline",
+    "disclosure": "",
+    "canonical": true,
+    "heroImage": "/assets/green-skyline/vi-tri-thuc-te-green-skyline-ql1k-gs1.jpg",
+    "heroImageUrl": "https://staging.realness.vn/assets/green-skyline/vi-tri-thuc-te-green-skyline-ql1k-gs1.jpg",
+    "secondaryImageUrl": "https://staging.realness.vn/assets/green-skyline/phoi-canh-quy-hoach-green-square-39ha.jpg",
+    "images": [
+      {
+        "src": "/assets/green-skyline/vi-tri-thuc-te-green-skyline-ql1k-gs1.jpg",
+        "alt": "Vị trí Green Skyline tại giao lộ Quốc lộ 1K và GS1, cạnh GO! Dĩ An",
+        "caption": "Ảnh vị trí Green Skyline trong kho tư liệu dự án, thể hiện Quốc lộ 1K và GS1. Chưa xác minh ngày chụp; ảnh không được dùng để kết luận tiến độ xây dựng hiện tại, vị trí ga metro hoặc khoảng cách tới ga.",
+        "url": "https://staging.realness.vn/assets/green-skyline/vi-tri-thuc-te-green-skyline-ql1k-gs1.jpg",
+        "aspectRatio": "16:9",
+        "cleanUrl": "/assets/green-skyline/vi-tri-thuc-te-green-skyline-ql1k-gs1.jpg"
+      },
+      {
+        "src": "/assets/green-skyline/phoi-canh-quy-hoach-green-square-39ha.jpg",
+        "alt": "Phối cảnh quy hoạch tổng thể Green Square với Green Skyline ở phía trên bên trái",
+        "caption": "Phối cảnh tổng thể Green Square từ kho tư liệu dự án, có đánh dấu Green Skyline. Các nhãn diện tích và công trình trên hình mô tả phương án giới thiệu, chưa xác nhận đã hoàn thành, đưa vào sử dụng hoặc nằm trong ranh TOD được duyệt.",
+        "url": "https://staging.realness.vn/assets/green-skyline/phoi-canh-quy-hoach-green-square-39ha.jpg",
+        "aspectRatio": "16:9",
+        "cleanUrl": "/assets/green-skyline/phoi-canh-quy-hoach-green-square-39ha.jpg"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "heading",
+        "title": "1. Metro nối Bình Dương: lịch mặt bằng vẫn là kế hoạch triển khai",
+        "id": "macro-20261207-01"
+      },
+      {
+        "type": "paragraph",
+        "body": "HTV ngày 01/12/2026 ghi nhận công tác thu hồi đất phục vụ hai tuyến metro Thành phố mới Bình Dương–Suối Tiên và Thủ Dầu Một–TP.HCM. Các đơn vị đang khảo sát, kiểm đếm, xác minh nguồn gốc đất và lập phương án bồi thường. Riêng tuyến thứ nhất được nguồn mô tả đi qua 7 phường, dự kiến ảnh hưởng 2.471 trường hợp, diện tích thu hồi khoảng 146 ha.",
+        "id": "macro-20261207-02"
+      },
+      {
+        "type": "paragraph",
+        "body": "Kế hoạch đặt mục tiêu phê duyệt phương án trước 25/12/2026, chi trả và bố trí tái định cư từ 25/12/2026 đến 09/01/2027, phấn đấu bàn giao toàn bộ mặt bằng trước 30/01/2027. Tại thời điểm đối chiếu của bài, các mốc này còn ở phía trước. Chúng chưa chứng minh mặt bằng đã bàn giao hoặc tuyến đường sắt đã vận hành.",
+        "id": "macro-20261207-03"
+      },
+      {
+        "type": "paragraph",
+        "body": "Nguồn: HTV, ngày 01/12/2026. https://htv.vn/tp-ho-chi-minh-tang-toc-giai-phong-mat-bang-hai-tuyen-metro-222261201124758455.htm",
+        "id": "macro-20261207-04"
+      },
+      {
+        "type": "paragraph",
+        "body": "Với Green Skyline, dữ liệu vị trí xác định Quốc lộ 1K và GS1 là những trục cần khảo sát khi lập phương án đi lại. Sự xuất hiện của tuyến metro trong cùng vùng đô thị mở rộng chưa đủ để kết luận dự án có ga sát bên. Cần chồng ghép ranh dự án, hướng tuyến được duyệt, cửa ga và đường tiếp cận thực tế trước khi mô tả mức hưởng lợi.",
+        "id": "macro-20261207-05"
+      },
+      {
+        "type": "paragraph",
+        "body": "Cũng cần phân biệt lịch bồi thường với lịch hình thành dịch vụ vận tải. Sau mặt bằng còn các khâu thi công, hệ thống kỹ thuật, thử nghiệm và điều kiện khai thác. Khi chưa có mốc vận hành được xác nhận, người mua nên dựng phương án cư trú theo mạng đường đang sử dụng được; phần cải thiện từ metro là một kịch bản cần cập nhật theo hồ sơ triển khai.",
+        "id": "macro-20261207-06"
+      },
+      {
+        "type": "heading",
+        "title": "2. Vốn ngoại đăng ký và vốn thực hiện trả lời hai câu hỏi khác nhau",
+        "id": "macro-20261207-07"
+      },
+      {
+        "type": "paragraph",
+        "body": "Cục Thống kê ghi nhận tổng vốn đầu tư nước ngoài đăng ký tính đến 30/11/2026 đạt 58,11 tỷ USD, tăng 72,5% cùng kỳ. Chỉ tiêu gồm cấp mới, điều chỉnh và góp vốn, mua cổ phần. Vốn FDI thực hiện trong 11 tháng ước đạt 26,80 tỷ USD, tăng 13,6%. Đây là số liệu toàn quốc; báo cáo không phân bổ riêng cho Green Skyline.",
+        "id": "macro-20261207-08"
+      },
+      {
+        "type": "paragraph",
+        "body": "Nguồn: Cục Thống kê, báo cáo kinh tế – xã hội 11 tháng năm 2026. https://www.nso.gov.vn/bai-top/2026/12/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-muoi-mot-va-11-thang-nam-2026/",
+        "id": "macro-20261207-09"
+      },
+      {
+        "type": "paragraph",
+        "body": "Không nên lấy vốn thực hiện chia vốn đăng ký cùng kỳ rồi gọi kết quả là tỷ lệ hoàn thành của nhóm dự án mới. Các khoản giải ngân có thể thuộc dự án đăng ký từ trước, trong khi vốn đăng ký mới có thời gian triển khai riêng. Muốn đánh giá tốc độ chuyển hóa của một nhóm dự án, cần theo dõi cùng nhóm đó qua từng kỳ, trên cùng phạm vi và phương pháp thống kê.",
+        "id": "macro-20261207-10"
+      },
+      {
+        "type": "paragraph",
+        "body": "Tương tự, số vốn đăng ký tăng chưa xác định cơ cấu vị trí việc làm hoặc lượng người cần chuyển chỗ ở quanh Quốc lộ 1K. Một giao dịch mua cổ phần có thể thay đổi chủ sở hữu mà chưa bổ sung ngay công suất hay nhân sự. Với phân tích nhà ở, cần làm rõ dòng tiền phục vụ mở rộng sản xuất, xây dựng cơ sở mới hay tái cấu trúc vốn trước khi lập giả định nhu cầu thuê.",
+        "id": "macro-20261207-11"
+      },
+      {
+        "type": "heading",
+        "title": "3. Từ vốn doanh nghiệp đến người thuê: cần kiểm tra chuỗi chuyển hóa",
+        "id": "macro-20261207-12"
+      },
+      {
+        "type": "paragraph",
+        "body": "Chuỗi tác động cần quan sát là đầu tư tại cơ sở cụ thể, tiến độ đưa vào hoạt động, tuyển dụng hoặc điều chuyển nhân sự, rồi lựa chọn chỗ ở. Mỗi bước có một độ trễ và điều kiện riêng. Một cơ sở tăng công suất có thể tuyển chủ yếu lao động đang cư trú tại địa phương; một nhóm chuyên gia được điều chuyển cũng có thể sử dụng chỗ ở do doanh nghiệp bố trí.",
+        "id": "macro-20261207-13"
+      },
+      {
+        "type": "paragraph",
+        "body": "Đối với Green Skyline, dữ liệu có ích hơn một tổng vốn toàn quốc là danh sách nơi làm việc có thể tiếp cận, quy mô nhân sự cần thuê bên ngoài và ngân sách được phê duyệt. Cần kiểm tra cả chi phí đi lại, thời gian theo ca và điều kiện sinh hoạt của gia đình. Bài chưa có dữ liệu tuyển dụng hay hợp đồng thuê gắn với doanh nghiệp cụ thể để lượng hóa tệp khách này.",
+        "id": "macro-20261207-14"
+      },
+      {
+        "type": "paragraph",
+        "body": "Mạng đường và metro, khi đáp ứng đúng hành trình, có thể mở rộng vùng lựa chọn nhà ở. Tuy nhiên, đường sắt không thay thế toàn bộ chặng từ cổng căn hộ tới nhà máy hoặc văn phòng. Lối đi bộ, phương tiện trung chuyển, nơi gửi xe và khung giờ làm việc phải tương thích. Năng lực giao thông cấp vùng và khả năng tiếp cận của từng hộ gia đình cần được kiểm tra riêng.",
+        "id": "macro-20261207-15"
+      },
+      {
+        "type": "heading",
+        "title": "4. Green Square cung cấp bối cảnh quy hoạch, chưa xác nhận nhu cầu khai thác",
+        "id": "macro-20261207-16"
+      },
+      {
+        "type": "paragraph",
+        "body": "Phối cảnh tổng thể cho thấy Green Skyline trong bối cảnh Green Square cùng các hạng mục được giới thiệu. Khi đánh giá khả năng phục vụ người thuê dài hạn, cần đối chiếu hạng mục hiện hữu, hạng mục đang triển khai và phần dự kiến. Một công trình được vẽ trong phối cảnh chưa cung cấp thời điểm sử dụng hoặc quyền tiếp cận của cư dân.",
+        "id": "macro-20261207-17"
+      },
+      {
+        "type": "paragraph",
+        "body": "Quy hoạch khu đô thị cũng không tự xác nhận dự án nằm trong ranh phát triển theo định hướng giao thông công cộng. Để sử dụng nhận định TOD trong thẩm định, cần bản đồ ranh giới, quyết định hoặc hồ sơ quy hoạch áp dụng đúng khu đất. Bài chưa có tài liệu đủ để xác nhận trạng thái đó cho Green Skyline; ảnh tổng thể được dùng để nhận diện bối cảnh không gian.",
+        "id": "macro-20261207-18"
+      },
+      {
+        "type": "paragraph",
+        "body": "Khả năng khai thác nên được đối chiếu bằng căn hộ tương đồng đã có người ở: diện tích, nội thất, chi phí vận hành, thời gian tìm khách và giá thuê trong hợp đồng. Giá chào trên mạng cần tách khỏi giá đã giao dịch. Nếu nguồn cung cạnh tranh cùng xuất hiện, điều kiện thu hút khách có thể thay đổi dù môi trường đầu tư chung tích cực.",
+        "id": "macro-20261207-19"
+      },
+      {
+        "type": "heading",
+        "title": "5. Ba điều kiện trước khi cộng phần kỳ vọng vào giá căn hộ",
+        "id": "macro-20261207-20"
+      },
+      {
+        "type": "paragraph",
+        "body": "Điều kiện thứ nhất là tiến độ hạ tầng phải có hồ sơ cập nhật và hành trình tới ga có thể kiểm tra. Điều kiện thứ hai là nguồn cầu thuê phải xác định được nơi làm việc, ngân sách và nhu cầu ở bên ngoài doanh nghiệp. Điều kiện thứ ba là căn hộ đáp ứng được thời điểm sử dụng, công năng và chi phí mà nhóm khách đó chấp nhận.",
+        "id": "macro-20261207-21"
+      },
+      {
+        "type": "paragraph",
+        "body": "Người mua có thể theo dõi từng điều kiện bằng tài liệu cụ thể thay vì gộp thành một nhận định chung về lợi thế vùng. Khi chưa đủ dữ liệu, giá trị sử dụng hiện tại và phần cải thiện tương lai cần có giả định riêng. Bài chưa quy đổi tổng vốn ngoại hoặc kế hoạch metro thành dự báo tăng giá, tỷ lệ lấp đầy hay lợi suất thuê tại Green Skyline.",
+        "id": "macro-20261207-22"
+      },
+      {
+        "type": "heading",
+        "title": "Nguồn và phạm vi",
+        "id": "macro-20261207-23"
+      },
+      {
+        "type": "paragraph",
+        "body": "Đối chiếu ngày 07/12/2026 từ báo cáo thống kê 11 tháng, bản tin HTV ngày 01/12 và landing page Green Skyline trên Realness. Hai ảnh đã xem trực quan và kiểm tra tệp trong kho dự án. Chưa khảo sát hiện trường, xác minh cửa ga hoặc thu thập dữ liệu thuê cấp căn hộ. Chuỗi chuyển hóa dòng vốn và các điều kiện đánh giá là phân tích của tác giả.",
+        "id": "macro-20261207-24"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Kế hoạch bàn giao mặt bằng có xác nhận metro đã hoạt động không?",
+        "answer": "Không. Kế hoạch mặt bằng là một bước triển khai; trạng thái vận hành cần bằng chứng khai thác riêng."
+      },
+      {
+        "question": "Vốn FDI cả nước có thể quy trực tiếp thành khách thuê Green Skyline không?",
+        "answer": "Chưa đủ cơ sở. Cần xác định đầu tư tại địa bàn, nhân sự có nhu cầu thuê ngoài, khả năng tiếp cận và ngân sách của họ."
+      },
+      {
+        "question": "Green Skyline đã được xác nhận nằm trong ranh TOD chưa?",
+        "answer": "Bài chưa có bản đồ và hồ sơ quy hoạch đủ để xác nhận. Phối cảnh khu đô thị không thay thế tài liệu xác định ranh giới."
+      }
+    ]
+  },
+  {
     "id": "staging-comparison-20261206-palm-river-vlasta-premier",
     "slug": "so-sanh-palm-river-vlasta-premier-mat-do-mat-bang-von-khai-thac-20261206",
     "legacySlugs": [],
