@@ -1,5 +1,969 @@
 [
   {
+    "id": "staging-comparison-20261212-happy-one-elite-palm-river",
+    "slug": "so-sanh-happy-one-elite-palm-river-cong-nang-dien-tich-von-cho-thue-20261212",
+    "legacySlugs": [],
+    "title": "Happy One Elite và Palm River: kiểm tra diện tích và vốn cho căn hai phòng ngủ",
+    "summary": "Happy One Elite và Palm River cần được so theo đúng loại sản phẩm và diện tích sử dụng. Đối chiếu bảy tiêu chí, từ quy mô đến bàn giao, rồi thử mức thuê cần có khi ngân sách mua khác nhau.",
+    "topic": "project",
+    "contentType": "analysis",
+    "status": "staging",
+    "workflow_status": "staging",
+    "originalUrl": "https://staging.realness.vn/phan-tich/so-sanh-happy-one-elite-palm-river-cong-nang-dien-tich-von-cho-thue-20261212/",
+    "sourceName": "Trung Dũng",
+    "authorName": "Trung Dũng",
+    "authorId": "trung-dung",
+    "readingTime": "11 phút đọc",
+    "publishedAt": "12/12/2026",
+    "modifiedAt": "12/12/2026",
+    "sourceRefs": [
+      "https://vanxuangroup.com.vn/vi/du-an/sap-trien-khai/happy-one-tam-binh.html",
+      "https://happy-one.vn/",
+      "https://happyoneelite.com.vn/",
+      "https://happyoneelite.com.vn/gioi-thieu/",
+      "https://huongvietproperties.com/khong-gian-xanh-rong-mo-tai-can-ho-ven-song-palm-river/",
+      "https://palm-city.com.vn/palm-river/",
+      "https://realness.vn/du-an/happy-one-elite/",
+      "https://realness.vn/du-an/palm-river/"
+    ],
+    "relatedEntityIds": [
+      "happy-one-elite",
+      "palm-river"
+    ],
+    "parentProjectSlug": "happy-one-elite",
+    "parentProjectName": "Happy One Elite & Palm River",
+    "disclosure": "Đọc nguồn ngày 12/12/2026, gồm trang doanh nghiệp và kênh thông tin, phân phối được nêu rõ. Chưa khảo sát hiện trường hoặc xác nhận bộ hồ sơ theo sản phẩm. Mô hình vốn và tiền thuê do tác giả giả định, không phải báo giá, hợp đồng thuê hoặc khuyến nghị giao dịch.",
+    "canonical": true,
+    "heroImage": "/assets/happy-one-elite/Phoi-canh-du-an-happy-one-elite-tam-binh.jpg",
+    "heroImageUrl": "https://staging.realness.vn/assets/happy-one-elite/Phoi-canh-du-an-happy-one-elite-tam-binh.jpg",
+    "secondaryImageUrl": "https://staging.realness.vn/assets/palm-river/sales/palm-river-master-aerial-super-hd.jpg",
+    "images": [
+      {
+        "src": "/assets/happy-one-elite/Phoi-canh-du-an-happy-one-elite-tam-binh.jpg",
+        "alt": "Phối cảnh tổng thể Happy One Elite với các khối tháp và khối đế trên đường Tam Bình",
+        "caption": "Happy One Elite: phối cảnh tổng thể lấy từ landing page dự án Realness.vn. Hình minh họa kiến trúc, không phải ảnh công trường hoặc xác nhận tiêu chuẩn bàn giao.",
+        "url": "https://staging.realness.vn/assets/happy-one-elite/Phoi-canh-du-an-happy-one-elite-tam-binh.jpg",
+        "cleanUrl": "/assets/happy-one-elite/Phoi-canh-du-an-happy-one-elite-tam-binh.jpg",
+        "aspectRatio": "16:9"
+      },
+      {
+        "src": "/assets/palm-river/sales/palm-river-master-aerial-super-hd.jpg",
+        "alt": "Phối cảnh tổng thể Palm River ven sông có nhận diện tên dự án",
+        "caption": "Palm River: phối cảnh tổng thể từ kho ảnh dự án Realness.vn. Chữ quảng bá về tầm nhìn trên ảnh không xác lập quyền nhìn lâu dài; công trình xung quanh và cảnh quan cần được đối chiếu quy hoạch, hiện trạng.",
+        "url": "https://staging.realness.vn/assets/palm-river/sales/palm-river-master-aerial-super-hd.jpg",
+        "cleanUrl": "/assets/palm-river/sales/palm-river-master-aerial-super-hd.jpg",
+        "aspectRatio": "16:9"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "heading",
+        "title": "1. So sản phẩm đang mua, không chỉ so tên dự án",
+        "id": "comparison-20261212-01"
+      },
+      {
+        "type": "paragraph",
+        "body": "Một căn hai phòng ngủ tại Happy One Elite và một căn hai phòng ngủ tại Palm River có thể phục vụ những ngân sách, hành trình và nhu cầu sử dụng khác nhau. Cùng số phòng chưa tạo thành hai tài sản tương đương. Phải xác định chức năng sản phẩm, cơ sở diện tích, phần hoàn thiện và ngày có thể sử dụng trước khi so giá hoặc thu nhập cho thuê.",
+        "id": "comparison-20261212-02"
+      },
+      {
+        "type": "paragraph",
+        "body": "Trang Vạn Xuân Group xác nhận Happy One Elite thuộc thương hiệu Happy One tại khu dân cư Tam Bình, nhưng các ô quy mô và tổng sản phẩm trên trang doanh nghiệp chưa có số. Kênh thông tin happy-one.vn giới thiệu khu đất 8.760,7 m², 25 tầng nổi, hai tầng hầm và 784 sản phẩm hỗn hợp. Bài dùng các thông số này như thông tin giới thiệu, chưa coi là cơ cấu đã đối soát từ hồ sơ phê duyệt.",
+        "id": "comparison-20261212-03"
+      },
+      {
+        "type": "source",
+        "title": "Vạn Xuân Group: trang giới thiệu dự án Happy One Elite",
+        "url": "https://vanxuangroup.com.vn/vi/du-an/sap-trien-khai/happy-one-tam-binh.html",
+        "id": "comparison-20261212-04"
+      },
+      {
+        "type": "source",
+        "title": "Happy One Elite: thông tin tham khảo về quy mô và mật độ trên happy-one.vn",
+        "url": "https://happy-one.vn/",
+        "id": "comparison-20261212-05"
+      },
+      {
+        "type": "paragraph",
+        "body": "Hướng Việt Properties giới thiệu Palm River quy mô 1,9 ha, bốn tháp 36 tầng, hai tầng hầm. Trang Palm City hiện ghi riêng 620 căn hộ, 13 shophouse và 71 officetel. Tổng 704 sản phẩm tính từ ba nhóm không có nghĩa là 704 căn hộ ở. Cũng không lấy tổng sản phẩm hỗn hợp của Happy One Elite đặt cạnh số căn hộ riêng của Palm River để kết luận dự án nào đông người hơn.",
+        "id": "comparison-20261212-06"
+      },
+      {
+        "type": "source",
+        "title": "Hướng Việt Properties: quy mô và tổ chức không gian Palm River",
+        "url": "https://huongvietproperties.com/khong-gian-xanh-rong-mo-tai-can-ho-ven-song-palm-river/",
+        "id": "comparison-20261212-07"
+      },
+      {
+        "type": "source",
+        "title": "Palm City: trang Palm River, cơ cấu sản phẩm và diện tích căn",
+        "url": "https://palm-city.com.vn/palm-river/",
+        "id": "comparison-20261212-08"
+      },
+      {
+        "type": "table",
+        "title": "Bảy tiêu chí so sánh, đối chiếu nguồn ngày 12/12/2026",
+        "rows": [
+          [
+            "Tiêu chí",
+            "Happy One Elite",
+            "Palm River"
+          ],
+          [
+            "Quy mô được giới thiệu",
+            "Khoảng 8.760,7 m²; 25 tầng nổi, hai hầm; 784 sản phẩm hỗn hợp theo happy-one.vn",
+            "1,9 ha; bốn tháp 36 tầng, hai hầm theo Hướng Việt Properties"
+          ],
+          [
+            "Mật độ xây dựng",
+            "Kênh happy-one.vn nêu 39,87%; chưa đối soát hồ sơ định nghĩa chỉ tiêu",
+            "Nguồn Hướng Việt nêu hơn 60% cây xanh, mặt nước và không gian công cộng; không tự quy đổi thành chỉ tiêu mật độ"
+          ],
+          [
+            "Vị trí",
+            "Khu Tam Bình; khảo sát hành trình từ cổng trên đường Tam Bình",
+            "Phường Bình Trưng, trong Palm City; khảo sát lối tiếp cận từ Nam Rạch Chiếc"
+          ],
+          [
+            "Mặt bằng hai phòng ngủ",
+            "Kênh Vạn Xuân Service giới thiệu 69,80–71,01 m²; cần xác nhận cơ sở diện tích theo mã căn",
+            "Trang Palm City có ví dụ 84,9 m² tim tường / 75,8 m² thông thủy"
+          ],
+          [
+            "Bàn giao",
+            "Chưa có phụ lục theo căn để xác nhận toàn bộ vật liệu, thiết bị",
+            "Cùng giới hạn; phối cảnh và trang trí nhà mẫu chưa phải danh mục hợp đồng"
+          ],
+          [
+            "Pháp lý",
+            "Đối chiếu tên pháp lý Vạn Xuân Tam Bình, bên ký và chức năng từng sản phẩm",
+            "Đối chiếu pháp nhân, tháp, chức năng căn hộ, shophouse hoặc officetel"
+          ],
+          [
+            "Hiệu suất khai thác",
+            "Cần tổng tiền thực trả và giao dịch thuê đúng loại căn",
+            "Cùng bộ đầu vào; chưa đủ căn cứ xếp hạng lợi suất thị trường"
+          ]
+        ],
+        "id": "comparison-20261212-09"
+      },
+      {
+        "type": "paragraph",
+        "body": "Các trang thị trường có thể dùng một khối công trình, hai tháp hoặc hai phân khu để mô tả Happy One Elite. Số lượng gọi tên không phản ánh trực tiếp số sảnh và lõi thang. Khi thẩm định, cần đánh dấu trên bản vẽ đúng cửa căn, sảnh, đường thoát và luồng giao nhận; không dự báo thời gian chờ thang bằng cách chia tổng sản phẩm cho số tầng.",
+        "id": "comparison-20261212-10"
+      },
+      {
+        "type": "heading",
+        "title": "2. Mật độ đất và mật độ sử dụng trả lời hai câu hỏi khác nhau",
+        "id": "comparison-20261212-11"
+      },
+      {
+        "type": "paragraph",
+        "body": "Tỷ lệ 39,87% trên happy-one.vn là thông tin quảng bá cần kiểm tra phạm vi tính. Con số hơn 60% cây xanh, mặt nước và không gian công cộng do Hướng Việt công bố cũng không tự xác định mật độ khối đế hoặc khối tháp. Hai tỷ lệ này chưa phải cặp chỉ tiêu cùng định nghĩa. Không thể lấy 100% trừ phần cảnh quan để thay một chỉ tiêu quy hoạch đã duyệt.",
+        "id": "comparison-20261212-12"
+      },
+      {
+        "type": "paragraph",
+        "body": "Đối với Happy One Elite, trọng tâm kiểm tra là cách các chức năng ở, lưu trú và thương mại chia lối vào, thang, bãi xe và chi phí vận hành. Một căn có bố trí giống căn hộ chưa đủ để xác định chức năng được phép sử dụng. Phải nối mã căn với bản vẽ và hồ sơ tương ứng, đặc biệt khi giỏ hàng có nhiều nhóm sản phẩm trong cùng tổ hợp.",
+        "id": "comparison-20261212-13"
+      },
+      {
+        "type": "paragraph",
+        "body": "Hướng Việt giới thiệu Palm River khoảng 4–6 căn mỗi tầng và gần 80% là căn góc. Đây là định hướng thiết kế, chưa đại diện cho mọi tầng và loại sản phẩm. Người mua vẫn phải kiểm tra sơ đồ tầng được chào, hướng nắng, cửa sổ đối diện, phòng rác và đường vận chuyển đồ. Mặt thoáng thứ hai có giá trị khi bố trí phòng và giải pháp che nắng cho phép sử dụng thuận tiện.",
+        "id": "comparison-20261212-14"
+      },
+      {
+        "type": "paragraph",
+        "body": "Với cả hai dự án, cần hỏi rõ tiện ích nào thuộc phạm vi sử dụng chung, hạng mục nào cần mua dịch vụ và thời điểm có thể đưa vào vận hành. Phối cảnh không xác định toàn bộ quyền sử dụng đất hoặc mức phí tương lai. Khoảng mở nhìn thấy trên bản đồ cũng chưa đồng nghĩa phần cảnh quan dành riêng cho cư dân của sản phẩm được chọn.",
+        "id": "comparison-20261212-15"
+      },
+      {
+        "type": "heading",
+        "title": "3. Hai phòng ngủ: đưa diện tích về cùng cơ sở rồi mới so vốn",
+        "id": "comparison-20261212-16"
+      },
+      {
+        "type": "paragraph",
+        "body": "Vạn Xuân Service giới thiệu Happy One Elite có loại 2BR diện tích 69,80–71,01 m². Đây là website của đơn vị phân phối, không phải trang doanh nghiệp chủ đầu tư. Bài chưa có cặp diện tích tim tường và thông thủy cho đúng mã căn trong báo giá, nên không dùng dải này để tính phần trăm rộng hơn hoặc đơn giá sử dụng so trực tiếp với Palm River.",
+        "id": "comparison-20261212-17"
+      },
+      {
+        "type": "source",
+        "title": "Vạn Xuân Service: loại căn và dải diện tích Happy One Elite",
+        "url": "https://happyoneelite.com.vn/",
+        "id": "comparison-20261212-18"
+      },
+      {
+        "type": "source",
+        "title": "Vạn Xuân Service: đơn vị vận hành website và phạm vi thông tin",
+        "url": "https://happyoneelite.com.vn/gioi-thieu/",
+        "id": "comparison-20261212-19"
+      },
+      {
+        "type": "paragraph",
+        "body": "Trang Palm City ghi một loại hai phòng ngủ có 84,9 m² tim tường và 75,8 m² thông thủy. Chênh lệch 9,1 m²; diện tích thông thủy bằng khoảng 89,28% diện tích tim tường. Phép tính chỉ mô tả ví dụ trên trang, chưa đại diện cho mọi căn hai phòng ngủ. Mọi tỷ số so giá cần giữ đúng loại diện tích đã ghi trong báo giá.",
+        "id": "comparison-20261212-20"
+      },
+      {
+        "type": "table",
+        "title": "Ba bước kiểm tra một cặp căn hai phòng ngủ",
+        "rows": [
+          [
+            "Bước",
+            "Tài liệu hoặc phép thử",
+            "Kết quả cần có"
+          ],
+          [
+            "Chốt loại sản phẩm",
+            "Mã căn, chức năng trong hồ sơ, tầng và diện tích đo",
+            "Hai sản phẩm phù hợp cùng mục đích sử dụng"
+          ],
+          [
+            "Đặt cùng bộ đồ lên bản vẽ",
+            "Giường, tủ, bàn ăn, bàn làm việc, máy giặt; kiểm tra cửa và lối đi",
+            "Biết diện tích tăng thêm dùng được vào việc gì"
+          ],
+          [
+            "So tổng tiền sử dụng",
+            "Giá thực trả cùng thuế phí, phần hoàn thiện còn thiếu và dự phòng",
+            "Chi phí để chuyển vào hoặc đón khách thuê, không chỉ giá chào trên m²"
+          ]
+        ],
+        "id": "comparison-20261212-21"
+      },
+      {
+        "type": "paragraph",
+        "body": "Một gia đình có hai người làm việc tại nhà nên thử hai vị trí ngồi độc lập, độ sâu bàn và lối đi khi kéo ghế. Gia đình có trẻ nhỏ cần thử khoảng trống quanh giường và tủ thay vì chỉ đếm phòng. Phần “+” trên tên loại căn chỉ có giá trị theo nhu cầu khi kích thước, thông gió và bố trí đồ đáp ứng công năng dự kiến; không mặc định đó là thêm một phòng ngủ.",
+        "id": "comparison-20261212-22"
+      },
+      {
+        "type": "paragraph",
+        "body": "Nếu căn lớn hơn làm tổng tiền mua và hoàn thiện tăng, hãy tách khoản tăng thành diện tích dùng được, chất lượng hoàn thiện và vị trí cụ thể. Người mua có thể sẵn sàng trả thêm để ở, nhưng khoản trả thêm đó không bảo đảm người thuê chấp nhận cùng mức chênh. Hai quyết định cần hai bộ tiêu chí riêng.",
+        "id": "comparison-20261212-23"
+      },
+      {
+        "type": "heading",
+        "title": "4. Vị trí, tiêu chuẩn bàn giao và hồ sơ phải đến đúng sản phẩm",
+        "id": "comparison-20261212-24"
+      },
+      {
+        "type": "image",
+        "src": "/assets/palm-river/sales/palm-river-master-aerial-super-hd.jpg",
+        "alt": "Phối cảnh tổng thể Palm River ven sông có nhận diện tên dự án",
+        "caption": "Palm River: phối cảnh tổng thể từ kho ảnh dự án Realness.vn. Chữ quảng bá về tầm nhìn trên ảnh không xác lập quyền nhìn lâu dài; công trình xung quanh và cảnh quan cần được đối chiếu quy hoạch, hiện trạng.",
+        "url": "https://staging.realness.vn/assets/palm-river/sales/palm-river-master-aerial-super-hd.jpg",
+        "cleanUrl": "/assets/palm-river/sales/palm-river-master-aerial-super-hd.jpg",
+        "aspectRatio": "16:9",
+        "id": "comparison-20261212-25"
+      },
+      {
+        "type": "paragraph",
+        "body": "Happy One Elite phù hợp để bắt đầu khảo sát nếu lịch sinh hoạt xoay quanh Tam Bình và các địa điểm người mua thường đến trong khu vực. Palm River đặt câu hỏi khác: lối ra vào Palm City có khớp nơi làm việc, trường học và lịch di chuyển của gia đình hay không. Bài không dùng số phút quảng bá làm kết quả đo. Cần đi thử từ cổng đến đích vào cả giờ đi và giờ về, kể cả đoạn vào hầm và quay đầu.",
+        "id": "comparison-20261212-26"
+      },
+      {
+        "type": "paragraph",
+        "body": "Về tiêu chuẩn bàn giao, cần một bảng đối chiếu theo nhóm: cửa và kính, sàn và trần, bếp, điều hòa, thiết bị vệ sinh, điện nước và hệ điều khiển. Ghi rõ món nào có, món nào mua thêm, tiêu chuẩn thay thế và điều kiện bảo hành. Tên thương hiệu xuất hiện trên nhà mẫu chưa xác định được đầy đủ nghĩa vụ khi nhận căn đã chọn.",
+        "id": "comparison-20261212-27"
+      },
+      {
+        "type": "paragraph",
+        "body": "Tổng vốn khai thác phải cộng nội thất rời, thiết bị thiếu, thi công, vận chuyển và thời gian hoàn thiện. Cần phân biệt chi phí mua ban đầu với dự phòng thay thế hàng năm để không khấu trừ hai lần cùng một khoản. Gói tặng thiết bị chỉ nên đưa vào phép tính sau khi biết sản phẩm áp dụng, thông số, cách giao và điều kiện nhận.",
+        "id": "comparison-20261212-28"
+      },
+      {
+        "type": "paragraph",
+        "body": "Trang phân phối Happy One Elite gọi tên pháp lý là Chung cư cao tầng Vạn Xuân Tam Bình. Khi nhận hồ sơ, phải nối tên này với đúng pháp nhân, khu đất, bản vẽ và mã sản phẩm. Với Palm River, cần tách tài liệu của phân khu đang mua khỏi hồ sơ của các phân khu khác trong Palm City. Việc một phân khu khác đã có cư dân hoặc nhận giấy chứng nhận không xác nhận trạng thái hồ sơ của căn được chào hôm nay.",
+        "id": "comparison-20261212-29"
+      },
+      {
+        "type": "paragraph",
+        "body": "Bài chưa kiểm tra đầy đủ bản gốc hồ sơ, phụ lục và điều kiện giao dịch của từng sản phẩm, nên không kết luận bên nào an toàn pháp lý hơn hoặc xác nhận mốc bàn giao. Bộ tài liệu cần yêu cầu gồm đất đai, quy hoạch, xây dựng, chức năng sản phẩm, điều kiện giao dịch và nghĩa vụ của bên ký tương ứng với giai đoạn giao dịch. Thông tin doanh nghiệp và thành tích dự án trước có thể giúp đặt câu hỏi, nhưng không thay các tài liệu của dự án này.",
+        "id": "comparison-20261212-30"
+      },
+      {
+        "type": "heading",
+        "title": "5. Thử vốn cho thuê bằng tiền thực nhận, không bằng giá chào",
+        "id": "comparison-20261212-31"
+      },
+      {
+        "type": "paragraph",
+        "body": "Chưa có mẫu hợp đồng thuê và giá giao dịch tương đương đủ để xếp hạng lợi suất của hai dự án. Hai phương án A và B sau đây là giả định độc lập do tác giả đặt, không gán cho Happy One Elite hoặc Palm River. Bảng mô tả một năm đã vận hành, chưa tính thuế, vay, tăng giá, chi phí bán và thời gian chờ nhận nhà. Tổng vốn gồm mua và chuẩn bị nội thất.",
+        "id": "comparison-20261212-32"
+      },
+      {
+        "type": "table",
+        "title": "Hai phương án giả định: lợi suất gần nhau dù ngân sách khác nhau",
+        "rows": [
+          [
+            "Đầu vào / kết quả",
+            "Phương án A giả định",
+            "Phương án B giả định"
+          ],
+          [
+            "Tổng vốn mua và hoàn thiện",
+            "3,6 tỷ đồng",
+            "6 tỷ đồng"
+          ],
+          [
+            "Tiền thuê khi có khách",
+            "13 triệu đồng/tháng",
+            "22 triệu đồng/tháng"
+          ],
+          [
+            "Thời gian có khách quy đổi",
+            "10,5 tháng/năm",
+            "10,5 tháng/năm"
+          ],
+          [
+            "Chi phí năm chủ nhà chịu",
+            "24 triệu đồng",
+            "36 triệu đồng"
+          ],
+          [
+            "Thu nhập sau chi phí mô hình",
+            "13 × 10,5 − 24 = 112,5 triệu đồng",
+            "22 × 10,5 − 36 = 195 triệu đồng"
+          ],
+          [
+            "Tỷ suất trước thuế và lãi vay",
+            "3,13%/năm",
+            "3,25%/năm"
+          ],
+          [
+            "Nếu có khách ít hơn một tháng",
+            "99,5 triệu đồng; 2,76%/năm",
+            "173 triệu đồng; 2,88%/năm"
+          ]
+        ],
+        "id": "comparison-20261212-33"
+      },
+      {
+        "type": "paragraph",
+        "body": "Thời gian 10,5 tháng là lượng thuê quy đổi trong một năm, đã trừ các khoảng trống; không phải cam kết lấp đầy. Chi phí năm giả định gồm khoản chủ nhà chịu về vận hành, tìm khách và dự phòng thiết bị. Tiền cọc của khách chưa tính là thu nhập. Nếu phí môi giới, thời gian miễn tiền thuê hoặc chi phí sửa chữa khác dự kiến, cần thay đầu vào thay vì giữ tỷ suất trong bảng.",
+        "id": "comparison-20261212-34"
+      },
+      {
+        "type": "paragraph",
+        "body": "Với mục tiêu minh họa 3% trước thuế và lãi vay, phương án A cần thu nhập sau chi phí 108 triệu đồng; mức thuê cần đạt là (108 + 24) / 10,5 ≈ 12,57 triệu đồng/tháng. Phương án B cần 180 triệu đồng sau chi phí; mức thuê tương ứng khoảng 20,57 triệu đồng/tháng. Đây là hai ngưỡng để đi tìm bằng chứng thị trường, không phải dự báo hoặc chào thuê tại hai dự án.",
+        "id": "comparison-20261212-35"
+      },
+      {
+        "type": "paragraph",
+        "body": "Phương án B dùng thêm 2,4 tỷ đồng vốn để tạo thêm 82,5 triệu đồng thu nhập sau chi phí trong kịch bản cơ sở. Tỷ số phần thu nhập tăng thêm trên phần vốn tăng thêm là khoảng 3,44%/năm, trước thuế và vay. Nó giúp hỏi phần tiền tăng thêm đang mua được gì; chưa phải tỷ suất hoàn vốn nội bộ hoặc kết luận nên chọn tài sản đắt hơn.",
+        "id": "comparison-20261212-36"
+      },
+      {
+        "type": "paragraph",
+        "body": "Nếu mua bằng vốn vay, phải đưa từng khoản giải ngân, lãi, gốc và phí vào lịch tháng. Nếu sản phẩm chưa nhận nhà, cần thêm thời gian chờ, các khoản đóng trước khai thác và ngày bắt đầu tìm khách. Một tỷ suất của năm vận hành ổn định chưa phản ánh hiệu quả từ ngày trả tiền đầu tiên. Khi thẩm định nên thử thêm việc nhận nhà chậm và chi phí hoàn thiện vượt ngân sách.",
+        "id": "comparison-20261212-37"
+      },
+      {
+        "type": "heading",
+        "title": "6. Điều kiện để chọn được một cặp căn đáng so sánh",
+        "id": "comparison-20261212-38"
+      },
+      {
+        "type": "paragraph",
+        "body": "Với nhu cầu ở, Happy One Elite đáng khảo sát khi hành trình Tam Bình và công năng căn được chào đáp ứng gia đình trong ngân sách. Palm River đáng khảo sát khi cần lựa chọn trong Palm City và diện tích sử dụng thực tế tạo lợi ích tương xứng tổng vốn cần bỏ ra. Hai hướng này đều cần vượt qua kiểm tra chức năng sản phẩm, hồ sơ và thời hạn cần nhà trước khi cân nhắc tiện ích hoặc cảnh quan.",
+        "id": "comparison-20261212-39"
+      },
+      {
+        "type": "paragraph",
+        "body": "Với nhu cầu cho thuê, hãy chốt một mã căn mỗi bên, cùng ngày báo giá và cùng cơ sở thuế phí. Thu thập giao dịch thuê tương đồng về diện tích, nội thất và thời điểm; ghi riêng tiền chủ nhà thực nhận. Nếu chưa chứng minh được mức thuê cần có, phần lợi suất phải giữ là giả định. Chọn theo một sản phẩm và lịch dòng tiền cụ thể sẽ hữu ích hơn chọn theo tổng quy mô hoặc mức giá khởi điểm của cả dự án.",
+        "id": "comparison-20261212-40"
+      }
+    ],
+    "faq": [
+      {
+        "question": "784 sản phẩm Happy One Elite có so ngang với 620 căn hộ Palm River không?",
+        "answer": "Không nên so trực tiếp. Một số là tổng sản phẩm hỗn hợp trên kênh giới thiệu, số còn lại là nhóm căn hộ. Cần cùng định nghĩa và cơ cấu theo hồ sơ trước khi đánh giá mật độ sử dụng."
+      },
+      {
+        "question": "Căn hai phòng ngủ Palm River có chắc rộng hơn Happy One Elite không?",
+        "answer": "Chưa kết luận từ các dải diện tích khác cơ sở. Ví dụ Palm River có cả tim tường và thông thủy; cần cặp số tương ứng của đúng mã căn Happy One Elite trước khi tính chênh lệch."
+      },
+      {
+        "question": "Mức thuê 12,57 và 20,57 triệu đồng có phải giá thị trường không?",
+        "answer": "Không. Đây là ngưỡng từ hai phương án giả định với mục tiêu 3%, có khách 10,5 tháng và chi phí năm đã nêu; cần thay bằng giá và chi phí có bằng chứng."
+      },
+      {
+        "question": "Bài đã xác nhận pháp lý và tiêu chuẩn bàn giao chưa?",
+        "answer": "Chưa. Nguồn công khai và phối cảnh chưa thay bộ hồ sơ, điều kiện giao dịch và phụ lục của từng sản phẩm. Bài không xếp hạng an toàn pháp lý hoặc cam kết ngày nhận nhà."
+      }
+    ]
+  },
+  {
+    "id": "staging-finance-20261212-giai-ngan-tien-do",
+    "slug": "giai-ngan-theo-tien-do-lai-vay-the-prive-green-skyline-20261212",
+    "legacySlugs": [],
+    "title": "Giải ngân theo tiến độ: tính lãi vay tại The Privé và Green Skyline",
+    "summary": "Hạn mức 3 tỷ đồng chưa phải dư nợ 3 tỷ ngay từ đầu. Với bốn đợt giải ngân giả định trong năm 2027 và lãi suất 10%, tổng lãi phát sinh là 188,22 triệu đồng; ngân sách vẫn phải chịu mức lãi cao hơn ở các tháng cuối năm.",
+    "topic": "finance",
+    "contentType": "analysis",
+    "status": "staging",
+    "workflow_status": "staging",
+    "originalUrl": "https://staging.realness.vn/phan-tich/giai-ngan-theo-tien-do-lai-vay-the-prive-green-skyline-20261212/",
+    "sourceName": "Thanh Trúc",
+    "authorName": "Thanh Trúc",
+    "authorId": "thanh-truc",
+    "readingTime": "8 phút",
+    "sourceRefs": [
+      "https://realness.vn/du-an/the-prive/",
+      "https://realness.vn/du-an/green-skyline/",
+      "https://techcombank.com/khach-hang-ca-nhan/vay/vay-mua-nha/vay-mua-nha-du-an-truc-tiep-tu-chu-dau-tu"
+    ],
+    "publishedAt": "12/12/2026",
+    "modifiedAt": "12/12/2026",
+    "relatedEntityIds": [
+      "the-prive",
+      "green-skyline"
+    ],
+    "parentProjectSlug": "the-prive",
+    "parentProjectName": "The Privé & Green Skyline",
+    "disclosure": "Mô hình giải ngân giả định, tính lãi phát sinh trước phân bổ hỗ trợ; không xác nhận hiệu lực ưu đãi hoặc lịch vay của hai dự án.",
+    "canonical": true,
+    "heroImage": "/assets/the-prive/gia-ban-chinh-sach.jpg",
+    "heroImageUrl": "https://staging.realness.vn/assets/the-prive/gia-ban-chinh-sach.jpg",
+    "secondaryImageUrl": "https://staging.realness.vn/assets/green-skyline/bang-gia-va-chinh-sach-ban-hang-green-skyline.webp",
+    "images": [
+      {
+        "src": "/assets/the-prive/gia-ban-chinh-sach.jpg",
+        "alt": "Bảng giá và chính sách thanh toán The Privé ghi hỗ trợ vay 70%",
+        "caption": "Tư liệu The Privé ghi hỗ trợ vay 70%, lãi ưu đãi 0% trong 24 tháng và ân hạn gốc 5 năm. Ảnh chưa cung cấp lịch giải ngân từng đợt hoặc xác nhận hiệu lực cho căn hộ cụ thể.",
+        "url": "https://staging.realness.vn/assets/the-prive/gia-ban-chinh-sach.jpg",
+        "aspectRatio": "16:9",
+        "cleanUrl": "/assets/the-prive/gia-ban-chinh-sach.jpg"
+      },
+      {
+        "src": "/assets/green-skyline/bang-gia-va-chinh-sach-ban-hang-green-skyline.webp",
+        "alt": "Bảng giá và chính sách Green Skyline ghi vay 50 đến 70 phần trăm",
+        "caption": "Tư liệu Green Skyline ghi vay 50–70% và ưu đãi lãi trong 18–24 tháng. Cần đối chiếu thông báo thanh toán, khế ước và ngày thực giải ngân; ảnh chưa xác định các mốc này.",
+        "url": "https://staging.realness.vn/assets/green-skyline/bang-gia-va-chinh-sach-ban-hang-green-skyline.webp",
+        "aspectRatio": "16:9",
+        "cleanUrl": "/assets/green-skyline/bang-gia-va-chinh-sach-ban-hang-green-skyline.webp"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "heading",
+        "id": "finance-20261212-01",
+        "title": "1. Tỷ lệ vay trên ảnh chính sách chưa cho biết tiền lãi từng kỳ"
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261212-02",
+        "body": "Khi mua căn hộ thanh toán theo tiến độ, người mua cần biết ngân hàng đã chuyển bao nhiêu tiền và từ ngày nào. Hạn mức được phê duyệt là giới hạn khoản vay theo các điều kiện đã thỏa thuận. Dư nợ để tính lãi là số tiền thực tế đã giải ngân còn chưa hoàn trả trong từng khoảng thời gian. Hai con số chỉ bằng nhau khi đã giải ngân đủ và chưa trả gốc."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261212-03",
+        "body": "Ảnh chính sách trong kho Realness.vn ghi The Privé hỗ trợ vay 70%, ưu đãi lãi 0% trong 24 tháng và ân hạn gốc 5 năm. Ảnh Green Skyline ghi vay 50–70%, ưu đãi lãi 18–24 tháng. Các tư liệu này liên quan trực tiếp đến cơ cấu vốn mua nhà nhưng chưa thể hiện ngày giải ngân, dư nợ từng đợt, người chịu lãi hoặc hiệu lực ưu đãi đối với một căn hộ cụ thể."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261212-04",
+        "body": "Vì vậy, bài không lấy tỷ lệ giới thiệu để xác nhận hạn mức hiện hành hoặc lịch thanh toán của hai dự án. Mô hình dưới đây dùng cùng hạn mức chuẩn hóa 3 tỷ đồng, nhằm chỉ ra tác động của thời điểm giải ngân. Nó không phải lịch HĐMB, báo giá căn hộ hay chấp thuận tín dụng của The Privé hoặc Green Skyline."
+      },
+      {
+        "type": "heading",
+        "id": "finance-20261212-05",
+        "title": "2. Mô hình bốn đợt giải ngân, tính đúng số ngày"
+      },
+      {
+        "type": "table",
+        "id": "finance-20261212-06",
+        "caption": "Các giả định dùng để tách riêng tác động của giải ngân",
+        "headers": [
+          "Biến số",
+          "Giá trị và giới hạn"
+        ],
+        "rows": [
+          [
+            "Khoảng tính toán",
+            "Từ đầu ngày 01/01/2027 đến đầu ngày 01/01/2028, tổng 365 ngày"
+          ],
+          [
+            "Hạn mức và tổng vốn rút",
+            "3.000 triệu đồng; rút đủ vào đợt cuối"
+          ],
+          [
+            "Các đợt giải ngân",
+            "750 triệu đồng vào đầu ngày 01/01, 01/04, 01/07 và 01/10/2027"
+          ],
+          [
+            "Lãi suất",
+            "10%/năm giữ nguyên; đầu vào mô phỏng, không phải biểu lãi ngân hàng"
+          ],
+          [
+            "Gốc và lãi trong năm",
+            "Chưa trả gốc trong toàn khoảng; lãi thanh toán riêng, không cộng vào gốc"
+          ],
+          [
+            "Phạm vi tiền lãi",
+            "Lãi phát sinh trước phân bổ hỗ trợ; chưa tính phí hoặc thuế liên quan"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261212-07",
+        "body": "Công thức cho mỗi khoảng không đổi dư nợ: lãi = dư nợ × 10% × số ngày/365. Ngày giải ngân bắt đầu được tính; ngày kết thúc khoảng thuộc khoảng tiếp theo. Chẳng hạn, 01/01 đến 01/04 có 90 ngày, còn 01/07 đến 01/10 có 92 ngày. Không chia cả bốn quý thành các khoảng 90 ngày nếu muốn tái hiện đúng một năm lịch."
+      },
+      {
+        "type": "table",
+        "id": "finance-20261212-08",
+        "caption": "Dư nợ và lãi phát sinh theo từng khoảng — triệu đồng",
+        "headers": [
+          "Khoảng tính, loại ngày cuối",
+          "Ngày",
+          "Rút thêm đầu khoảng",
+          "Dư nợ trong khoảng",
+          "Lãi phát sinh"
+        ],
+        "rows": [
+          [
+            "01/01–01/04/2027",
+            "90",
+            "750",
+            "750",
+            "18,49"
+          ],
+          [
+            "01/04–01/07/2027",
+            "91",
+            "750",
+            "1.500",
+            "37,40"
+          ],
+          [
+            "01/07–01/10/2027",
+            "92",
+            "750",
+            "2.250",
+            "56,71"
+          ],
+          [
+            "01/10/2027–01/01/2028",
+            "92",
+            "750",
+            "3.000",
+            "75,62"
+          ],
+          [
+            "Tổng",
+            "365",
+            "3.000",
+            "Không cộng các mức dư nợ",
+            "188,22"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261212-09",
+        "body": "Khoản lãi 188,22 triệu đồng là tổng phát sinh của cả năm, không phải lịch thu lãi hàng quý. Ngân hàng có thể thu theo kỳ riêng được quy định trong hồ sơ vay. Dư nợ cuối năm vẫn là 3 tỷ đồng trong mô hình, vì toàn bộ các đợt mới chỉ làm tăng số đã vay và chưa có khoản hoàn gốc nào."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261212-10",
+        "body": "Có thể kiểm tra bằng dư nợ bình quân theo ngày: (750 × 90 + 1.500 × 91 + 2.250 × 92 + 3.000 × 92)/365 = 1.882,19 triệu đồng. Nhân bình quân này với 10% cho ra 188,22 triệu đồng. Lấy trung bình cộng đơn giản bốn mức dư nợ sẽ bỏ qua khác biệt số ngày giữa các khoảng."
+      },
+      {
+        "type": "image",
+        "id": "finance-20261212-11",
+        "src": "/assets/green-skyline/bang-gia-va-chinh-sach-ban-hang-green-skyline.webp",
+        "alt": "Bảng giá và chính sách Green Skyline ghi vay 50 đến 70 phần trăm",
+        "caption": "Tư liệu Green Skyline ghi vay 50–70% và ưu đãi lãi trong 18–24 tháng. Cần đối chiếu thông báo thanh toán, khế ước và ngày thực giải ngân; ảnh chưa xác định các mốc này.",
+        "url": "https://staging.realness.vn/assets/green-skyline/bang-gia-va-chinh-sach-ban-hang-green-skyline.webp"
+      },
+      {
+        "type": "heading",
+        "id": "finance-20261212-12",
+        "title": "3. So với giải ngân đủ ngay từ đầu, chênh lệch nằm ở đâu?"
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261212-13",
+        "body": "Nếu cả 3 tỷ đồng được giải ngân ngay 01/01/2027 và không trả gốc trong năm, cùng lãi 10% và cùng quy ước 365 ngày, tổng lãi là 300 triệu đồng. So với bốn đợt, số lãi phát sinh cao hơn 111,78 triệu đồng. Cả hai tình huống đều đạt dư nợ cuối năm 3 tỷ; chúng khác nhau ở thời gian mỗi đồng vốn bắt đầu chịu lãi."
+      },
+      {
+        "type": "table",
+        "id": "finance-20261212-14",
+        "caption": "Cùng hạn mức và dư nợ cuối năm — triệu đồng",
+        "headers": [
+          "Chỉ tiêu",
+          "Bốn đợt giả định",
+          "Giải ngân đủ 01/01"
+        ],
+        "rows": [
+          [
+            "Tổng tiền đã vay cuối năm",
+            "3.000,00",
+            "3.000,00"
+          ],
+          [
+            "Dư nợ bình quân theo ngày",
+            "1.882,19",
+            "3.000,00"
+          ],
+          [
+            "Lãi phát sinh cả năm",
+            "188,22",
+            "300,00"
+          ],
+          [
+            "Lãi tháng 12, 31 ngày",
+            "25,48",
+            "25,48"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261212-15",
+        "body": "Chênh lệch 111,78 triệu đồng không phải khoản tiết kiệm mà người mua được tự do lựa chọn trong mọi hợp đồng. Thông báo thanh toán, điều kiện giải ngân và thỏa thuận với ngân hàng quyết định khi nào vốn phải được chuyển. So sánh này không cho phép người mua chậm thanh toán đến hạn hoặc mặc định bên bán chấp nhận đổi tiến độ."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261212-16",
+        "body": "Ở chiều ngược lại, nếu đợt 750 triệu đồng dự kiến ngày 01/10 được chuyển lên ngày 01/09, dư nợ tăng sớm 30 ngày. Lãi tăng 750 × 10% × 30/365 = 6,16 triệu đồng; tổng năm thành 194,38 triệu đồng. Đây là phép thử riêng trên cùng các giả định, chưa xét ưu đãi có thể thay đổi theo ngày giải ngân."
+      },
+      {
+        "type": "heading",
+        "id": "finance-20261212-17",
+        "title": "4. Lãi bình quân thấp không thay cho ngân sách tháng cao nhất"
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261212-18",
+        "body": "Chia 188,22 triệu cho 12 tháng được khoảng 15,68 triệu đồng/tháng. Con số bình quân đó hữu ích khi so tổng chi năm, nhưng không đủ để chuẩn bị tiền cho kỳ cuối. Tháng 12 có 31 ngày và dư nợ 3 tỷ đồng nên lãi phát sinh là 3.000 × 10% × 31/365 = 25,48 triệu đồng, cao hơn bình quân khoảng 9,79 triệu đồng."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261212-19",
+        "body": "Nếu người mua tự trả toàn bộ lãi theo các kỳ tháng trùng tháng lịch của mô hình, khoản dự trù cần tăng theo các lần giải ngân. Nếu lãi đang được chi trả hộ, phải tách phần hỗ trợ khỏi tiền người mua tự chi và xác định kỳ đầu sau hỗ trợ. Không được lấy lãi bình quân của năm giải ngân từng đợt làm mức trả nợ ổn định cho các năm sau, khi dư nợ có thể đã đầy đủ và gốc bắt đầu đến hạn."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261212-20",
+        "body": "Tương tự, ân hạn gốc chỉ là giả định về thời điểm trả gốc trong phép tính, không phải kết luận người mua được miễn lãi. Bài chưa cộng sinh hoạt, các đợt vốn tự có, phí và nghĩa vụ khác. Một ngân sách thực tế phải đặt từng khoản vào đúng ngày chi thay vì chỉ so tổng tiền cả năm."
+      },
+      {
+        "type": "heading",
+        "id": "finance-20261212-21",
+        "title": "5. Đọc khoản hỗ trợ trên từng đợt nhận nợ"
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261212-22",
+        "body": "Nguồn chính thức Techcombank nêu việc phối hợp giải ngân theo các đợt thanh toán và tính lãi theo dư nợ thực tế, số ngày trong kỳ. Lịch gốc, lãi cần đối chiếu hợp đồng tín dụng và khế ước nhận nợ. Tham chiếu: https://techcombank.com/khach-hang-ca-nhan/vay/vay-mua-nha/vay-mua-nha-du-an-truc-tiep-tu-chu-dau-tu"
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261212-23",
+        "body": "Nguồn trên phục vụ cách đọc hồ sơ, không chứng minh Techcombank tài trợ The Privé hay Green Skyline. Với bên cho vay thực tế, cần xác nhận thời điểm bắt đầu tính hỗ trợ và ngày kết thúc: áp chung cho khoản vay hay riêng từng khế ước, theo số tháng hay một ngày cố định. Đợt giải ngân muộn không mặc nhiên được cộng thêm đủ số tháng ưu đãi từ ngày rút tiền."
+      },
+      {
+        "type": "table",
+        "id": "finance-20261212-24",
+        "caption": "Đối chiếu trước mỗi lần giải ngân",
+        "headers": [
+          "Thông tin",
+          "Cần khớp với dữ liệu nào"
+        ],
+        "rows": [
+          [
+            "Tiền đến hạn cho bên bán",
+            "Thông báo thanh toán, lịch HĐMB và số vốn tự có phải nộp"
+          ],
+          [
+            "Số rút từng đợt, ngày giá trị",
+            "Khế ước, chứng từ giải ngân và số đã chuyển thực tế"
+          ],
+          [
+            "Dư nợ mở đầu kỳ",
+            "Tổng giải ngân lũy kế trừ gốc đã hoàn trả"
+          ],
+          [
+            "Lãi và số ngày",
+            "Mức lãi áp dụng, ngày đổi lãi và quy tắc tính ngày trong hồ sơ"
+          ],
+          [
+            "Hỗ trợ lãi",
+            "Phạm vi khoản được hỗ trợ, điều kiện, người chi trả và hạn kết thúc"
+          ],
+          [
+            "Tiền người mua phải chuẩn bị",
+            "Gốc đến hạn, lãi tự trả, phí và các nghĩa vụ riêng theo ngày"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261212-25",
+        "body": "Đối với hai dự án đang xét, hai ảnh chính sách là điểm khởi đầu để đặt câu hỏi; lịch giải ngân được ký mới là dữ liệu để tính tiền. Hạn mức giúp xác định trần vốn vay, còn số đã giải ngân và thời gian tồn tại của dư nợ quyết định lãi phát sinh trong mô hình. Lập bảng theo từng đợt sẽ cho biết cả tổng chi phí năm lẫn kỳ nào cần nhiều tiền nhất."
+      },
+      {
+        "type": "heading",
+        "id": "finance-20261212-26",
+        "title": "Câu hỏi thường gặp"
+      },
+      {
+        "type": "subheading",
+        "id": "finance-20261212-27",
+        "title": "Hạn mức 3 tỷ đồng có làm phát sinh lãi trên cả 3 tỷ ngay lập tức?"
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261212-28",
+        "body": "Trong mô hình tính lãi trên dư nợ thực tế, chưa rút đủ thì không dùng toàn hạn mức làm dư nợ. Các loại phí riêng, nếu có, phải đọc theo hợp đồng."
+      },
+      {
+        "type": "subheading",
+        "id": "finance-20261212-29",
+        "title": "Lãi 188,22 triệu đồng có phải số người mua chắc chắn tự trả?"
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261212-30",
+        "body": "Không. Đó là lãi phát sinh của lịch giải ngân giả định trước khi phân bổ hỗ trợ. Phần tự trả phụ thuộc hồ sơ và điều kiện áp dụng cho khoản vay cụ thể."
+      },
+      {
+        "type": "subheading",
+        "id": "finance-20261212-31",
+        "title": "Có thể tự dời ngày giải ngân để giảm lãi không?"
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261212-32",
+        "body": "Không thể suy ra từ phép so sánh. Tiền phải đáp ứng lịch thanh toán và điều kiện được các bên thỏa thuận; bài không thay thế lịch đã ký."
+      },
+      {
+        "type": "heading",
+        "id": "finance-20261212-33",
+        "title": "Nguồn và phạm vi tính toán"
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261212-34",
+        "body": "Đối chiếu ngày 12/12/2026: ảnh chính sách The Privé và Green Skyline có sẵn trong kho Realness.vn; trang vay mua nhà dự án chính thức Techcombank dẫn ở trên. Hiệu lực ảnh với từng giao dịch chưa được xác minh. Năm 2027, hạn mức 3 tỷ, bốn ngày rút vốn, lãi 10%, không hoàn gốc và không nhập lãi đều là giả định phân tích. Số liệu chưa tính phí và không phải báo giá hoặc lịch thanh toán của hai dự án. Tính bằng số chưa làm tròn; trình bày đến hai chữ số thập phân."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Hạn mức 3 tỷ đồng có làm phát sinh lãi trên cả 3 tỷ ngay lập tức?",
+        "answer": "Trong mô hình tính lãi trên dư nợ thực tế, chưa rút đủ thì không dùng toàn hạn mức làm dư nợ. Các loại phí riêng, nếu có, phải đọc theo hợp đồng."
+      },
+      {
+        "question": "Lãi 188,22 triệu đồng có phải số người mua chắc chắn tự trả?",
+        "answer": "Không. Đó là lãi phát sinh của lịch giải ngân giả định trước khi phân bổ hỗ trợ. Phần tự trả phụ thuộc hồ sơ và điều kiện áp dụng cho khoản vay cụ thể."
+      },
+      {
+        "question": "Có thể tự dời ngày giải ngân để giảm lãi không?",
+        "answer": "Không thể suy ra từ phép so sánh. Tiền phải đáp ứng lịch thanh toán và điều kiện được các bên thỏa thuận; bài không thay thế lịch đã ký."
+      }
+    ]
+  },
+  {
+    "id": "staging-macro-20261212-happy-one-elite-ql13-fdi",
+    "slug": "happy-one-elite-quoc-lo-13-hai-nhip-ha-tang-ba-dong-von-fdi-20261212",
+    "legacySlugs": [],
+    "title": "Quốc lộ 13 và Happy One Elite: hai nhịp hạ tầng, ba dòng vốn FDI",
+    "summary": "Quốc lộ 13 có đoạn đã mở thêm làn, đoạn còn xử lý mặt bằng. Cùng lúc, vốn ngoại TP.HCM gồm cấp mới, điều chỉnh và góp vốn: mỗi dòng có độ trễ khác nhau trước khi tạo việc làm và nhu cầu nhà ở quanh Happy One Elite.",
+    "topic": "macro",
+    "contentType": "analysis",
+    "status": "staging",
+    "workflow_status": "staging",
+    "originalUrl": "https://staging.realness.vn/phan-tich/happy-one-elite-quoc-lo-13-hai-nhip-ha-tang-ba-dong-von-fdi-20261212/",
+    "sourceName": "Đăng Khoa",
+    "authorName": "Đăng Khoa",
+    "authorId": "dang-khoa",
+    "readingTime": "8 phút đọc",
+    "sourceRefs": [
+      "https://baoxaydung.vn/binh-duong-quoc-lo-13-thay-doi-dien-mao-nha-thau-tang-toc-thi-cong-nhung-hang-muc-cuoi-192261203093609127.htm",
+      "https://congan.com.vn/vu-an/phong-su/ky-3-hon-84-mat-bang-da-duoc-ban-giao-o-cua-ngo-quoc-lo-13_200127.html",
+      "https://thongkehochiminh.nso.gov.vn/uploads/01.%20Loi%20van_bcktxh_tphcm_t11-2026_signed_20261201083543_2a64857a71f445eca47e2898dbaaf39d.pdf",
+      "https://realness.vn/du-an/happy-one-elite/"
+    ],
+    "publishedAt": "12/12/2026",
+    "modifiedAt": "12/12/2026",
+    "relatedEntityIds": [
+      "happy-one-elite"
+    ],
+    "parentProjectSlug": "happy-one-elite",
+    "parentProjectName": "Happy One Elite",
+    "disclosure": "",
+    "canonical": true,
+    "heroImage": "/happy-one-elite-ket-noi-vung.jpg",
+    "heroImageUrl": "https://staging.realness.vn/happy-one-elite-ket-noi-vung.jpg",
+    "secondaryImageUrl": "https://staging.realness.vn/assets/happy-one-elite/Phoi-canh-du-an-happy-one-elite-tam-binh.jpg",
+    "images": [
+      {
+        "src": "/happy-one-elite-ket-noi-vung.jpg",
+        "alt": "Sơ đồ kết nối vùng và các điểm đến được giới thiệu quanh Happy One Elite",
+        "caption": "Sơ đồ kết nối từ tư liệu Happy One Elite. Số phút và nhãn ga metro trên hình là thông tin giới thiệu dự án; bài chưa đo kiểm hành trình hoặc xác nhận tình trạng khai thác ga.",
+        "url": "https://staging.realness.vn/happy-one-elite-ket-noi-vung.jpg",
+        "aspectRatio": "16:9",
+        "cleanUrl": "/happy-one-elite-ket-noi-vung.jpg"
+      },
+      {
+        "src": "/assets/happy-one-elite/Phoi-canh-du-an-happy-one-elite-tam-binh.jpg",
+        "alt": "Phối cảnh tổng thể các khối tháp Happy One Elite và bối cảnh đô thị xung quanh",
+        "caption": "Phối cảnh tổng thể Happy One Elite trong kho tư liệu dự án. Hình thể hiện định hướng kiến trúc và tổ chức không gian, chưa xác nhận việc hoàn thành, nghiệm thu hoặc bàn giao các hạng mục.",
+        "url": "https://staging.realness.vn/assets/happy-one-elite/Phoi-canh-du-an-happy-one-elite-tam-binh.jpg",
+        "aspectRatio": "16:9",
+        "cleanUrl": "/assets/happy-one-elite/Phoi-canh-du-an-happy-one-elite-tam-binh.jpg"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "heading",
+        "title": "1. Hai đoạn Quốc lộ 13 đang ở hai trạng thái triển khai",
+        "id": "macro-20261212-01"
+      },
+      {
+        "type": "paragraph",
+        "body": "Ghi nhận hiện trường của Báo Xây dựng ngày 03/12/2026 cho thấy đoạn cầu Vĩnh Bình – ngã tư Lê Hồng Phong dài khoảng 15 km, vốn hơn 6.255 tỷ đồng, được nâng từ 6 lên 8 làn. Xe đã đi trên phần mặt đường mới; khu vực Lái Thiêu còn thi công nhựa, cống và vỉa hè. Các cầu vượt Hòa Lân, Hữu Nghị – Bình Hòa và cầu Tân Phú vẫn thuộc phần việc tiếp theo được nguồn nêu.",
+        "id": "macro-20261212-02"
+      },
+      {
+        "type": "paragraph",
+        "body": "Nguồn: Báo Xây dựng, ghi nhận ngày 03/12/2026. https://baoxaydung.vn/binh-duong-quoc-lo-13-thay-doi-dien-mao-nha-thau-tang-toc-thi-cong-nhung-hang-muc-cuoi-192261203093609127.htm",
+        "id": "macro-20261212-03"
+      },
+      {
+        "type": "paragraph",
+        "body": "Ở đoạn cầu Bình Triệu – cầu Vĩnh Bình, Chuyên đề Công an TP.HCM công bố số liệu đến 01/11/2026: 33,36/39,54 ha đã bàn giao, với 656/1.042 hồ sơ. Tỷ lệ hơn 84% nói về diện tích mặt bằng, chưa thể dùng làm phần trăm xây lắp. Bài nguồn xuất bản tháng 12 nhưng mốc đo vẫn là đầu tháng 11.",
+        "id": "macro-20261212-04"
+      },
+      {
+        "type": "paragraph",
+        "body": "Nguồn: Chuyên đề Công an TP.HCM, số liệu mặt bằng đến 01/11/2026. https://congan.com.vn/vu-an/phong-su/ky-3-hon-84-mat-bang-da-duoc-ban-giao-o-cua-ngo-quoc-lo-13_200127.html",
+        "id": "macro-20261212-05"
+      },
+      {
+        "type": "paragraph",
+        "body": "Hai thông tin mô tả những phạm vi khác nhau. Việc một đoạn có thêm làn không đủ để kết luận mọi nút giao trên hành lang đều thông suốt. Với hành trình phải đi qua cả hai đoạn, thời gian chờ ở nút giao hoặc đoạn đang thi công có thể làm giảm lợi ích từ phần đường vừa mở rộng. Đây là nhận định về tính liên tục của hành trình, chưa phải kết quả đo tốc độ thực tế.",
+        "id": "macro-20261212-06"
+      },
+      {
+        "type": "heading",
+        "title": "2. Happy One Elite: kiểm tra đoạn tiếp cận trước khi cộng lợi ích trục chính",
+        "id": "macro-20261212-07"
+      },
+      {
+        "type": "paragraph",
+        "body": "Landing page Happy One Elite trên Realness giới thiệu vị trí tại đường Tam Bình và các kết nối tới Quốc lộ 13, Quốc lộ 1A, Phạm Văn Đồng. Điều cần xác định cho từng chuyến đi là tuyến nào thực sự được sử dụng từ cổng dự án. Một công trình trên trục vùng chỉ có ý nghĩa trực tiếp khi hành trình của cư dân đi qua phạm vi được cải thiện.",
+        "id": "macro-20261212-08"
+      },
+      {
+        "type": "paragraph",
+        "body": "Nguồn: Hồ sơ Happy One Elite trên Realness.vn. https://realness.vn/du-an/happy-one-elite/",
+        "id": "macro-20261212-09"
+      },
+      {
+        "type": "paragraph",
+        "body": "Có thể chia việc khảo sát thành ba phần: từ cổng tới trục chính, qua nút giao chuyển hướng và tới nơi làm việc. Mỗi phần cần ghi hướng đi, loại phương tiện, thời điểm và khả năng quay đầu. Nếu thời gian chờ chủ yếu nằm ở đường tiếp cận, việc tăng số làn ở đoạn xa hơn chưa đủ để suy ra mức tiết kiệm tương ứng cho cư dân.",
+        "id": "macro-20261212-10"
+      },
+      {
+        "type": "paragraph",
+        "body": "Với người làm việc theo ca, thời gian đi về còn cần đối chiếu với giờ tan ca và điều kiện giao thông tại điểm giao cắt. Người làm việc ở trung tâm có thể dùng một hành trình khác người làm việc về phía Bắc. Bài chưa có khảo sát đủ để gán số phút, bán kính đi làm hoặc mức cải thiện chung cho tất cả người ở Happy One Elite.",
+        "id": "macro-20261212-11"
+      },
+      {
+        "type": "heading",
+        "title": "3. Ba dòng vốn đăng ký có cách chuyển thành hoạt động kinh tế khác nhau",
+        "id": "macro-20261212-12"
+      },
+      {
+        "type": "paragraph",
+        "body": "Báo cáo kinh tế – xã hội tháng 11 của Thống kê TP.HCM, số liệu đến 25/11/2026, ghi nhận 1.900 dự án FDI cấp mới với 10.359 triệu USD; 342 lượt điều chỉnh tăng 5.732 triệu USD; và 1.835 trường hợp góp vốn, mua cổ phần, mua phần vốn góp với 3.790 triệu USD. Đây là các khoản vốn đăng ký, không phải số tiền đã giải ngân vào nhà ở tại Tam Bình.",
+        "id": "macro-20261212-13"
+      },
+      {
+        "type": "paragraph",
+        "body": "Nguồn: Thống kê TP.HCM, báo cáo ngày 30/11/2026, mục 4, trang 7. https://thongkehochiminh.nso.gov.vn/uploads/01.%20Loi%20van_bcktxh_tphcm_t11-2026_signed_20261201083543_2a64857a71f445eca47e2898dbaaf39d.pdf",
+        "id": "macro-20261212-14"
+      },
+      {
+        "type": "paragraph",
+        "body": "Phân tích của tác giả: dự án cấp mới có thể đi qua giai đoạn chuẩn bị cơ sở trước khi tuyển dụng; tăng vốn có thể phục vụ mở rộng hoặc đầu tư thiết bị; mua cổ phần có thể thay đổi sở hữu mà chưa kéo theo cơ sở mới. Vì thế, không nên quy đổi cả ba dòng thành cùng một lượng nhân sự cần thuê căn hộ ngay lập tức.",
+        "id": "macro-20261212-15"
+      },
+      {
+        "type": "paragraph",
+        "body": "Đối với thị trường nhà ở, cần nối thông tin vốn với địa chỉ hoạt động, thời điểm vận hành và kế hoạch nhân sự của doanh nghiệp cụ thể. Sau đó mới kiểm tra mức thuê, loại căn hộ và tuyến đi làm phù hợp. Một giao dịch vốn ở nơi khác trong thành phố không tự chứng minh có thêm khách thuê ở khu vực Happy One Elite.",
+        "id": "macro-20261212-16"
+      },
+      {
+        "type": "paragraph",
+        "body": "Bài chưa có công bố giao dịch đủ để xác nhận Happy One Elite nhận một khoản FDI trực tiếp. Dữ liệu thành phố được dùng để phân tích bối cảnh hoạt động doanh nghiệp; quan hệ giữa bối cảnh đó và nhu cầu cư trú tại dự án vẫn cần bằng chứng ở phạm vi địa phương.",
+        "id": "macro-20261212-17"
+      },
+      {
+        "type": "heading",
+        "title": "4. Quy hoạch tổng thể và khả năng phục vụ người ở",
+        "id": "macro-20261212-18"
+      },
+      {
+        "type": "paragraph",
+        "body": "Phối cảnh giúp đọc bố cục khối nhà và không gian chung. Để xem dự án có phù hợp với nhóm lao động làm việc trong doanh nghiệp có vốn ngoại hay không, cần thêm thông tin về diện tích sử dụng, quản lý vận hành, phương án đỗ xe và khả năng tiếp cận giao thông. Hình ảnh kiến trúc chưa trả lời được khả năng đáp ứng từng nhu cầu cư trú.",
+        "id": "macro-20261212-19"
+      },
+      {
+        "type": "paragraph",
+        "body": "Chẳng hạn, căn hộ phục vụ một người đi làm ngắn hạn và căn hộ dành cho gia đình có trẻ nhỏ có yêu cầu khác nhau về nội thất, dịch vụ, trường học và hợp đồng thuê. Nếu chưa có dữ liệu người thuê thực tế, việc gọi toàn bộ nguồn cung là sản phẩm dành cho chuyên gia sẽ che khuất sự khác biệt giữa các nhóm khách hàng.",
+        "id": "macro-20261212-20"
+      },
+      {
+        "type": "paragraph",
+        "body": "Đối với căn hộ mua để khai thác, dữ liệu hữu ích là giao dịch thuê đã ký của sản phẩm tương đồng, thời gian trống và các khoản chi phí vận hành. Giá chào hoặc tổng vốn ngoại đăng ký chưa đủ để xác định thu nhập thuần. Bài không có bộ dữ liệu thuê đủ để đưa ra tỷ lệ lấp đầy hay lợi suất cho Happy One Elite.",
+        "id": "macro-20261212-21"
+      },
+      {
+        "type": "heading",
+        "title": "5. Theo dõi những bằng chứng làm thay đổi đánh giá",
+        "id": "macro-20261212-22"
+      },
+      {
+        "type": "paragraph",
+        "body": "Về hạ tầng, bằng chứng cần bổ sung là phạm vi được nghiệm thu, đưa vào sử dụng và tình trạng các nút giao mà hành trình thực tế đi qua. Về doanh nghiệp, đó là cơ sở hoạt động, lịch vận hành và nhu cầu nhân sự có địa chỉ rõ ràng. Về nhà ở, đó là hợp đồng và mức thuê có thể đối chiếu. Mỗi nhóm trả lời một câu hỏi khác nhau trong chuỗi tác động.",
+        "id": "macro-20261212-23"
+      },
+      {
+        "type": "paragraph",
+        "body": "Khi các bằng chứng này xuất hiện cùng chiều, có thể đánh giá lại mức phù hợp của Happy One Elite với từng nhóm cư dân. Khi mới chỉ có một đoạn đường mở rộng hoặc một khoản vốn được đăng ký, kết luận hợp lý vẫn giới hạn ở phạm vi thông tin đã xác nhận. Bài chưa lượng hóa phần tăng giá căn hộ do hạ tầng hoặc FDI.",
+        "id": "macro-20261212-24"
+      },
+      {
+        "type": "heading",
+        "title": "Nguồn và phạm vi đối chiếu",
+        "id": "macro-20261212-25"
+      },
+      {
+        "type": "paragraph",
+        "body": "Đối chiếu ngày 12/12/2026 từ ghi nhận hiện trường của Báo Xây dựng, số liệu mặt bằng trên Chuyên đề Công an TP.HCM, báo cáo Thống kê TP.HCM và tư liệu dự án trên Realness. Hai ảnh đã được kiểm tra trực quan trong kho dự án. Bài chưa khảo sát hành trình, kiểm chứng giao dịch thuê hoặc xác nhận vốn ngoại trực tiếp ở cấp dự án. Các liên hệ về nhu cầu nhà ở là nhận định có điều kiện của tác giả.",
+        "id": "macro-20261212-26"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Quốc lộ 13 đã mở rộng đồng bộ toàn hành lang chưa?",
+        "answer": "Các nguồn được đối chiếu mô tả từng đoạn và từng hạng mục. Chưa đủ cơ sở xác nhận toàn hành lang đã hoàn thành đồng bộ."
+      },
+      {
+        "question": "Số vốn FDI TP.HCM có thể dùng để tính số khách thuê tại Happy One Elite không?",
+        "answer": "Chưa thể. Cần xác định doanh nghiệp, địa điểm hoạt động, nhân sự có nhu cầu cư trú và hành trình đi làm phù hợp."
+      },
+      {
+        "question": "Sơ đồ kết nối có xác nhận thời gian đi lại thực tế không?",
+        "answer": "Không. Số phút trên hình là nội dung giới thiệu dự án; cần khảo sát hành trình hợp lệ trong những điều kiện cụ thể."
+      }
+    ]
+  },
+  {
     "id": "staging-comparison-20261211-the-prive-tt-genesis",
     "slug": "so-sanh-the-prive-tt-genesis-quy-mo-dien-tich-su-dung-tien-thue-20261211",
     "legacySlugs": [],
