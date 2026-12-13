@@ -1,5 +1,1009 @@
 [
   {
+    "id": "staging-comparison-20261213-green-skyline-vlasta-premier",
+    "slug": "so-sanh-green-skyline-vlasta-premier-ban-giao-dong-tien-24-thang-20261213",
+    "legacySlugs": [],
+    "title": "Green Skyline và Vlasta Premier: bàn giao, công năng và dòng tiền trong 24 tháng",
+    "summary": "Green Skyline công bố đã bắt đầu bàn giao; Vlasta Premier – Phú Thuận vẫn giới thiệu kế hoạch năm 2027. Đối chiếu quy mô, mặt bằng, hồ sơ và tác động của thời điểm khai thác đến dòng tiền.",
+    "topic": "project",
+    "contentType": "analysis",
+    "status": "staging",
+    "workflow_status": "staging",
+    "originalUrl": "https://staging.realness.vn/phan-tich/so-sanh-green-skyline-vlasta-premier-ban-giao-dong-tien-24-thang-20261213/",
+    "sourceName": "Phương Nghi",
+    "authorName": "Phương Nghi",
+    "authorId": "phuong-nghi",
+    "readingTime": "11 phút đọc",
+    "publishedAt": "13/12/2026",
+    "modifiedAt": "13/12/2026",
+    "sourceRefs": [
+      "https://tbsland.vn/products/green-skyline",
+      "https://green-skyline.net/tin-tuc/",
+      "https://green-skyline.net/green-skyline-tro-thanh-diem-den-tuong-lai-nho-7-dong-luc-phat-trien/",
+      "https://green-skyline.net/mat-bang/",
+      "https://vlastapremier.vanphu.vn/phuthuan",
+      "https://vlastapremier.vanphu.vn/phuthuan/van-phu-mang-dong-san-pham-cao-cap-den-thi-truong-phia-nam",
+      "https://vlastapremier.vanphu.vn/phuthuan/vlasta-premier-phu-thuan-chinh-sach-ho-tro-600-trieu",
+      "https://realness.vn/du-an/green-skyline/",
+      "https://realness.vn/du-an/vlasta-premier/"
+    ],
+    "relatedEntityIds": [
+      "green-skyline",
+      "vlasta-premier"
+    ],
+    "parentProjectSlug": "green-skyline",
+    "parentProjectName": "Green Skyline & Vlasta Premier – Phú Thuận",
+    "disclosure": "Nguồn công khai đọc ngày 13/12/2026; thông tin bàn giao và giấy chứng nhận là công bố của bên dự án, chưa kiểm tra riêng từng căn. Chưa khảo sát hiện trường hoặc xác nhận bộ hồ sơ gốc. Mô hình 24 tháng do tác giả giả định, không phải giá bán, dự báo thuê hoặc khuyến nghị giao dịch.",
+    "canonical": true,
+    "heroImage": "/assets/green-skyline/phoi-canh-thap-green-skyline.jpg",
+    "heroImageUrl": "https://staging.realness.vn/assets/green-skyline/phoi-canh-thap-green-skyline.jpg",
+    "secondaryImageUrl": "https://staging.realness.vn/assets/vlasta-premier/media/vlasta-media-02-f4972082d3.jpg",
+    "images": [
+      {
+        "src": "/assets/green-skyline/phoi-canh-thap-green-skyline.jpg",
+        "alt": "Hình tổng thể bốn khối tháp và khối đế có nhận diện Green Skyline",
+        "caption": "Green Skyline: hình tổng thể các khối tháp trong kho phối cảnh dự án Realness.vn. Hình không xác nhận thời điểm hoàn thành, tình trạng của từng căn hoặc phạm vi bàn giao.",
+        "url": "https://staging.realness.vn/assets/green-skyline/phoi-canh-thap-green-skyline.jpg",
+        "cleanUrl": "/assets/green-skyline/phoi-canh-thap-green-skyline.jpg",
+        "aspectRatio": "16:9"
+      },
+      {
+        "src": "/assets/vlasta-premier/media/vlasta-media-02-f4972082d3.jpg",
+        "alt": "Phối cảnh tổng thể hai tháp Vlasta Premier Phú Thuận trên trục Đào Trí",
+        "caption": "Vlasta Premier – Phú Thuận: phối cảnh tổng thể lấy từ kho ảnh và landing page dự án Realness.vn. Cảnh quan, đường sá và công trình xung quanh trong hình cần được kiểm tra theo hiện trạng; hình không phải ảnh tiến độ.",
+        "url": "https://staging.realness.vn/assets/vlasta-premier/media/vlasta-media-02-f4972082d3.jpg",
+        "cleanUrl": "/assets/vlasta-premier/media/vlasta-media-02-f4972082d3.jpg",
+        "aspectRatio": "16:9"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "heading",
+        "title": "1. Khác biệt đầu tiên là trạng thái của sản phẩm có thể kiểm tra",
+        "id": "comparison-20261213-01"
+      },
+      {
+        "type": "paragraph",
+        "body": "Green Skyline tại cửa ngõ Đông Bắc TP.HCM và Vlasta Premier – Phú Thuận tại khu Nam phục vụ hai vùng sinh hoạt khác nhau. Bài so sánh không chỉ dừng ở diện tích đất và số phòng ngủ: thời điểm nhận được căn, hoàn thiện nội thất và đón khách thuê có thể làm thay đổi kết quả trong cùng một kỳ nắm giữ. Đây cũng là lý do cần tách tỷ suất của một năm vận hành ổn định khỏi tiền thực nhận từ ngày bắt đầu bỏ vốn.",
+        "id": "comparison-20261213-02"
+      },
+      {
+        "type": "paragraph",
+        "body": "TBS Land giới thiệu Green Skyline với tên pháp lý Công trình Nhà chung cư OCC, bốn tháp và 1.296 căn hộ; T1–T2 cao 28 tầng, T3A–T3B cao 40 tầng. Trang dự án công bố trong mục tin ngày 28/11/2026 rằng đã bước vào bàn giao từ tháng 10 và hoàn tất những giấy chứng nhận đầu tiên. Thông tin này tạo điều kiện để yêu cầu xem sản phẩm thực tế, nhưng chưa xác nhận mọi tháp, mọi căn đều sẵn sàng giao hoặc đã có giấy chứng nhận.",
+        "id": "comparison-20261213-03"
+      },
+      {
+        "type": "source",
+        "title": "TBS Land: tên pháp lý, số tháp, số căn và vị trí Green Skyline",
+        "url": "https://tbsland.vn/products/green-skyline",
+        "id": "comparison-20261213-04"
+      },
+      {
+        "type": "source",
+        "title": "Green Skyline: thông tin bàn giao và giấy chứng nhận đầu tiên, tin ngày 28/11/2026",
+        "url": "https://green-skyline.net/tin-tuc/",
+        "id": "comparison-20261213-05"
+      },
+      {
+        "type": "paragraph",
+        "body": "Trang Vlasta Premier – Phú Thuận hiện giới thiệu hai tòa, 602 căn hộ ở và 136 căn thương mại dịch vụ, dự kiến bàn giao năm 2027. Bài chính sách ngày 24/09/2026 nêu kế hoạch quý IV/2027. Đây là lịch do bên phát triển công bố, không phải kết quả kiểm tra công trường ngày 13/12 hoặc cam kết riêng cho căn người mua đang cân nhắc.",
+        "id": "comparison-20261213-06"
+      },
+      {
+        "type": "source",
+        "title": "Văn Phú: tổng quan Vlasta Premier – Phú Thuận",
+        "url": "https://vlastapremier.vanphu.vn/phuthuan",
+        "id": "comparison-20261213-07"
+      },
+      {
+        "type": "source",
+        "title": "Văn Phú: kế hoạch bàn giao và chính sách công bố ngày 24/09/2026",
+        "url": "https://vlastapremier.vanphu.vn/phuthuan/vlasta-premier-phu-thuan-chinh-sach-ho-tro-600-trieu",
+        "id": "comparison-20261213-08"
+      },
+      {
+        "type": "table",
+        "title": "Bảy tiêu chí đối chiếu; nguồn công khai đọc ngày 13/12/2026",
+        "rows": [
+          [
+            "Tiêu chí",
+            "Green Skyline",
+            "Vlasta Premier – Phú Thuận"
+          ],
+          [
+            "Quy mô",
+            "Bốn tháp, 1.296 căn hộ theo TBS Land; bài dự án giới thiệu khoảng 1,32 ha",
+            "Hai tòa; 602 căn hộ ở và 136 căn TMDV theo trang dự án; bài giới thiệu nêu gần 9.100 m²"
+          ],
+          [
+            "Mật độ xây dựng",
+            "Nguồn dự án giới thiệu hơn 36%; chưa đối soát chỉ tiêu trong hồ sơ",
+            "Bài giới thiệu nêu 47,1%; chưa có bộ hồ sơ cùng định nghĩa để so ngang"
+          ],
+          [
+            "Vị trí",
+            "QL1K, GS1, GS5; hành trình khu Dĩ An và cửa ngõ Đông Bắc",
+            "Trục Đào Trí, phường Phú Thuận; hành trình khu Nam"
+          ],
+          [
+            "Mặt bằng",
+            "Nhóm tháp cao 28 và 40 tầng; cần bản vẽ đúng tháp, tầng, mã căn",
+            "Nhiều loại 1PN đến penthouse duplex; cần tách căn hộ ở khỏi nhóm TMDV"
+          ],
+          [
+            "Bàn giao",
+            "Nguồn dự án đã thông báo bắt đầu bàn giao; gói Skyline Central được giới thiệu full nội thất",
+            "Kế hoạch quý IV/2027 trên bài chính sách; chưa có phụ lục hoàn thiện theo căn để so đủ"
+          ],
+          [
+            "Pháp lý",
+            "Thông báo giấy chứng nhận đầu tiên chưa xác nhận tình trạng của căn đang mua",
+            "Thông tin sở hữu trên trang quảng bá chưa thay hồ sơ theo chức năng sản phẩm"
+          ],
+          [
+            "Khai thác",
+            "Có thể khảo sát tài sản thực tế nếu được xác nhận căn đủ điều kiện tiếp cận",
+            "Cần dự toán thời gian chờ và hoàn thiện; chưa có dữ liệu thuê của căn sau bàn giao"
+          ]
+        ],
+        "id": "comparison-20261213-09"
+      },
+      {
+        "type": "paragraph",
+        "body": "Không lấy tổng 738 sản phẩm tính từ hai nhóm tại Vlasta Premier để gọi thành 738 căn hộ ở. Tương tự, tổng số căn Green Skyline không phải số căn sẽ cạnh tranh cho thuê ngay trong tháng nhận nhà. Phải tách nguồn hàng theo tháp, diện tích, nội thất, thời điểm đưa ra thị trường và mức tiền thực nhận của chủ nhà.",
+        "id": "comparison-20261213-10"
+      },
+      {
+        "type": "heading",
+        "title": "2. Quy mô và mật độ: cần cùng phạm vi trước khi chấm điểm",
+        "id": "comparison-20261213-11"
+      },
+      {
+        "type": "paragraph",
+        "body": "Một bài trên website Green Skyline giới thiệu khu đất 1,32 ha, nằm trong tổng thể Green Square, với mật độ xây dựng hơn 36%. Bài trên website Vlasta Premier nêu quỹ đất gần 9.100 m² và mật độ 47,1%. Các tỷ lệ được ghi lại theo nguồn giới thiệu; chưa có hai bộ hồ sơ cùng cách tính và cùng phạm vi khối đế, khối tháp để kết luận bên nào thoáng hơn theo chỉ tiêu quy hoạch.",
+        "id": "comparison-20261213-12"
+      },
+      {
+        "type": "source",
+        "title": "Green Skyline: quy mô khu đất và tỷ lệ mật độ được giới thiệu",
+        "url": "https://green-skyline.net/green-skyline-tro-thanh-diem-den-tuong-lai-nho-7-dong-luc-phat-trien/",
+        "id": "comparison-20261213-13"
+      },
+      {
+        "type": "source",
+        "title": "Văn Phú: bài giới thiệu quy mô và mật độ Vlasta Premier – Phú Thuận",
+        "url": "https://vlastapremier.vanphu.vn/phuthuan/van-phu-mang-dong-san-pham-cao-cap-den-thi-truong-phia-nam",
+        "id": "comparison-20261213-14"
+      },
+      {
+        "type": "paragraph",
+        "body": "Diện tích khu đô thị Green Square không phải diện tích riêng Green Skyline. Với một tổ hợp nằm trong khu đô thị, cần xác định đâu là phần dùng chung của cư dân dự án, đâu là không gian công cộng hoặc dịch vụ ngoài dự án. Với Vlasta Premier, cần xem cách khối thương mại và căn hộ ở chia lối vào, thang và bãi xe. Quy mô đất nhỏ hơn chưa tự xác định trải nghiệm riêng tư.",
+        "id": "comparison-20261213-15"
+      },
+      {
+        "type": "paragraph",
+        "body": "Nguồn Vlasta Premier giới thiệu bảy thang mỗi tòa, gồm năm thang dân cư và hai thang thương mại. Cách tách nhóm là dữ kiện đáng hỏi tiếp khi xem bản vẽ vận hành. Không cộng mọi thang thành số thang phục vụ từng căn, cũng không lấy tổng căn chia tổng thang để suy ra thời gian chờ. Cần biết phạm vi phục vụ theo tầng, thang hàng và phương án khi một thang bảo trì.",
+        "id": "comparison-20261213-16"
+      },
+      {
+        "type": "paragraph",
+        "body": "Với Green Skyline, sự khác nhau giữa nhóm tháp 28 tầng và 40 tầng đòi hỏi khảo sát đúng tháp. Hãy đi từ sảnh vào căn, xuống hầm và đến tiện ích thường dùng; ghi thời gian thực tế trong điều kiện có thể tiếp cận. Một thông số trung bình toàn khu không thay kết quả ở cụm thang, hành lang và lối xe của sản phẩm được chọn.",
+        "id": "comparison-20261213-17"
+      },
+      {
+        "type": "heading",
+        "title": "3. Mặt bằng và bàn giao: kiểm tra được gì hôm nay?",
+        "id": "comparison-20261213-18"
+      },
+      {
+        "type": "paragraph",
+        "body": "Trang mặt bằng Green Skyline tổ chức theo tầng và có nhãn diện tích tim tường GFA, diện tích sử dụng NFA; một số ô văn bản hiện dấu gạch thay cho số. Vì vậy, bài chưa dùng các ô này để tính tỷ lệ sử dụng của một căn cụ thể. Cần lấy bản vẽ có mã căn, xác định loại diện tích và kích thước trước khi so đơn giá với Vlasta Premier.",
+        "id": "comparison-20261213-19"
+      },
+      {
+        "type": "source",
+        "title": "Green Skyline: trang mặt bằng theo tầng",
+        "url": "https://green-skyline.net/mat-bang/",
+        "id": "comparison-20261213-20"
+      },
+      {
+        "type": "paragraph",
+        "body": "Hai căn cùng số phòng ngủ vẫn cần thử cùng một bộ đồ đạc: giường, tủ, bàn ăn, bàn làm việc và thiết bị giặt. Đo đường đi khi mở cánh tủ hoặc kéo ghế; kiểm tra bếp, logia, dàn nóng và phòng ngủ lấy sáng ở đâu. Phần diện tích tăng thêm chỉ có ích nếu phục vụ nhu cầu thực tế. Bài chưa có một cặp bản vẽ và báo giá cùng cơ sở để kết luận hiệu suất mặt bằng của bên nào tốt hơn.",
+        "id": "comparison-20261213-21"
+      },
+      {
+        "type": "paragraph",
+        "body": "Nguồn tin Green Skyline phân biệt căn tiêu chuẩn với bộ sưu tập Skyline Central được giới thiệu full nội thất. Không chuyển đặc tính của bộ sưu tập này sang mọi căn trong dự án. Nếu xem được căn thực tế, cần đối chiếu món đồ, chất lượng và tình trạng bảo hành với phụ lục; ảnh đẹp hoặc một căn mẫu đủ đồ chưa xác nhận gói của căn đang giao dịch.",
+        "id": "comparison-20261213-22"
+      },
+      {
+        "type": "paragraph",
+        "body": "Đối với Vlasta Premier, cần yêu cầu danh mục hoàn thiện của đúng sản phẩm và lịch áp dụng. Bảng so nên tách cửa, kính, sàn, trần, bếp, điều hòa, thiết bị vệ sinh và điện nước; mỗi mục ghi món có sẵn, món mua thêm, tiêu chuẩn thay thế và bảo hành. Sau đó mới cộng nội thất rời, thiết bị còn thiếu, thi công và thời gian chuẩn bị để có tổng vốn có thể đưa căn vào sử dụng.",
+        "id": "comparison-20261213-23"
+      },
+      {
+        "type": "image",
+        "src": "/assets/vlasta-premier/media/vlasta-media-02-f4972082d3.jpg",
+        "alt": "Phối cảnh tổng thể hai tháp Vlasta Premier Phú Thuận trên trục Đào Trí",
+        "caption": "Vlasta Premier – Phú Thuận: phối cảnh tổng thể lấy từ kho ảnh và landing page dự án Realness.vn. Cảnh quan, đường sá và công trình xung quanh trong hình cần được kiểm tra theo hiện trạng; hình không phải ảnh tiến độ.",
+        "url": "https://staging.realness.vn/assets/vlasta-premier/media/vlasta-media-02-f4972082d3.jpg",
+        "cleanUrl": "/assets/vlasta-premier/media/vlasta-media-02-f4972082d3.jpg",
+        "aspectRatio": "16:9",
+        "id": "comparison-20261213-24"
+      },
+      {
+        "type": "paragraph",
+        "body": "Một căn đã có thể kiểm tra thực địa giúp đo thêm tiếng ồn, độ nóng, áp lực nước và luồng giao nhận trong phạm vi được phép. Căn còn chờ bàn giao cần bù phần thông tin chưa quan sát được bằng bản vẽ, thông số và nghĩa vụ hợp đồng rõ hơn. Đây là khác biệt về khả năng kiểm chứng; chưa tự quyết định mức giá hợp lý hoặc lợi suất thuê của hai dự án.",
+        "id": "comparison-20261213-25"
+      },
+      {
+        "type": "heading",
+        "title": "4. Hồ sơ và vị trí phải đi theo mã căn, không đi theo khẩu hiệu",
+        "id": "comparison-20261213-26"
+      },
+      {
+        "type": "paragraph",
+        "body": "Với Green Skyline, thông tin giấy chứng nhận đầu tiên là cơ sở để hỏi giấy của căn nào, tháp nào và đã hoàn tất bước gì. Cần đối chiếu tên pháp lý Công trình Nhà chung cư OCC, pháp nhân, mã căn và tài liệu giao nhận tương ứng. Không suy từ việc một cư dân đã nhận giấy sang kết luận toàn bộ giỏ hàng có cùng trạng thái.",
+        "id": "comparison-20261213-27"
+      },
+      {
+        "type": "paragraph",
+        "body": "Với Vlasta Premier, cần tách 602 căn hộ ở khỏi 136 căn thương mại dịch vụ khi đọc chức năng, thời hạn và quyền sử dụng. Bài chưa kiểm tra bộ hồ sơ gốc của từng sản phẩm, nên không xác nhận điều kiện giao dịch, thời hạn sở hữu hoặc xếp hạng an toàn pháp lý. Bản quảng bá ghi sở hữu lâu dài chưa thay tài liệu áp dụng cho đúng loại căn và đúng người mua.",
+        "id": "comparison-20261213-28"
+      },
+      {
+        "type": "paragraph",
+        "body": "Về hành trình, Green Skyline cần được kiểm tra theo nơi làm việc, trường học và nhu cầu dịch vụ quanh QL1K–GS1. Vlasta Premier cần được kiểm tra theo lịch sinh hoạt từ Đào Trí và các điểm đến khu Nam. Không mặc định cây cầu hoặc tuyến metro được nhắc trong tài liệu quy hoạch đã khai thác; bài không dùng số phút quảng bá làm thời gian khảo sát.",
+        "id": "comparison-20261213-29"
+      },
+      {
+        "type": "paragraph",
+        "body": "Người mua ở nên chốt tháng cần chuyển nhà trước khi chọn dự án. Nếu phải tiếp tục thuê chỗ ở trong thời gian chờ, khoản tiền đó thuộc ngân sách gia đình dù chưa phải chi phí vận hành tài sản đầu tư. Người mua cho thuê cần tách ngày nhận bàn giao, ngày hoàn thiện và ngày có khách; ba mốc có thể cách nhau đáng kể.",
+        "id": "comparison-20261213-30"
+      },
+      {
+        "type": "heading",
+        "title": "5. Hai năm đầu: tỷ suất ổn định chưa kể hết thời gian chờ",
+        "id": "comparison-20261213-31"
+      },
+      {
+        "type": "paragraph",
+        "body": "Mô hình sau do tác giả giả định để tách tác động của ngày bắt đầu khai thác; A và B không đại diện cho Green Skyline hoặc Vlasta Premier. Chưa có giá giao dịch và hợp đồng thuê tương đương để lập dự báo cho hai dự án. Tháng 1 là lúc bắt đầu kỳ quan sát, không gắn với lịch bàn giao quảng bá. Tổng vốn gồm mua và chuẩn bị nội thất; chưa tính thuế, vay, giá trị bán lại hoặc chi phí cơ hội vốn.",
+        "id": "comparison-20261213-32"
+      },
+      {
+        "type": "table",
+        "title": "Hai phương án giả định trong cùng kỳ quan sát 24 tháng",
+        "rows": [
+          [
+            "Đầu vào / kết quả",
+            "Phương án A giả định",
+            "Phương án B giả định"
+          ],
+          [
+            "Tổng vốn cam kết mua và chuẩn bị khai thác",
+            "3,8 tỷ đồng",
+            "5,4 tỷ đồng"
+          ],
+          [
+            "Tiền thuê khi có khách",
+            "12 triệu đồng/tháng",
+            "18 triệu đồng/tháng"
+          ],
+          [
+            "Bắt đầu sẵn sàng đón khách",
+            "Đầu tháng 2",
+            "Đầu tháng 14"
+          ],
+          [
+            "Số tháng có thể vận hành đến hết tháng 24",
+            "23 tháng",
+            "11 tháng"
+          ],
+          [
+            "Tỷ lệ thời gian có khách giả định",
+            "90% thời gian vận hành",
+            "90% thời gian vận hành"
+          ],
+          [
+            "Chi phí mỗi tháng vận hành, kể cả tháng trống",
+            "2 triệu đồng",
+            "3 triệu đồng"
+          ],
+          [
+            "Doanh thu trong kỳ",
+            "12 × 23 × 90% = 248,4 triệu đồng",
+            "18 × 11 × 90% = 178,2 triệu đồng"
+          ],
+          [
+            "Thu nhập sau chi phí mô hình",
+            "248,4 − 46 = 202,4 triệu đồng",
+            "178,2 − 33 = 145,2 triệu đồng"
+          ],
+          [
+            "Thu nhập trong kỳ / tổng vốn cam kết",
+            "5,33% trong 24 tháng",
+            "2,69% trong 24 tháng"
+          ],
+          [
+            "Tỷ suất một năm vận hành ổn định",
+            "12 × (12 × 90% − 2) / 3.800 ≈ 2,78%",
+            "12 × (18 × 90% − 3) / 5.400 ≈ 2,93%"
+          ]
+        ],
+        "id": "comparison-20261213-33"
+      },
+      {
+        "type": "paragraph",
+        "body": "Trong mô hình, B có tỷ suất ổn định cao hơn nhưng tổng tiền sau chi phí trong hai năm đầu thấp hơn A 57,2 triệu đồng, do chỉ có 11 tháng vận hành. Hai tỷ số 5,33% và 2,69% là thu nhập cộng dồn chia tổng vốn cam kết, không phải tỷ suất năm, không bao gồm thu hồi vốn hoặc giá trị tài sản cuối kỳ. Tổng vốn cam kết cũng không đồng nghĩa toàn bộ tiền đã được trả ở tháng 1.",
+        "id": "comparison-20261213-34"
+      },
+      {
+        "type": "paragraph",
+        "body": "Chi phí 2 hoặc 3 triệu đồng mỗi tháng chỉ phát sinh từ lúc bắt đầu vận hành trong ví dụ, kể cả lúc trống phòng. Mô hình đơn giản chưa ghi chi phí giữ tài sản trước mốc đó; cần thêm khoản có thực khi áp dụng. Tỷ lệ 90% là thời gian thuê quy đổi, không phải tỷ lệ đặt cọc hoặc cam kết có khách. Tiền cọc thuê chưa được tính làm doanh thu.",
+        "id": "comparison-20261213-35"
+      },
+      {
+        "type": "paragraph",
+        "body": "Nếu B bắt đầu ở tháng 20 thay vì tháng 14, chỉ còn năm tháng vận hành trong kỳ; thu nhập sau chi phí còn 5 × (18 × 90% − 3) = 66 triệu đồng. Muốn B đạt cùng 202,4 triệu đồng của A trong 11 tháng vận hành, giữ nguyên chi phí và tỷ lệ thuê, mức thuê khi có khách phải khoảng (202,4 / 11 + 3) / 90% = 23,78 triệu đồng/tháng. Đây là ngưỡng thử độ nhạy, chưa phải giá thuê thị trường.",
+        "id": "comparison-20261213-36"
+      },
+      {
+        "type": "paragraph",
+        "body": "Khi thay bằng một cặp căn cụ thể, cần lập lịch chi tiền mua, phí, nội thất, tiền thuê và chi phí theo từng tháng. Nếu có vay, thêm ngày giải ngân, gốc, lãi và phí trả nợ; nếu có hỗ trợ thuê lại, ghi riêng bên trả, điều kiện, kỳ trả và thời hạn. Không cộng cùng lúc tiền thuê từ khách và toàn bộ gói hỗ trợ khi chưa xác nhận hai khoản có thể nhận đồng thời. Chỉ khi có lịch này mới nên tính hiệu quả theo thời điểm của vốn.",
+        "id": "comparison-20261213-37"
+      },
+      {
+        "type": "heading",
+        "title": "6. Chọn theo thời hạn cần nhà và khả năng chứng minh đầu vào",
+        "id": "comparison-20261213-38"
+      },
+      {
+        "type": "paragraph",
+        "body": "Green Skyline đáng đưa vào vòng khảo sát nếu người mua cần kiểm tra tài sản thực tế và lịch sử dụng gần, với điều kiện căn cụ thể được xác nhận có thể tiếp cận, nhận và hoàn thiện đúng nhu cầu. Vlasta Premier đáng khảo sát khi hành trình khu Nam phù hợp và gia đình có nguồn tiền chịu được thời gian chờ. Việc quyết định cần dựa trên hồ sơ, sản phẩm và giá thực trả; trạng thái dự án chỉ là điểm bắt đầu.",
+        "id": "comparison-20261213-39"
+      },
+      {
+        "type": "paragraph",
+        "body": "Với nhu cầu ở, ưu tiên căn đáp ứng công năng và thời hạn chuyển nhà trong ngân sách, kể cả tiền thuê chỗ ở tạm. Với đầu tư cho thuê, yêu cầu bằng chứng giá thuê tương đồng, ngày bắt đầu khai thác và tổng vốn để có khách. Nếu chưa xác nhận được một trong ba đầu vào, hãy giữ kết quả ở mức kịch bản. Một phần trăm lợi suất cao hơn trên giấy chưa đủ bù thời gian chưa tạo tiền hoặc phần vốn vượt khả năng nắm giữ.",
+        "id": "comparison-20261213-40"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Green Skyline công bố bàn giao có nghĩa mọi căn đã sẵn sàng không?",
+        "answer": "Không. Thông báo của dự án nêu giai đoạn bàn giao và những giấy chứng nhận đầu tiên; cần xác nhận riêng tình trạng, hồ sơ và lịch giao nhận của căn được chọn."
+      },
+      {
+        "question": "Có thể so hơn 36% với 47,1% để chọn dự án thoáng hơn không?",
+        "answer": "Chưa nên kết luận nếu chưa cùng định nghĩa và phạm vi tính. Bài ghi lại tỷ lệ theo nguồn giới thiệu, chưa đối soát hai bộ hồ sơ quy hoạch."
+      },
+      {
+        "question": "Tỷ số 5,33% trong bảng có phải lợi suất năm của Green Skyline không?",
+        "answer": "Không. Đây là thu nhập cộng dồn trong 24 tháng chia vốn cam kết của phương án A giả định, không gán cho dự án, chưa tính vay, thuế và giá trị tài sản cuối kỳ."
+      },
+      {
+        "question": "Lịch quý IV/2027 của Vlasta Premier có phải ngày nhận của mọi căn không?",
+        "answer": "Không. Đây là kế hoạch nêu trong bài công bố ngày 24/09/2026; lịch áp dụng cho căn cụ thể phải kiểm tra trong tài liệu giao dịch và các thông báo tương ứng."
+      }
+    ]
+  },
+  {
+    "id": "staging-finance-20261213-thuong-cuoi-nam",
+    "slug": "tien-thuong-cuoi-nam-tra-no-hang-thang-happy-one-elite-20261213",
+    "legacySlugs": [],
+    "title": "Tiền thưởng cuối năm và khoản vay Happy One Elite: đủ cả năm, thiếu từng tháng",
+    "summary": "Thu nhập bình quân có thưởng đạt 55 triệu đồng/tháng chưa bảo đảm luôn đủ tiền trả nợ. Với khoản vay giả định 1,8 tỷ và 20 triệu tiền mặt đầu kỳ, mô hình thiếu tiền từ tháng 9 dù tổng thu chi năm vẫn dương.",
+    "topic": "finance",
+    "contentType": "analysis",
+    "status": "staging",
+    "workflow_status": "staging",
+    "originalUrl": "https://staging.realness.vn/phan-tich/tien-thuong-cuoi-nam-tra-no-hang-thang-happy-one-elite-20261213/",
+    "sourceName": "Khánh Đoan",
+    "authorName": "Khánh Đoan",
+    "authorId": "khanh-doan",
+    "readingTime": "9 phút",
+    "sourceRefs": [
+      "https://realness.vn/du-an/happy-one-elite/",
+      "https://techcombank.com/khach-hang-ca-nhan/vay/vay-mua-nha/vay-mua-nha-du-an-truc-tiep-tu-chu-dau-tu"
+    ],
+    "publishedAt": "13/12/2026",
+    "modifiedAt": "13/12/2026",
+    "relatedEntityIds": [
+      "happy-one-elite",
+      "green-skyline"
+    ],
+    "parentProjectSlug": "happy-one-elite",
+    "parentProjectName": "Happy One Elite",
+    "disclosure": "Mô hình thu chi giả định cuối tháng; chưa xác nhận giá hoặc phê duyệt khoản vay của căn cụ thể.",
+    "canonical": true,
+    "heroImage": "/assets/happy-one-elite/Layout-can-2PN-basic-happy-one-elite.jpg",
+    "heroImageUrl": "https://staging.realness.vn/assets/happy-one-elite/Layout-can-2PN-basic-happy-one-elite.jpg",
+    "secondaryImageUrl": "https://staging.realness.vn/assets/happy-one-elite/Layout-can-2PN-corner-happy-one-elite.jpg",
+    "images": [
+      {
+        "src": "/assets/happy-one-elite/Layout-can-2PN-basic-happy-one-elite.jpg",
+        "alt": "Mặt bằng căn Happy One Elite Basic 2BR hai phòng ngủ hai phòng vệ sinh",
+        "caption": "Mặt bằng Basic 2BR trong kho Happy One Elite, ghi diện tích tim tường 70,01 m². Dùng để nhận diện loại sản phẩm gia đình đang cân nhắc; không suy ra giá hoặc hạn mức vay từ ảnh.",
+        "url": "https://staging.realness.vn/assets/happy-one-elite/Layout-can-2PN-basic-happy-one-elite.jpg",
+        "aspectRatio": "16:9",
+        "cleanUrl": "/assets/happy-one-elite/Layout-can-2PN-basic-happy-one-elite.jpg"
+      },
+      {
+        "src": "/assets/happy-one-elite/Layout-can-2PN-corner-happy-one-elite.jpg",
+        "alt": "Mặt bằng căn Happy One Elite Corner 2BR hai phòng ngủ hai phòng vệ sinh",
+        "caption": "Mặt bằng Corner 2BR trong kho Happy One Elite, cũng ghi diện tích tim tường 70,01 m². Cần lấy tổng giá và lịch thanh toán của căn cụ thể trước khi quyết định mức vay.",
+        "url": "https://staging.realness.vn/assets/happy-one-elite/Layout-can-2PN-corner-happy-one-elite.jpg",
+        "aspectRatio": "16:9",
+        "cleanUrl": "/assets/happy-one-elite/Layout-can-2PN-corner-happy-one-elite.jpg"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "heading",
+        "id": "finance-20261213-01",
+        "title": "1. Chọn căn hai phòng ngủ cần thêm một lịch thu chi"
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261213-02",
+        "body": "Một gia đình cân nhắc căn hai phòng ngủ tại Happy One Elite có thể dùng lương tháng để trả nợ và trông vào tiền thưởng để bù phần còn thiếu. Khi chia thưởng cho 12 tháng, thu nhập bình quân trông khá thuận lợi. Tuy nhiên, ngân hàng thu nợ theo ngày đến hạn, còn tiền thưởng chỉ có thể chi sau khi thực nhận. Tổng thu năm và số tiền sẵn có trước mỗi kỳ trả nợ là hai phép kiểm tra khác nhau."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261213-03",
+        "body": "Hai mặt bằng được đối chiếu trong kho dự án là Basic 2BR và Corner 2BR, đều ghi hai phòng ngủ, hai phòng vệ sinh và diện tích tim tường 70,01 m². Bài dùng đúng hai ảnh này để nhận diện nhóm sản phẩm cho gia đình. Diện tích trên ảnh chưa phải diện tích sử dụng đã xác nhận cho từng căn; ảnh cũng không xác định giá bán hoặc số được ngân hàng cho vay."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261213-04",
+        "body": "Khoản vay 1,8 tỷ đồng và toàn bộ thu nhập dưới đây là giả định độc lập để thử lịch dòng tiền, không phải báo giá, chính sách tín dụng hoặc hồ sơ khách hàng thật tại Happy One Elite. Muốn áp dụng cho Basic hay Corner, cần thay bằng giá căn, vốn tự có và lịch nhận nợ của giao dịch cụ thể."
+      },
+      {
+        "type": "heading",
+        "id": "finance-20261213-05",
+        "title": "2. Thu nhập bình quân 55 triệu nhưng lương tháng chỉ có 45 triệu"
+      },
+      {
+        "type": "table",
+        "id": "finance-20261213-06",
+        "caption": "Các đầu vào của mô hình — đơn vị triệu đồng, trừ số kỳ",
+        "headers": [
+          "Biến số",
+          "Giả định"
+        ],
+        "rows": [
+          [
+            "Dư nợ tại đầu tháng 1",
+            "1.800, đã giải ngân đủ"
+          ],
+          [
+            "Lịch trả nợ",
+            "240 kỳ còn lại; gốc chia đều, trả cuối tháng"
+          ],
+          [
+            "Lãi suất",
+            "10%/năm, quy đổi 1/12 năm mỗi tháng và giữ nguyên"
+          ],
+          [
+            "Thu nhập thường xuyên thực nhận",
+            "45 mỗi tháng"
+          ],
+          [
+            "Tiền thưởng thực nhận giả định",
+            "120, nhận trong tháng 12 trước các khoản chi cuối tháng"
+          ],
+          [
+            "Sinh hoạt thiết yếu",
+            "25 mỗi tháng; không có khoản nợ khác"
+          ],
+          [
+            "Tiền mặt đầu kỳ dùng cho bảng",
+            "20, đã tách vốn mua nhà, nội thất và các khoản phí phải nộp riêng"
+          ],
+          [
+            "Phạm vi",
+            "Đã bắt đầu trả đủ gốc, lãi; không có hỗ trợ lãi hoặc ân hạn trong mô hình"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261213-07",
+        "body": "Tổng thu giả định cả năm là 45 × 12 + 120 = 660 triệu đồng, tương đương 55 triệu đồng/tháng nếu chia bình quân. Nhưng từ tháng 1 đến tháng 11, tiền thực nhận mỗi tháng chỉ là 45 triệu. Sau 25 triệu sinh hoạt, gia đình còn 20 triệu đồng cho nợ mua nhà và mọi khoản tích lũy trong bảng."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261213-08",
+        "body": "Gốc mỗi kỳ là 1.800/240 = 7,5 triệu đồng. Lãi kỳ đầu là 1.800 × 10%/12 = 15 triệu; tổng phải trả 22,5 triệu. Khi gốc giảm đều, lãi mỗi tháng giảm 0,0625 triệu đồng. Tại tháng m, tổng gốc và lãi bằng 22,5 − 0,0625 × (m − 1), tính bằng triệu đồng."
+      },
+      {
+        "type": "table",
+        "id": "finance-20261213-09",
+        "caption": "Tổng năm dương chưa bảo đảm đủ tiền đúng hạn",
+        "headers": [
+          "Chỉ tiêu năm 1",
+          "Triệu đồng"
+        ],
+        "rows": [
+          [
+            "Thu nhập thường xuyên",
+            "540,00"
+          ],
+          [
+            "Thưởng tháng 12 giả định",
+            "120,00"
+          ],
+          [
+            "Sinh hoạt thiết yếu",
+            "300,00"
+          ],
+          [
+            "Trả gốc",
+            "90,00"
+          ],
+          [
+            "Trả lãi",
+            "175,88"
+          ],
+          [
+            "Tổng gốc và lãi",
+            "265,88"
+          ],
+          [
+            "Thu trừ sinh hoạt và trả nợ, chưa cộng tiền đầu kỳ",
+            "Dư 94,13"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261213-10",
+        "body": "Các số trong bảng được tính trước làm tròn. Phần thu thường xuyên sau sinh hoạt là 240 triệu đồng/năm, thấp hơn 265,875 triệu đồng nghĩa vụ vay. Khoản thưởng giúp tổng năm chuyển sang dương, nhưng không tự xuất hiện trong tài khoản ở các tháng trước khi được chi trả."
+      },
+      {
+        "type": "heading",
+        "id": "finance-20261213-11",
+        "title": "3. Điểm thiếu tiền xuất hiện từ tháng 9"
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261213-12",
+        "body": "Số dư cuối tháng bằng số dư đầu tháng cộng lương và thưởng thực nhận, trừ sinh hoạt và gốc, lãi phải trả. Bảng giả định các khoản thu được nhận trước các khoản chi cuối tháng, chưa kiểm tra thiếu tiền giữa tháng. Số âm biểu thị phần cần bổ sung nếu muốn chi đủ đúng lịch, không có nghĩa ngân hàng cho phép tài khoản âm hoặc chấp nhận trả nợ thiếu."
+      },
+      {
+        "type": "table",
+        "id": "finance-20261213-13",
+        "caption": "Diễn biến một số tháng — triệu đồng; tiền đầu kỳ 20",
+        "headers": [
+          "Tháng",
+          "Lương + thưởng",
+          "Gốc + lãi kỳ đó",
+          "Thu trừ sinh hoạt và nợ kỳ đó",
+          "Số dư cuối tháng"
+        ],
+        "rows": [
+          [
+            "1",
+            "45,00",
+            "22,50",
+            "Thiếu 2,50",
+            "17,50"
+          ],
+          [
+            "3",
+            "45,00",
+            "22,38",
+            "Thiếu 2,38",
+            "12,69"
+          ],
+          [
+            "6",
+            "45,00",
+            "22,19",
+            "Thiếu 2,19",
+            "5,94"
+          ],
+          [
+            "9",
+            "45,00",
+            "22,00",
+            "Thiếu 2,00",
+            "Thiếu 0,25"
+          ],
+          [
+            "10",
+            "45,00",
+            "21,94",
+            "Thiếu 1,94",
+            "Thiếu 2,19"
+          ],
+          [
+            "11",
+            "45,00",
+            "21,88",
+            "Thiếu 1,88",
+            "Thiếu 4,06"
+          ],
+          [
+            "12",
+            "165,00",
+            "21,81",
+            "Dư 118,19",
+            "114,13"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261213-14",
+        "body": "Như vậy, nếu không bổ sung tiền, mô hình bắt đầu thiếu 250.000 đồng tại cuối tháng 9, rồi thiếu lũy kế 4.062.500 đồng cuối tháng 11. Số dư 114,125 triệu đồng cuối tháng 12 là kết quả giả định vẫn thực hiện đủ mọi dòng chi và nhận đủ thưởng; nó không tự khắc phục được việc thiếu tiền ở các kỳ trước đó."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261213-15",
+        "body": "Nhu cầu bù từ dòng tiền thường xuyên sau n tháng, trước khi có thưởng, bằng 2,5n − 0,03125n(n − 1), đơn vị triệu đồng. Đến hết tháng 11, tổng này là 24,0625 triệu đồng. Vì vậy, mức tiền đầu kỳ tối thiểu về mặt số học là 24.062.500 đồng để các số dư cuối tháng trong năm không âm, khi thưởng tháng 12 nhận trước chi theo giả định. So với 20 triệu ban đầu, còn cần thêm 4.062.500 đồng."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261213-16",
+        "body": "Đây chỉ là ngưỡng chạm số dư 0 của mô hình. Nó chưa dành tiền cho y tế, sửa chữa, học phí phát sinh hoặc lệch ngày nhận lương và thu nợ. Không nên đọc ngưỡng này như một quỹ dự phòng đầy đủ cho gia đình hoặc tiêu chuẩn được ngân hàng khuyến nghị."
+      },
+      {
+        "type": "image",
+        "id": "finance-20261213-17",
+        "src": "/assets/happy-one-elite/Layout-can-2PN-corner-happy-one-elite.jpg",
+        "alt": "Mặt bằng căn Happy One Elite Corner 2BR hai phòng ngủ hai phòng vệ sinh",
+        "caption": "Mặt bằng Corner 2BR trong kho Happy One Elite, cũng ghi diện tích tim tường 70,01 m². Cần lấy tổng giá và lịch thanh toán của căn cụ thể trước khi quyết định mức vay.",
+        "url": "https://staging.realness.vn/assets/happy-one-elite/Layout-can-2PN-corner-happy-one-elite.jpg"
+      },
+      {
+        "type": "heading",
+        "id": "finance-20261213-18",
+        "title": "4. Nếu tiền thưởng về muộn sáu tháng thì sao?"
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261213-19",
+        "body": "Phép thử thứ hai giữ nguyên thu nhập, chi tiêu và lịch gốc đều, nhưng chuyển khoản thưởng 120 triệu từ tháng 12 sang tháng 18. Chỉ có một khoản thưởng trong khoảng 18 tháng đang xét. Lãi vẫn cố định 10% và khoản vay vẫn được trả đủ từng kỳ trong phép tính."
+      },
+      {
+        "type": "table",
+        "id": "finance-20261213-20",
+        "caption": "Thay thời điểm nhận thưởng, không đổi số thưởng",
+        "headers": [
+          "Phép thử",
+          "Thưởng tháng 12",
+          "Thưởng tháng 18"
+        ],
+        "rows": [
+          [
+            "Tiền đầu kỳ tối thiểu để không âm cuối tháng trong 12 tháng đầu",
+            "24,0625 triệu",
+            "25,875 triệu"
+          ],
+          [
+            "Tiền đầu kỳ tối thiểu để đi tới tháng nhận thưởng",
+            "24,0625 triệu",
+            "34 triệu"
+          ],
+          [
+            "Cần bổ sung so với tiền đầu kỳ 20 triệu",
+            "4,0625 triệu",
+            "14 triệu"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261213-21",
+        "body": "Ở phương án thưởng tháng 18, số thiếu lũy kế lớn nhất trước tháng nhận thưởng nằm ở cuối tháng 17, bằng 34 triệu đồng. Bảng không giả định được vay thêm hoặc bỏ một kỳ trả nợ để chờ thưởng. Nếu thưởng không chắc chắn về giá trị hoặc thời điểm, cần chạy riêng trường hợp thưởng thấp hơn hoặc chưa nhận, thay vì dùng bình quân tháng làm nguồn tiền đã có."
+      },
+      {
+        "type": "heading",
+        "id": "finance-20261213-22",
+        "title": "5. Tính quy mô vay theo phần thu nhập đều đặn"
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261213-23",
+        "body": "Một phương án đối chiếu là giới hạn khoản trả nợ kỳ đầu trong 20 triệu đồng còn lại từ lương sau sinh hoạt. Với cùng 240 kỳ gốc đều và lãi 10%, dư nợ P phải thỏa P × (1/240 + 10%/12) ≤ 20, đơn vị triệu đồng. Kết quả là P ≤ 1.600 triệu đồng."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261213-24",
+        "body": "Mức 1,6 tỷ thấp hơn khoản vay đang thử 200 triệu đồng. Đây là trần theo phép trừ ngân sách đã chọn, không phải hạn mức ngân hàng. Ngay ở trần này, kỳ đầu cũng chưa còn tiền tích lũy sau các khoản chi đã tính. Muốn giữ một khoản dư hằng tháng, phải dành khoản đó trước rồi mới tính ngược số vay."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261213-25",
+        "body": "Với hai loại căn Happy One Elite trong ảnh, cần so tổng giá thực tế và mức vốn sẵn có để biết việc giảm vay có khả thi không. Không mặc định Basic rẻ hơn Corner hay hai căn cùng giá chỉ vì ảnh ghi cùng diện tích tim tường. Khi đối chiếu thêm Green Skyline, có thể dùng lại cách kiểm tra theo tháng, nhưng phải thay toàn bộ giá, lịch trả nợ và chi phí của sản phẩm đó."
+      },
+      {
+        "type": "heading",
+        "id": "finance-20261213-26",
+        "title": "6. Chốt nguồn thu và ngày thu nợ bằng dữ liệu thật"
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261213-27",
+        "body": "Techcombank hướng dẫn khách hàng kiểm tra lịch gốc, lãi trong hợp đồng tín dụng, khế ước hoặc thông tin khoản vay, và duy trì đủ tiền tại ngày thu nợ. Nguồn chính thức: https://techcombank.com/khach-hang-ca-nhan/vay/vay-mua-nha/vay-mua-nha-du-an-truc-tiep-tu-chu-dau-tu"
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261213-28",
+        "body": "Nguồn này chỉ hỗ trợ cách đối chiếu lịch trả nợ; không xác nhận Techcombank tài trợ Happy One Elite. Người mua cần đặt ngày lương về, ngày thưởng đã được xác nhận và từng ngày ngân hàng thu nợ vào cùng một lịch. Khoản thưởng dự kiến nên được giữ thành một dòng thu có thời điểm riêng; chỉ phân bổ dần sau khi thực nhận và đã tách các nghĩa vụ khác."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261213-29",
+        "body": "Kết luận của phép thử là về thời điểm: 94,125 triệu đồng dư cả năm vẫn có thể đi cùng thiếu tiền trước thưởng. Quyết định mức vay nên vượt qua cả hai điều kiện, đủ tổng nguồn tiền và đủ tiền tại từng kỳ đến hạn. Trả nợ bằng nguồn thu đều đặn hoặc chuẩn bị trước phần bù có căn cứ sẽ làm kế hoạch ít phụ thuộc hơn vào ngày thưởng."
+      },
+      {
+        "type": "heading",
+        "id": "finance-20261213-30",
+        "title": "Câu hỏi thường gặp"
+      },
+      {
+        "type": "subheading",
+        "id": "finance-20261213-31",
+        "title": "Có thể chia tiền thưởng dự kiến cho 12 tháng để lập ngân sách không?"
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261213-32",
+        "body": "Có thể dùng để nhìn tổng thu năm, nhưng phải giữ riêng ngày thực nhận khi kiểm tra tiền trả nợ. Phân bổ bình quân không tạo tiền sẵn trong các tháng trước thưởng."
+      },
+      {
+        "type": "subheading",
+        "id": "finance-20261213-33",
+        "title": "Dư nợ 1,6 tỷ có phải mức ngân hàng đồng ý cho vay?"
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261213-34",
+        "body": "Không. Đây là kết quả theo thu nhập giả định 45 triệu, sinh hoạt 25 triệu, lãi 10% và gốc đều 240 tháng; chưa phải phê duyệt tín dụng."
+      },
+      {
+        "type": "subheading",
+        "id": "finance-20261213-35",
+        "title": "Mức 24.062.500 đồng có phải quỹ dự phòng đủ cho gia đình?"
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261213-36",
+        "body": "Không. Nó chỉ là tiền đầu kỳ tối thiểu để số dư cuối tháng không âm trong mô hình thưởng tháng 12, chưa tính phát sinh hoặc lệch ngày thu chi trong tháng."
+      },
+      {
+        "type": "heading",
+        "id": "finance-20261213-37",
+        "title": "Nguồn và phạm vi tính toán"
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261213-38",
+        "body": "Đối chiếu ngày 13/12/2026: hai ảnh mặt bằng Basic 2BR và Corner 2BR có sẵn trong kho Happy One Elite trên Realness.vn; trang vay mua nhà dự án chính thức Techcombank dẫn ở trên. Mọi số tiền thu nhập, thưởng, sinh hoạt, tiền đầu kỳ, dư nợ và lãi suất là giả định. Bảng chưa mô phỏng số ngày tính lãi thực tế, lãi thả nổi, phí, hỗ trợ hoặc các dòng chi riêng; chỉ xét cuối tháng. Không xác nhận giá, hạn mức hay điều kiện của căn hộ cụ thể. Số liệu tính trước làm tròn."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Có thể chia tiền thưởng dự kiến cho 12 tháng để lập ngân sách không?",
+        "answer": "Có thể dùng để nhìn tổng thu năm, nhưng phải giữ riêng ngày thực nhận khi kiểm tra tiền trả nợ. Phân bổ bình quân không tạo tiền sẵn trong các tháng trước thưởng."
+      },
+      {
+        "question": "Dư nợ 1,6 tỷ có phải mức ngân hàng đồng ý cho vay?",
+        "answer": "Không. Đây là kết quả theo thu nhập giả định 45 triệu, sinh hoạt 25 triệu, lãi 10% và gốc đều 240 tháng; chưa phải phê duyệt tín dụng."
+      },
+      {
+        "question": "Mức 24.062.500 đồng có phải quỹ dự phòng đủ cho gia đình?",
+        "answer": "Không. Nó chỉ là tiền đầu kỳ tối thiểu để số dư cuối tháng không âm trong mô hình thưởng tháng 12, chưa tính phát sinh hoặc lệch ngày thu chi trong tháng."
+      }
+    ]
+  },
+  {
+    "id": "staging-macro-20261213-tt-genesis-bac-nam-von-nhat",
+    "slug": "tt-genesis-truc-bac-nam-hai-lich-trien-khai-von-nhat-20261213",
+    "legacySlugs": [],
+    "title": "TT Genesis và trục Bắc–Nam: hai lịch triển khai đến năm 2029",
+    "summary": "Kế hoạch khởi công trục Bắc–Nam cuối tháng 12 đưa thêm một mốc theo dõi cho khu Nam. Với TT Genesis, cần đối chiếu lịch hạ tầng với kế hoạch bàn giao của đối tác Nhật, đồng thời phân biệt mục tiêu triển khai và kết quả đã thực hiện.",
+    "topic": "macro",
+    "contentType": "analysis",
+    "status": "staging",
+    "workflow_status": "staging",
+    "originalUrl": "https://staging.realness.vn/phan-tich/tt-genesis-truc-bac-nam-hai-lich-trien-khai-von-nhat-20261213/",
+    "sourceName": "Gia Khiêm",
+    "authorName": "Gia Khiêm",
+    "authorId": "gia-khiem",
+    "readingTime": "8 phút đọc",
+    "sourceRefs": [
+      "https://nhandan.vn/cuoi-thang-12-thanh-pho-ho-chi-minh-du-kien-khoi-cong-7-du-an-ha-tang-trong-diem-post1009753.html",
+      "https://www.hinokiya-group.jp/contents/wp-content/uploads/2026/06/20260611.pdf",
+      "https://www.cigr.co.jp/app/uploads/sites/6/2026/10/261029_pj2_vietnam_l_.pdf",
+      "https://realness.vn/du-an/ttgenesis2/"
+    ],
+    "publishedAt": "13/12/2026",
+    "modifiedAt": "13/12/2026",
+    "relatedEntityIds": [
+      "tt-genesis"
+    ],
+    "parentProjectSlug": "tt-genesis",
+    "parentProjectName": "TT Genesis",
+    "disclosure": "",
+    "canonical": true,
+    "heroImage": "/du-an/ttgenesis2/wp-content/uploads/2026/07/Thiet-ke-chua-co-ten-11.png",
+    "heroImageUrl": "https://staging.realness.vn/du-an/ttgenesis2/wp-content/uploads/2026/07/Thiet-ke-chua-co-ten-11.png",
+    "secondaryImageUrl": "https://staging.realness.vn/du-an/ttgenesis/assets/images/png-banner.webp",
+    "images": [
+      {
+        "src": "/du-an/ttgenesis2/wp-content/uploads/2026/07/Thiet-ke-chua-co-ten-11.png",
+        "alt": "Sơ đồ TT Genesis tại Đào Sư Tích trong tương quan với Nguyễn Hữu Thọ và Nguyễn Văn Linh",
+        "caption": "Sơ đồ kết nối TT Genesis trong kho tư liệu dự án. Các ký hiệu metro, cầu và tuyến tương lai minh họa định hướng không gian; không xác nhận tình trạng khai thác hoặc thời gian đi lại. Có thể mở hình để xem kích thước gốc.",
+        "url": "https://staging.realness.vn/du-an/ttgenesis2/wp-content/uploads/2026/07/Thiet-ke-chua-co-ten-11.png",
+        "aspectRatio": "16:9",
+        "cleanUrl": "/du-an/ttgenesis2/wp-content/uploads/2026/07/Thiet-ke-chua-co-ten-11.png"
+      },
+      {
+        "src": "/du-an/ttgenesis/assets/images/png-banner.webp",
+        "alt": "Phối cảnh tổng thể các khối tháp TT Genesis ven mặt nước và không gian đô thị xung quanh",
+        "caption": "Phối cảnh tổng thể TT Genesis từ bộ ảnh landing page dự án. Khối nhà, cảnh quan và cầu xuất hiện trong hình là minh họa thiết kế, chưa xác nhận hoàn thành hoặc đưa vào sử dụng.",
+        "url": "https://staging.realness.vn/du-an/ttgenesis/assets/images/png-banner.webp",
+        "aspectRatio": "16:9",
+        "cleanUrl": "/du-an/ttgenesis/assets/images/png-banner.webp"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "heading",
+        "title": "1. Kế hoạch cuối tháng 12 chưa phải xác nhận khởi công",
+        "id": "macro-20261213-01"
+      },
+      {
+        "type": "paragraph",
+        "body": "Báo Nhân Dân tối 12/12/2026 đưa trục Bắc–Nam, tức đường Nguyễn Hữu Thọ, vào nhóm dự án dự kiến khởi công ngày 31/12. Thành phố yêu cầu hoàn tất thủ tục và đáp ứng điều kiện trước khi triển khai. Phạm vi nâng cấp được nêu từ Nguyễn Văn Linh tới cao tốc Bến Lức–Long Thành, dài gần 9 km, quy mô 10 làn xe. Nguồn đặt thời gian hoàn thành nhóm hai dự án BOT trong giai đoạn 2028–2029.",
+        "id": "macro-20261213-02"
+      },
+      {
+        "type": "paragraph",
+        "body": "Nguồn: Nhân Dân, ngày 12/12/2026, 19:48. https://nhandan.vn/cuoi-thang-12-thanh-pho-ho-chi-minh-du-kien-khoi-cong-7-du-an-ha-tang-trong-diem-post1009753.html",
+        "id": "macro-20261213-03"
+      },
+      {
+        "type": "paragraph",
+        "body": "Thông tin mới tạo một thời điểm để kiểm tra tiến độ chuẩn bị. Tại ngày đối chiếu của bài, lễ khởi công vẫn ở phía trước. Đánh giá khả năng cung cấp kết nối cần tiếp tục theo dõi điều kiện triển khai, mặt bằng, thi công và phạm vi được đưa vào sử dụng. Mỗi mốc giải quyết một phần khác nhau của quá trình hình thành tuyến đường.",
+        "id": "macro-20261213-04"
+      },
+      {
+        "type": "paragraph",
+        "body": "Về kinh tế đô thị, năng lực một trục giao thông chỉ chuyển thành lợi ích cho khu dân cư khi hành trình tiếp cận liên tục. Số làn ở đường chính có thể tăng trong khi thời gian chờ tại đường nhánh hoặc nút rẽ vẫn lớn. Vì vậy, cần đánh giá cả mạng kết nối, thay vì dùng riêng quy mô tuyến để suy ra thời gian di chuyển của cư dân.",
+        "id": "macro-20261213-05"
+      },
+      {
+        "type": "heading",
+        "title": "2. TT Genesis: từ Đào Sư Tích tới trục vùng",
+        "id": "macro-20261213-06"
+      },
+      {
+        "type": "paragraph",
+        "body": "Sơ đồ trong tư liệu TT Genesis đặt dự án bên Đào Sư Tích, thể hiện tương quan với Nguyễn Hữu Thọ và Nguyễn Văn Linh. Đây là điểm bắt đầu để xác định đường tiếp cận, chưa phải bằng chứng dự án có một lối đấu nối trực tiếp vào toàn bộ phần đường nâng cấp. Hướng rẽ, cầu qua sông rạch và tổ chức giao thông cần được kiểm tra theo từng hành trình.",
+        "id": "macro-20261213-07"
+      },
+      {
+        "type": "paragraph",
+        "body": "Nguồn: Tư liệu TT Genesis trên Realness.vn. https://realness.vn/du-an/ttgenesis2/",
+        "id": "macro-20261213-08"
+      },
+      {
+        "type": "paragraph",
+        "body": "Một phép đối chiếu hữu ích là giữ nguyên nơi làm việc và khung giờ, rồi tách chuyến đi thành đoạn từ cổng ra đường chính, đoạn trên trục vùng và đoạn tới điểm đến. Thời gian chờ tại mỗi phần cần ghi riêng. Cách làm này cho biết công trình mới có tác động vào đúng phần đang gây chậm hay chỉ cải thiện một đoạn vốn đã thuận tiện.",
+        "id": "macro-20261213-09"
+      },
+      {
+        "type": "paragraph",
+        "body": "Với gia đình nhận nhà trong giai đoạn hạ tầng còn thi công, điều kiện tiếp cận tạm cũng là một phần chất lượng cư trú: đường đi cho xe máy, ôtô, xe đưa đón và lối dành cho người đi bộ có thể khác nhau. Bài chưa khảo sát hiện trường để kết luận số phút tiết kiệm, hành trình tối ưu hoặc tác động cụ thể của rào chắn tới TT Genesis.",
+        "id": "macro-20261213-10"
+      },
+      {
+        "type": "heading",
+        "title": "3. Đối tác Nhật: bằng chứng tham gia và định hướng nguồn cung",
+        "id": "macro-20261213-11"
+      },
+      {
+        "type": "paragraph",
+        "body": "Hinokiya Group ngày 11/06/2026 công bố quyết định tham gia TT Genesis cùng TT Capital, Cosmos Initia và Koterasu Partners. Doanh nghiệp định hướng cung cấp nhà ở cho nhóm thu nhập trung bình. Mục tiêu hợp tác được nêu là cung cấp 1.000–2.000 căn mỗi năm trong trung và dài hạn; đây là định hướng của quan hệ hợp tác, chưa phải số căn TT Genesis bàn giao hằng năm.",
+        "id": "macro-20261213-12"
+      },
+      {
+        "type": "paragraph",
+        "body": "Nguồn: Hinokiya Group, thông cáo ngày 11/06/2026. https://www.hinokiya-group.jp/contents/wp-content/uploads/2026/06/20260611.pdf",
+        "id": "macro-20261213-13"
+      },
+      {
+        "type": "paragraph",
+        "body": "Sự tham gia này cho thấy doanh nghiệp nước ngoài lựa chọn phát triển sản phẩm nhà ở cho nhu cầu trong nước. Vốn và kinh nghiệm phát triển có thể hướng tới hộ gia đình Việt Nam, không nhất thiết dựa trên giả định phải có thêm chuyên gia ngoại đến thuê. Cần phân biệt quốc tịch bên tham gia phát triển với nhóm khách hàng mà sản phẩm phục vụ.",
+        "id": "macro-20261213-14"
+      },
+      {
+        "type": "paragraph",
+        "body": "Các thông cáo được đối chiếu chưa cung cấp đầy đủ tỷ lệ góp vốn và số tiền đã giải ngân cho từng giai đoạn. Bởi vậy, bài xác nhận được sự tham gia đã công bố, chưa định lượng dòng vốn ngoại thực hiện tại dự án. Kinh phí công trình giao thông cũng thuộc một quá trình đầu tư riêng; không cộng vào vốn ngoại của khu căn hộ.",
+        "id": "macro-20261213-15"
+      },
+      {
+        "type": "heading",
+        "title": "4. Lịch bàn giao nhà và lịch hoàn thành đường cần đối chiếu riêng",
+        "id": "macro-20261213-16"
+      },
+      {
+        "type": "paragraph",
+        "body": "Thông cáo Cosmos Initia ngày 29/10/2026 mô tả TT Genesis trên khoảng 1,9 ha, tổng quy mô dự kiến khoảng 1.400 căn gồm chung cư và nhà riêng lẻ, cao tối đa 30 tầng. Sự kiện ngày 24/10 nhận đăng ký cho phạm vi 400 căn giai đoạn đầu Lucis. Bảng thông tin dự án dự kiến bắt đầu bàn giao khoảng quý III/2029 và lưu ý kế hoạch có thể thay đổi.",
+        "id": "macro-20261213-17"
+      },
+      {
+        "type": "paragraph",
+        "body": "Nguồn: Cosmos Initia, thông cáo ngày 29/10/2026, trang 1–2. https://www.cigr.co.jp/app/uploads/sites/6/2026/10/261029_pj2_vietnam_l_.pdf",
+        "id": "macro-20261213-18"
+      },
+      {
+        "type": "paragraph",
+        "body": "Nhận đăng ký là bước tiếp cận khách hàng. Phạm vi của một đợt đăng ký chưa cho biết bao nhiêu giao dịch đã chuyển thành hợp đồng hoặc khoản thu. Để đánh giá khả năng hoàn thành theo lịch, cần hồ sơ tiến độ xây dựng và điều kiện giao dịch áp dụng cho đúng sản phẩm. Những bằng chứng này bổ sung cho công bố của đối tác phát triển.",
+        "id": "macro-20261213-19"
+      },
+      {
+        "type": "paragraph",
+        "body": "Đối chiếu hai lịch: Trục Bắc–Nam: Dự kiến khởi công 31/12/2026; nguồn nêu giai đoạn hoàn thành 2028–2029. TT Genesis: Dự kiến bắt đầu bàn giao khoảng quý III/2029.",
+        "id": "macro-20261213-20"
+      },
+      {
+        "type": "paragraph",
+        "body": "Hai lịch có khoảng thời gian giao nhau nhưng chưa bảo đảm điều kiện sử dụng sẽ đồng bộ. Một tuyến có thể mở từng phần, trong khi khu nhà nhận bàn giao theo từng đợt. Đánh giá cần đối chiếu đúng cổng ra vào, đúng đoạn đường và đúng thời điểm cư dân bắt đầu sinh hoạt; một mốc hoàn thành chung chưa giải quyết hết những khác biệt đó.",
+        "id": "macro-20261213-21"
+      },
+      {
+        "type": "heading",
+        "title": "5. Ba tình huống làm thay đổi trải nghiệm cư trú",
+        "id": "macro-20261213-22"
+      },
+      {
+        "type": "paragraph",
+        "body": "Nếu đường hoàn thành trước khi cư dân nhận nhà, bằng chứng cần quan sát là năng lực tiếp cận đã vận hành: hành trình có liên tục không, nút giao nào còn chờ và điều kiện đi bộ ra sao. Khi đó, có thể chuyển phần lợi ích đã đo được vào đánh giá sử dụng thực tế, thay vì tiếp tục dựa vào bản vẽ.",
+        "id": "macro-20261213-23"
+      },
+      {
+        "type": "paragraph",
+        "body": "Nếu cư dân nhận nhà khi một phần tuyến còn thi công, cần đánh giá tổ chức giao thông tạm, thời gian đi lại và khả năng tiếp cận dịch vụ thiết yếu. Nếu cả hai tiến trình cùng chậm, nhu cầu chuyển chỗ ở và lịch sử dụng vốn của hộ gia đình phải dựa trên những mốc cập nhật riêng. Đây là các tình huống phân tích, chưa phải dự báo xác suất hoặc kết luận tiến độ sẽ trễ.",
+        "id": "macro-20261213-24"
+      },
+      {
+        "type": "paragraph",
+        "body": "Giá trị của dòng vốn ngoại trong trường hợp này nằm ở việc góp phần tạo nguồn cung phù hợp nhu cầu cư trú, còn giá trị của đầu tư giao thông nằm ở khả năng phục vụ hành trình. Hai quá trình có thể hỗ trợ nhau nhưng cần bằng chứng cho từng mắt xích. Bài chưa có dữ liệu để định lượng mức tăng giá căn hộ hoặc lợi suất thuê do trục Bắc–Nam.",
+        "id": "macro-20261213-25"
+      },
+      {
+        "type": "heading",
+        "title": "Nguồn và phạm vi đối chiếu",
+        "id": "macro-20261213-26"
+      },
+      {
+        "type": "paragraph",
+        "body": "Đối chiếu ngày 13/12/2026 từ tin Nhân Dân tối 12/12, thông cáo Hinokiya Group ngày 11/06 và Cosmos Initia ngày 29/10. Hai ảnh lấy từ kho TT Genesis và bộ ảnh landing page, đã kiểm tra trực quan; bản đồ giữ nguyên các ký hiệu định hướng. Nhận định về sự phối hợp tiến độ và các tình huống cư trú là phân tích của tác giả. Chưa khảo sát hành trình hoặc xác minh số tiền vốn ngoại đã thực hiện.",
+        "id": "macro-20261213-27"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Kế hoạch cuối tháng 12 có xác nhận trục Bắc–Nam đã khởi công chưa?",
+        "answer": "Chưa. Nguồn nêu lịch dự kiến, kèm yêu cầu hoàn tất thủ tục và điều kiện trước triển khai."
+      },
+      {
+        "question": "Sự tham gia của đối tác Nhật có đồng nghĩa TT Genesis chủ yếu cho người nước ngoài thuê?",
+        "answer": "Không thể suy ra như vậy. Công bố đối tác định hướng nhà ở cho nhóm thu nhập trung bình; nhóm người mua và sử dụng cần đánh giá riêng."
+      },
+      {
+        "question": "Lịch đường và lịch căn hộ có bảo đảm được sử dụng đồng thời không?",
+        "answer": "Chưa đủ cơ sở bảo đảm. Cần kiểm tra phạm vi khai thác đường, tiến độ và điều kiện bàn giao đúng sản phẩm."
+      }
+    ]
+  },
+  {
     "id": "staging-comparison-20261212-happy-one-elite-palm-river",
     "slug": "so-sanh-happy-one-elite-palm-river-cong-nang-dien-tich-von-cho-thue-20261212",
     "legacySlugs": [],
