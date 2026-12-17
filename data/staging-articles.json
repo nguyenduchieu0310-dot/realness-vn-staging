@@ -1,5 +1,962 @@
 [
   {
+    "id": "staging-comparison-20261217-happy-one-elite-tt-genesis",
+    "slug": "so-sanh-happy-one-elite-tt-genesis-loi-suat-chi-phi-thay-khach-20261217",
+    "legacySlugs": [],
+    "title": "Happy One Elite và TT Genesis: tính lại lợi suất sau chi phí thay khách",
+    "summary": "Hai căn cùng hai phòng ngủ có thể khác tổng vốn, công năng và chi phí đưa trở lại thị trường sau mỗi hợp đồng thuê. Đối chiếu Happy One Elite với TT Genesis, rồi thử tác động của thời gian trống và chi phí tìm khách.",
+    "topic": "project",
+    "contentType": "analysis",
+    "status": "staging",
+    "workflow_status": "staging",
+    "originalUrl": "https://staging.realness.vn/phan-tich/so-sanh-happy-one-elite-tt-genesis-loi-suat-chi-phi-thay-khach-20261217/",
+    "sourceName": "Tuấn Kiệt",
+    "authorName": "Tuấn Kiệt",
+    "authorId": "tuan-kiet",
+    "readingTime": "11 phút đọc",
+    "publishedAt": "17/12/2026",
+    "modifiedAt": "17/12/2026",
+    "sourceRefs": [
+      "https://vanxuangroup.com.vn/vi/du-an/sap-trien-khai/happy-one-tam-binh.html",
+      "https://happyoneelite.com.vn/mat-bang-happy-one-elite/",
+      "https://happyoneelite.com.vn/",
+      "https://ttgenesis.vn/",
+      "https://ttgenesis.vn/mat-bang-tang/",
+      "https://ttcapital.vn/tin-tuc/le-ky-ket-lien-doanh-du-an-tt-genesis/",
+      "https://happyoneelite.com.vn/wp-content/themes/happyoneelite/assets/docs/phap-ly-chu-truong-dau-tu.pdf",
+      "https://happyoneelite.com.vn/wp-content/themes/happyoneelite/assets/docs/phap-ly-quy-hoach-tong-mat-bang.pdf",
+      "https://realness.vn/du-an/happy-one-elite/",
+      "https://realness.vn/du-an/ttgenesis2/"
+    ],
+    "relatedEntityIds": [
+      "happy-one-elite",
+      "tt-genesis"
+    ],
+    "parentProjectSlug": "happy-one-elite",
+    "parentProjectName": "Happy One Elite & TT Genesis",
+    "disclosure": "Đọc nguồn công khai và tư liệu dự án ngày 17/12/2026; chưa khảo sát hiện trường, đối soát đủ hồ sơ theo căn hoặc thu thập đủ hợp đồng thuê. Mô hình A/B hoàn toàn giả định, không đại diện giá mua, giá thuê hoặc dự báo lợi nhuận hai dự án.",
+    "canonical": true,
+    "heroImage": "/assets/happy-one-elite/Phoi-canh-du-an-happy-one-elite-tam-binh.jpg",
+    "heroImageUrl": "https://staging.realness.vn/assets/happy-one-elite/Phoi-canh-du-an-happy-one-elite-tam-binh.jpg",
+    "secondaryImageUrl": "https://staging.realness.vn/du-an/ttgenesis2/wp-content/uploads/2026/09/CAN-HO-TRI-THUC-NHAT-BAN-TAI-NAM-SAI-GON.jpg",
+    "images": [
+      {
+        "src": "/assets/happy-one-elite/Phoi-canh-du-an-happy-one-elite-tam-binh.jpg",
+        "alt": "Phối cảnh tổng thể Happy One Elite Tam Bình với hai khối tháp và khối đế",
+        "caption": "Happy One Elite: phối cảnh tổng thể trong kho tư liệu Realness.vn. Hình minh họa thiết kế, không xác nhận tiến độ, ngày nhận nhà hoặc tầm nhìn của một căn cụ thể.",
+        "url": "https://staging.realness.vn/assets/happy-one-elite/Phoi-canh-du-an-happy-one-elite-tam-binh.jpg",
+        "cleanUrl": "/assets/happy-one-elite/Phoi-canh-du-an-happy-one-elite-tam-binh.jpg",
+        "aspectRatio": "16:9"
+      },
+      {
+        "src": "/du-an/ttgenesis2/wp-content/uploads/2026/09/CAN-HO-TRI-THUC-NHAT-BAN-TAI-NAM-SAI-GON.jpg",
+        "alt": "Phối cảnh tổng thể các khối tháp TT Genesis tại khu Nam TP.HCM",
+        "caption": "TT Genesis: phối cảnh tổng thể trong kho tư liệu dự án Realness.vn. Cảnh quan mặt nước và kiến trúc là hình minh họa; phạm vi sử dụng, bàn giao và hiện trạng cần đối chiếu hồ sơ riêng.",
+        "url": "https://staging.realness.vn/du-an/ttgenesis2/wp-content/uploads/2026/09/CAN-HO-TRI-THUC-NHAT-BAN-TAI-NAM-SAI-GON.jpg",
+        "cleanUrl": "/du-an/ttgenesis2/wp-content/uploads/2026/09/CAN-HO-TRI-THUC-NHAT-BAN-TAI-NAM-SAI-GON.jpg",
+        "aspectRatio": "16:9"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "heading",
+        "title": "1. Tam Bình và khu Nam cần hai bộ dữ kiện thuê riêng",
+        "id": "comparison-20261217-01"
+      },
+      {
+        "type": "paragraph",
+        "body": "Happy One Elite và TT Genesis có thể cùng xuất hiện trong một danh sách căn hai phòng ngủ, nhưng không nên coi là hai tài sản thay thế hoàn toàn. Người thuê chọn hành trình đi làm, trường học, diện tích sử dụng và ngân sách tháng trước khi chọn tên dự án. Với người mua để cho thuê, câu hỏi tiếp theo là khoản tiền còn lại sau thời gian trống và mỗi lần đưa căn trở lại thị trường.",
+        "id": "comparison-20261217-02"
+      },
+      {
+        "type": "paragraph",
+        "body": "Trang Vạn Xuân Group xác nhận Happy One Tam Bình là Happy One Elite thuộc dòng Happy One, dự kiến triển khai trong năm 2026. Trang do Vạn Xuân Service vận hành ghi địa chỉ 218 đường Tam Bình, phường Tam Bình. Bài dùng thông tin địa chỉ công bố này cho hướng khảo sát; cần kiểm tra lối vào, giấy tờ và cách đánh số hiện hành khi chọn căn, thay vì chỉ dựa vào ghim bản đồ.",
+        "id": "comparison-20261217-03"
+      },
+      {
+        "type": "source",
+        "title": "Vạn Xuân Group: trang giới thiệu Happy One Tam Bình – Happy One Elite",
+        "url": "https://vanxuangroup.com.vn/vi/du-an/sap-trien-khai/happy-one-tam-binh.html",
+        "id": "comparison-20261217-04"
+      },
+      {
+        "type": "source",
+        "title": "Vạn Xuân Service: địa chỉ, thông tin bàn giao và đơn vị vận hành trang",
+        "url": "https://happyoneelite.com.vn/",
+        "id": "comparison-20261217-05"
+      },
+      {
+        "type": "paragraph",
+        "body": "Tư liệu Realness.vn mô tả Happy One Elite trên khu đất khoảng 8.761 m², hai tháp A–B cao 25 tầng nổi, có tum và hai tầng hầm. Về cơ cấu, trang mặt bằng Vạn Xuân Service công bố 784 sản phẩm gồm 556 căn hộ ở, 159 officetel và 69 căn thương mại. Do tổng này gồm nhiều chức năng, không dùng 784 như số căn hộ ở thuần túy hoặc số căn cạnh tranh cho thuê cùng một phân khúc.",
+        "id": "comparison-20261217-06"
+      },
+      {
+        "type": "source",
+        "title": "Realness.vn: Happy One Elite, quy mô đất và tư liệu dự án",
+        "url": "https://realness.vn/du-an/happy-one-elite/",
+        "id": "comparison-20261217-07"
+      },
+      {
+        "type": "source",
+        "title": "Vạn Xuân Service: cơ cấu sản phẩm và cặp diện tích căn điển hình Happy One Elite",
+        "url": "https://happyoneelite.com.vn/mat-bang-happy-one-elite/",
+        "id": "comparison-20261217-08"
+      },
+      {
+        "type": "paragraph",
+        "body": "TT Genesis giới thiệu khu đất 1,9 ha, hai tòa tháp đôi cao 30 tầng, hai tầng hầm và 1.438 căn hộ. Cách gọi tháp được giữ theo nguồn; cơ cấu cần khớp với hồ sơ chi tiết. TT Capital đặt dự án trên đường 30 m trong khu dân cư Đào Sư Tích – Phước Kiển, khu Nam TP.HCM. Đây là hướng kết nối khác Tam Bình, nên tiền thuê của khu vực này không thể bê nguyên sang khu vực kia.",
+        "id": "comparison-20261217-09"
+      },
+      {
+        "type": "source",
+        "title": "TT Genesis: quy mô và giới thiệu thương hiệu bàn giao",
+        "url": "https://ttgenesis.vn/",
+        "id": "comparison-20261217-10"
+      },
+      {
+        "type": "source",
+        "title": "TT Capital: vị trí TT Genesis trong bài về liên doanh ngày 05/06/2026",
+        "url": "https://ttcapital.vn/tin-tuc/le-ky-ket-lien-doanh-du-an-tt-genesis/",
+        "id": "comparison-20261217-11"
+      },
+      {
+        "type": "paragraph",
+        "body": "Để kiểm tra nhu cầu, nên tìm các trường hợp thuê cùng loại căn trong từng khu vực: nơi làm việc của khách, thời hạn hợp đồng, số người ở và khoản phí đã bao gồm. Chưa có mẫu hợp đồng thuê đủ để kết luận dự án nào giữ khách lâu hơn. Các mô tả cộng đồng hoặc tiện ích không thay thế được bằng chứng này.",
+        "id": "comparison-20261217-12"
+      },
+      {
+        "type": "heading",
+        "title": "2. So diện tích sử dụng và công năng trước khi so đơn giá",
+        "id": "comparison-20261217-13"
+      },
+      {
+        "type": "image",
+        "src": "/du-an/ttgenesis2/wp-content/uploads/2026/09/CAN-HO-TRI-THUC-NHAT-BAN-TAI-NAM-SAI-GON.jpg",
+        "alt": "Phối cảnh tổng thể các khối tháp TT Genesis tại khu Nam TP.HCM",
+        "caption": "TT Genesis: phối cảnh tổng thể trong kho tư liệu dự án Realness.vn. Cảnh quan mặt nước và kiến trúc là hình minh họa; phạm vi sử dụng, bàn giao và hiện trạng cần đối chiếu hồ sơ riêng.",
+        "url": "https://staging.realness.vn/du-an/ttgenesis2/wp-content/uploads/2026/09/CAN-HO-TRI-THUC-NHAT-BAN-TAI-NAM-SAI-GON.jpg",
+        "cleanUrl": "/du-an/ttgenesis2/wp-content/uploads/2026/09/CAN-HO-TRI-THUC-NHAT-BAN-TAI-NAM-SAI-GON.jpg",
+        "aspectRatio": "16:9",
+        "id": "comparison-20261217-14"
+      },
+      {
+        "type": "paragraph",
+        "body": "Bảng căn điển hình tầng 8–21 trên trang Vạn Xuân Service tách hai mẫu 2BR: 70,82 m² tim tường/63,15 m² sử dụng và 70,61/63,14 m². Đây là thông tin của trang phân phối, không phải bảng diện tích đã được bài đo lại hoặc phụ lục ký cho một căn. Cần dùng cặp diện tích có nhãn rõ, thay vì coi dải 69,80–71,01 m² trong tư liệu giới thiệu là diện tích sử dụng để so với dự án khác.",
+        "id": "comparison-20261217-15"
+      },
+      {
+        "type": "source",
+        "title": "Vạn Xuân Service: cơ cấu sản phẩm và cặp diện tích căn điển hình Happy One Elite",
+        "url": "https://happyoneelite.com.vn/mat-bang-happy-one-elite/",
+        "id": "comparison-20261217-16"
+      },
+      {
+        "type": "paragraph",
+        "body": "Trang mặt bằng TT Genesis công bố loại 2BR Basic có 69,00 m² tim tường và 63,42 m² lọt lòng. So riêng ví dụ 63,15 m² với 63,42 m² cho chênh lệch 0,27 m²; phép trừ này chưa phải so hai mã căn tương đồng về tầng, hướng hoặc thiết kế. Diện tích gần nhau không chứng minh phòng ngủ, khu vệ sinh và chỗ chứa đồ sử dụng giống nhau.",
+        "id": "comparison-20261217-17"
+      },
+      {
+        "type": "source",
+        "title": "TT Genesis: mặt bằng và diện tích loại 2BR Basic",
+        "url": "https://ttgenesis.vn/mat-bang-tang/",
+        "id": "comparison-20261217-18"
+      },
+      {
+        "type": "paragraph",
+        "body": "Cần đặt kích thước đồ thực vào bản vẽ: giường, tủ, bàn ăn, máy giặt và bàn làm việc. Kiểm tra cửa phòng vệ sinh có cản lối đi hay không, đường vận chuyển đồ từ sảnh đến căn và các bề mặt cần bảo dưỡng. Đây là những hạng mục có thể ảnh hưởng đến thời gian làm mới căn khi đổi khách; chưa thể suy ra chi phí từ ảnh phối cảnh hoặc ảnh nhà mẫu.",
+        "id": "comparison-20261217-19"
+      },
+      {
+        "type": "paragraph",
+        "body": "Về mật độ xây dựng, bài chưa đối soát được hai chỉ tiêu trên cùng ranh đất và định nghĩa từ bộ quy hoạch đầy đủ. Quy mô đất nhỏ hơn hoặc số tầng thấp hơn chưa đủ kết luận thoáng hơn. Khi khảo sát, cần kiểm tra dấu chân khối đế, khoảng cách cửa sổ đối diện, lối xe vào hầm và không gian sinh hoạt chung. Chưa có cơ sở để chấm điểm hơn kém về mật độ giữa hai dự án.",
+        "id": "comparison-20261217-20"
+      },
+      {
+        "type": "heading",
+        "title": "3. Bàn giao và hồ sơ là điều kiện để bắt đầu tính năm khai thác",
+        "id": "comparison-20261217-21"
+      },
+      {
+        "type": "paragraph",
+        "body": "Vạn Xuân Service ghi Happy One Elite đã động thổ ngày 15/10/2026 và thời gian bàn giao sẽ công bố trong hợp đồng mua bán. Đây là phát biểu của đơn vị phân phối, không phải biên bản nhận nhà. Các quà tặng, đồ nội thất trong nhà mẫu hoặc mô tả vật liệu cần khớp với danh mục và điều kiện áp dụng của căn được chọn trước khi lập ngân sách hoàn thiện.",
+        "id": "comparison-20261217-22"
+      },
+      {
+        "type": "source",
+        "title": "Vạn Xuân Service: địa chỉ, thông tin bàn giao và đơn vị vận hành trang",
+        "url": "https://happyoneelite.com.vn/",
+        "id": "comparison-20261217-23"
+      },
+      {
+        "type": "paragraph",
+        "body": "Hai bản sao PDF pháp lý công khai trên trang phân phối được mở kiểm tra đều chỉ gồm hai trang: trang đầu và trang cuối của tài liệu dài hơn. Chúng chưa cung cấp toàn bộ nội dung và phụ lục để bài đối soát quy mô, chỉ tiêu hoặc điều kiện từng căn. Cần lấy bộ đầy đủ và xác minh hiệu lực, phạm vi áp dụng trước giao dịch; việc có bản sao chủ trương hoặc quy hoạch chưa đủ để bài xác nhận điều kiện bán.",
+        "id": "comparison-20261217-24"
+      },
+      {
+        "type": "source",
+        "title": "Bản sao quyết định chủ trương đầu tư được đăng trên trang Vạn Xuân Service",
+        "url": "https://happyoneelite.com.vn/wp-content/themes/happyoneelite/assets/docs/phap-ly-chu-truong-dau-tu.pdf",
+        "id": "comparison-20261217-25"
+      },
+      {
+        "type": "source",
+        "title": "Bản sao văn bản quy hoạch tổng mặt bằng được đăng trên trang Vạn Xuân Service",
+        "url": "https://happyoneelite.com.vn/wp-content/themes/happyoneelite/assets/docs/phap-ly-quy-hoach-tong-mat-bang.pdf",
+        "id": "comparison-20261217-26"
+      },
+      {
+        "type": "paragraph",
+        "body": "TT Genesis có khu vực giới thiệu thương hiệu nội thất bàn giao trên trang dự án, nhưng nhóm logo không phải danh mục thiết bị theo mã căn. Bài chưa có bộ phụ lục hoàn thiện, văn bản đủ điều kiện áp dụng cho căn chọn hoặc lịch nhận nhà đã xác nhận. Thông tin bàn giao cuối năm 2027 trong bài về liên doanh của TT Capital nói đến TT Avio, không được chuyển sang TT Genesis.",
+        "id": "comparison-20261217-27"
+      },
+      {
+        "type": "source",
+        "title": "TT Genesis: quy mô và giới thiệu thương hiệu bàn giao",
+        "url": "https://ttgenesis.vn/",
+        "id": "comparison-20261217-28"
+      },
+      {
+        "type": "source",
+        "title": "TT Capital: vị trí TT Genesis trong bài về liên doanh ngày 05/06/2026",
+        "url": "https://ttcapital.vn/tin-tuc/le-ky-ket-lien-doanh-du-an-tt-genesis/",
+        "id": "comparison-20261217-29"
+      },
+      {
+        "type": "paragraph",
+        "body": "Khi căn còn chưa vận hành, phải tách chi phí thời gian chờ khỏi chi phí đổi khách trong một năm đã có thể cho thuê. Một khoản hỗ trợ thanh toán giai đoạn đầu cũng không bảo đảm số tháng có khách về sau. Mô hình dưới đây bắt đầu từ một năm vận hành ổn định giả định, không được hiểu là dòng tiền năm 2027 hoặc thời điểm nhận nhà của hai dự án.",
+        "id": "comparison-20261217-30"
+      },
+      {
+        "type": "table",
+        "title": "Bảy tiêu chí cần chốt theo căn",
+        "rows": [
+          [
+            "Tiêu chí",
+            "Happy One Elite",
+            "TT Genesis"
+          ],
+          [
+            "Quy mô",
+            "Khoảng 8.761 m² theo Realness; cơ cấu giới thiệu gồm căn hộ, officetel và thương mại",
+            "1,9 ha; hai tháp đôi 30 tầng, 1.438 căn theo trang dự án"
+          ],
+          [
+            "Mật độ xây dựng",
+            "Chưa đối soát đủ bộ quy hoạch trên cùng cơ sở",
+            "Chưa đủ chỉ tiêu đồng nhất để xếp hạng"
+          ],
+          [
+            "Vị trí",
+            "218 Tam Bình theo trang phân phối; đo hành trình khu vực Tam Bình",
+            "Đường 30 m, KDC Đào Sư Tích theo TT Capital"
+          ],
+          [
+            "Mặt bằng",
+            "Mẫu 2BR: 63,14–63,15 m² sử dụng theo trang phân phối",
+            "2BR Basic: 63,42 m² lọt lòng theo trang mặt bằng"
+          ],
+          [
+            "Bàn giao",
+            "Cần danh mục theo căn và lịch trong hợp đồng",
+            "Cần phụ lục theo căn; không dùng logo thay danh mục"
+          ],
+          [
+            "Pháp lý",
+            "Bản sao công khai chưa đủ bộ; chưa xác nhận điều kiện của căn",
+            "Chưa đối soát đầy đủ bộ hồ sơ của căn chọn"
+          ],
+          [
+            "Hiệu suất đầu tư/thuê",
+            "Phải tính tháng trống và chi phí thay khách",
+            "Cùng phương pháp; chưa có mẫu thuê đủ để xếp hạng"
+          ]
+        ],
+        "id": "comparison-20261217-31"
+      },
+      {
+        "type": "heading",
+        "title": "4. Thuê mỗi tháng cao hơn nhưng thay khách nhiều hơn",
+        "id": "comparison-20261217-32"
+      },
+      {
+        "type": "paragraph",
+        "body": "Phương án A/B sau đây hoàn toàn do tác giả giả định, không gắn A hoặc B cho Happy One Elite hay TT Genesis. Tổng vốn, mức thuê, số tháng có khách và chi phí đều là số mẫu, không phải báo giá hoặc dự báo thị trường. Tổng vốn đã gồm tiền mua và chuẩn bị ban đầu. Mô hình chưa tính thuế, lãi vay, tăng giá bán lại, lạm phát hoặc chi phí chờ bàn giao.",
+        "id": "comparison-20261217-33"
+      },
+      {
+        "type": "table",
+        "title": "Mô hình một năm vận hành: đơn vị triệu đồng, trừ số tháng và tỷ suất",
+        "rows": [
+          [
+            "Chỉ tiêu",
+            "Phương án A",
+            "Phương án B"
+          ],
+          [
+            "Tổng vốn đưa vào khai thác",
+            "4.400",
+            "4.200"
+          ],
+          [
+            "Tiền thuê mỗi tháng có khách",
+            "16",
+            "18"
+          ],
+          [
+            "Số tháng có khách trong năm",
+            "11",
+            "10"
+          ],
+          [
+            "Doanh thu thuê",
+            "176",
+            "180"
+          ],
+          [
+            "Chi phí năm ngoài khoản thay khách",
+            "18",
+            "20"
+          ],
+          [
+            "Số lượt phát sinh chi phí thay khách trong năm",
+            "1",
+            "2"
+          ],
+          [
+            "Chi phí mỗi lượt thay khách",
+            "6",
+            "9"
+          ],
+          [
+            "Tổng chi phí thay khách",
+            "6",
+            "18"
+          ],
+          [
+            "Thu nhập sau chi phí, trước thuế và lãi vay",
+            "152",
+            "142"
+          ],
+          [
+            "Tỷ suất trên tổng vốn",
+            "3,45%",
+            "3,38%"
+          ]
+        ],
+        "id": "comparison-20261217-34"
+      },
+      {
+        "type": "paragraph",
+        "body": "Mỗi lượt thay khách trong ví dụ gộp chi tìm khách, vệ sinh, sơn sửa nhẹ và khôi phục đồ dùng để có thể đón khách mới. Đây là ngân sách mẫu, không phải mức phí môi giới hoặc biểu giá của dự án. Chi phí năm ở dòng riêng không lặp lại những khoản đã gộp vào từng lượt. Số tháng có khách là số tháng thu đủ mức thuê nêu trong bảng; tháng trống đã được loại khỏi doanh thu.",
+        "id": "comparison-20261217-35"
+      },
+      {
+        "type": "paragraph",
+        "body": "A thu 16 × 11 = 176 triệu đồng, trừ 18 triệu đồng chi phí năm và 6 triệu đồng thay khách, còn 152 triệu đồng. B thu 18 × 10 = 180 triệu đồng, trừ 20 triệu đồng và hai lượt × 9 triệu đồng, còn 142 triệu đồng. B có tiền thuê tháng cao hơn và tổng vốn thấp hơn, nhưng vẫn kém cả thu nhập năm lẫn tỷ suất trong tập giả định này.",
+        "id": "comparison-20261217-36"
+      },
+      {
+        "type": "paragraph",
+        "body": "Nếu chỉ dùng tiền thuê tháng nhân 12, doanh thu được tính thành 192 và 216 triệu đồng, cao hơn lần lượt 16 và 36 triệu đồng so với giả định có khách thực tế. Nếu lại bỏ chi phí thay khách, chênh lệch tiếp tục bị che khuất. Vì vậy, cần giữ một bảng doanh thu theo tháng và một bảng chi theo lần phát sinh thay vì dùng tỷ lệ trống cố định mà không có lịch thuê hỗ trợ.",
+        "id": "comparison-20261217-37"
+      },
+      {
+        "type": "heading",
+        "title": "5. Ngưỡng tiền thuê và ngân sách thay khách chấp nhận được",
+        "id": "comparison-20261217-38"
+      },
+      {
+        "type": "paragraph",
+        "body": "Với B, nếu muốn đạt tỷ suất 3,5% trên tổng vốn 4,2 tỷ đồng, thu nhập sau chi phí cần là 147 triệu đồng/năm. Giữ mười tháng có khách và tổng chi phí 20 + 18 = 38 triệu đồng, tiền thuê cần đạt (147 + 38) / 10 = 18,5 triệu đồng/tháng. Đó là ngưỡng toán học theo dữ kiện mẫu, chưa phải mức thị trường có thể chấp nhận.",
+        "id": "comparison-20261217-39"
+      },
+      {
+        "type": "paragraph",
+        "body": "Một mục tiêu khác là đạt bằng số tiền năm của A, tức 152 triệu đồng, thay vì bằng một tỷ suất đặt trước. Khi đó B cần thuê (152 + 38) / 10 = 19 triệu đồng/tháng. Hai ngưỡng 18,5 và 19 triệu đồng trả lời hai câu hỏi khác nhau; không dùng thay thế nhau trong quyết định ngân sách gia đình.",
+        "id": "comparison-20261217-40"
+      },
+      {
+        "type": "paragraph",
+        "body": "Giữ B ở mức thuê 18 triệu đồng và mười tháng có khách, muốn đạt mục tiêu 3,5% thì ngân sách thay khách cả năm chỉ được là 180 − 20 − 147 = 13 triệu đồng. Nếu vẫn có hai lượt chi, bình quân mỗi lượt phải ở mức 6,5 triệu đồng thay vì 9 triệu đồng. Cần báo giá và kế hoạch thực tế để xem mức giảm đó khả thi, không tự giả định chất lượng hoàn thiện sẽ làm chi phí giảm.",
+        "id": "comparison-20261217-41"
+      },
+      {
+        "type": "paragraph",
+        "body": "Thử riêng rủi ro thời gian trống: nếu B chỉ có khách chín tháng và giữ hai lượt chi như ban đầu, thu nhập còn 18 × 9 − 20 − 18 = 124 triệu đồng, tỷ suất khoảng 2,95%. Thử riêng việc chỉ phát sinh một lượt chi 9 triệu đồng, giữ mười tháng có khách, thu nhập thành 151 triệu đồng và tỷ suất khoảng 3,60%. Hai phép thử được tách riêng, không khẳng định giảm một lần thay khách sẽ tự tạo thêm tháng có khách.",
+        "id": "comparison-20261217-42"
+      },
+      {
+        "type": "paragraph",
+        "body": "Tiền đặt cọc chưa phải doanh thu. Phần được giữ lại để bù thiệt hại hoặc khoản chủ nhà phải hoàn trả chỉ được ghi nhận theo tình huống và thỏa thuận thực tế; mô hình không giả định sẽ dùng cọc để trả mọi chi sửa chữa. Nội thất ban đầu đã cộng vào tổng vốn cũng không được trừ toàn bộ lần nữa vào chi phí năm. Khi có vay, cần thêm lịch gốc, lãi và phí để kiểm tra tiền còn lại từng tháng.",
+        "id": "comparison-20261217-43"
+      },
+      {
+        "type": "heading",
+        "title": "6. Chọn căn có thể duy trì chất lượng khai thác với ngân sách rõ ràng",
+        "id": "comparison-20261217-44"
+      },
+      {
+        "type": "paragraph",
+        "body": "Với Happy One Elite, nên chốt đúng loại sản phẩm ở, diện tích sử dụng, phạm vi bàn giao và mốc nhận nhà trước khi lấy trường hợp thuê quanh Tam Bình làm tham chiếu. Với TT Genesis, làm tương tự theo bản vẽ và hồ sơ tại khu Đào Sư Tích; không gán giá thuê hoặc thời gian giữ khách của Tam Bình sang khu Nam. Diện tích gần nhau chỉ là bước đầu của việc chọn mẫu so sánh.",
+        "id": "comparison-20261217-45"
+      },
+      {
+        "type": "paragraph",
+        "body": "Sau đó kiểm tra vật liệu có thể thay riêng từng phần, khả năng mua lại thiết bị, quyền tiếp cận căn để sửa chữa và thời gian vận chuyển đồ. Những yếu tố này cần được chuyển thành báo giá và lịch thực hiện cụ thể. Một căn có mức thuê danh nghĩa thấp hơn vẫn có thể cho thu nhập tốt nếu thời gian trống và chi thay khách thấp; kết luận chỉ được giữ lại khi có bằng chứng từ hợp đồng thuê và chi phí thực trả.",
+        "id": "comparison-20261217-46"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Có thể so 70,82 m² Happy One Elite với 63,42 m² TT Genesis không?",
+        "answer": "Hai con số này khác cơ sở đo. Trong ví dụ Happy One Elite, 70,82 m² là tim tường, 63,15 m² là sử dụng; TT Genesis 63,42 m² là lọt lòng. Cần khớp đúng mã căn và bản vẽ trước khi so công năng."
+      },
+      {
+        "question": "16 và 18 triệu đồng có phải giá thuê của hai dự án không?",
+        "answer": "Không. Chúng thuộc hai phương án A/B giả định độc lập. Bài chưa có mẫu hợp đồng thuê đủ để dự báo hoặc xếp hạng hai dự án."
+      },
+      {
+        "question": "Vì sao căn B thuê cao hơn mà thu nhập thấp hơn?",
+        "answer": "Trong mô hình, B có ít tháng thu đủ tiền thuê hơn và chi hai lượt thay khách. Sau các khoản chi đã nêu, A còn 152 triệu đồng/năm, B còn 142 triệu đồng."
+      },
+      {
+        "question": "Có bản sao chủ trương và quy hoạch là đã xác nhận được điều kiện bán chưa?",
+        "answer": "Bài chưa đưa ra xác nhận này. Các bản sao được mở chưa đủ bộ, và cần kiểm tra hiệu lực, phạm vi, điều kiện áp dụng cùng hồ sơ đầy đủ của đúng căn trước giao dịch."
+      }
+    ]
+  },
+  {
+    "id": "staging-finance-20261217-bao-tri-ban-giao",
+    "slug": "kinh-phi-bao-tri-tien-nhan-nha-green-skyline-vlasta-premier-20261217",
+    "legacySlugs": [],
+    "title": "Kinh phí bảo trì và tiền nhận nhà: đọc giá Green Skyline, Vlasta Premier",
+    "summary": "Giá đã gồm kinh phí bảo trì không có nghĩa khoản tiền ấy đã được nộp. Ví dụ tách giá, VAT và khoản bảo trì 100 triệu đồng cho thấy người mua vẫn có thể thiếu 110 triệu đồng ở đợt nhận nhà, dù ngân hàng còn giải ngân.",
+    "topic": "finance",
+    "contentType": "analysis",
+    "status": "staging",
+    "workflow_status": "staging",
+    "originalUrl": "https://staging.realness.vn/phan-tich/kinh-phi-bao-tri-tien-nhan-nha-green-skyline-vlasta-premier-20261217/",
+    "sourceName": "Ngân Khánh",
+    "authorName": "Ngân Khánh",
+    "authorId": "ngan-khanh",
+    "readingTime": "8 phút",
+    "sourceRefs": [
+      "https://realness.vn/du-an/vlasta-premier/",
+      "https://realness.vn/du-an/green-skyline/",
+      "https://congbaocdn.chinhphu.vn/180507251028987904/2026/4/10/469209-1775794482_v1_1775811756_signed.pdf"
+    ],
+    "publishedAt": "17/12/2026",
+    "modifiedAt": "17/12/2026",
+    "relatedEntityIds": [
+      "vlasta-premier",
+      "green-skyline"
+    ],
+    "parentProjectSlug": "vlasta-premier",
+    "parentProjectName": "Vlasta Premier & Green Skyline",
+    "disclosure": "Các mức giá, thuế, giải ngân và số dư là giả định để minh họa ngân sách; không phải báo giá hay hồ sơ giao dịch của dự án.",
+    "canonical": true,
+    "heroImage": "/assets/vlasta-premier/media/vlasta-5-chinh-sach-ban-hang.jpg",
+    "heroImageUrl": "https://staging.realness.vn/assets/vlasta-premier/media/vlasta-5-chinh-sach-ban-hang.jpg",
+    "secondaryImageUrl": "https://staging.realness.vn/assets/green-skyline/bang-gia-va-chinh-sach-ban-hang-green-skyline.webp",
+    "images": [
+      {
+        "src": "/assets/vlasta-premier/media/vlasta-5-chinh-sach-ban-hang.jpg",
+        "alt": "Bảng giá và chính sách Vlasta Premier có ghi chú giá đã bao gồm VAT và phí bảo trì",
+        "caption": "Ảnh Vlasta Premier ghi giá đã bao gồm VAT và phí bảo trì, chưa trừ chiết khấu. Đây là tư liệu trong kho dự án; nội dung trên ảnh chưa xác nhận giá hoặc điều kiện còn áp dụng cho một mã căn cụ thể.",
+        "url": "https://staging.realness.vn/assets/vlasta-premier/media/vlasta-5-chinh-sach-ban-hang.jpg",
+        "aspectRatio": "16:9",
+        "cleanUrl": "/assets/vlasta-premier/media/vlasta-5-chinh-sach-ban-hang.jpg"
+      },
+      {
+        "src": "/assets/green-skyline/bang-gia-va-chinh-sach-ban-hang-green-skyline.webp",
+        "alt": "Bảng giá và chính sách Green Skyline ghi khoảng giá và thanh toán 15%, chưa ghi rõ VAT và kinh phí bảo trì",
+        "caption": "Ảnh Green Skyline thể hiện khoảng giá và nhãn thanh toán 15%, nhưng không ghi rõ phạm vi VAT, kinh phí bảo trì. Cần bảng giá và bảng đối chiếu riêng cho mã căn; không tự coi ghi chú của Vlasta Premier cũng áp dụng cho ảnh này.",
+        "url": "https://staging.realness.vn/assets/green-skyline/bang-gia-va-chinh-sach-ban-hang-green-skyline.webp",
+        "aspectRatio": "16:9",
+        "cleanUrl": "/assets/green-skyline/bang-gia-va-chinh-sach-ban-hang-green-skyline.webp"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "heading",
+        "id": "finance-20261217-01",
+        "title": "1. Đưa hai cách ghi giá về cùng phạm vi chi phí"
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261217-02",
+        "body": "Ảnh chính sách Vlasta Premier trong kho Realness.vn ghi giá đã bao gồm VAT và phí bảo trì. Ảnh Green Skyline không có ghi chú tương đương. Từ hai ảnh này chưa thể so trực tiếp tổng chi phí, hoặc kết luận khoản nào đã được thanh toán. Bài chưa xác minh hiệu lực các mức giá trên ảnh đối với giao dịch hiện tại."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261217-03",
+        "body": "Khi xem một mã căn, cần đối chiếu riêng giá bán, thuế GTGT, kinh phí bảo trì, chiết khấu và các khoản đã nộp. Một khoản nằm trong tổng giá được giới thiệu vẫn có thể đến hạn thanh toán ở thời điểm sau. Ngược lại, khoản đã nộp và có xác nhận không nên xuất hiện thêm lần nữa trong bảng tiền còn phải chuẩn bị."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261217-04",
+        "body": "Theo khoản 1 Điều 152 Luật Nhà ở, kinh phí bảo trì của căn hộ do chủ đầu tư bán là 2% giá trị căn hộ, được tách khỏi tiền bán và thể hiện trong hợp đồng. Điểm b khoản 1 Điều 153 yêu cầu người mua nộp trước bàn giao vào tài khoản ghi trong hợp đồng, gửi xác nhận cho chủ đầu tư. Bài đối chiếu Văn bản hợp nhất 79/VBHN-VPQH năm 2026, Điều 152–153, ngày 17/12/2026."
+      },
+      {
+        "type": "heading",
+        "id": "finance-20261217-05",
+        "title": "2. Ví dụ tách giá: 5,5 tỷ và 5,6 tỷ có thể cùng một tổng tiền"
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261217-06",
+        "body": "Ví dụ dưới đây giả định hồ sơ đã xác định giá bán trước VAT, chưa gồm kinh phí bảo trì là 5 tỷ đồng và lấy 5 tỷ làm căn cứ tính khoản bảo trì. Thuế GTGT 500 triệu đồng là một đầu vào riêng của bảng đối chiếu giả định, không phải kết quả áp một thuế suất mặc định cho mọi giao dịch. Các số không phải báo giá Green Skyline hay Vlasta Premier, cũng không được suy ra từ giá mỗi mét vuông trên ảnh."
+      },
+      {
+        "type": "table",
+        "id": "finance-20261217-07",
+        "caption": "Ba thành phần trong ví dụ — triệu đồng",
+        "headers": [
+          "Thành phần",
+          "Số tiền",
+          "Cách đọc"
+        ],
+        "rows": [
+          [
+            "Giá bán trước VAT, chưa bảo trì",
+            "5.000",
+            "Đầu vào giả định đã được hồ sơ tách riêng"
+          ],
+          [
+            "VAT theo bảng đối chiếu giả định",
+            "500",
+            "Lấy riêng từ hồ sơ, không tự suy thuế suất"
+          ],
+          [
+            "Kinh phí bảo trì",
+            "100",
+            "2% × 5.000 theo căn cứ đã giả định"
+          ],
+          [
+            "Tổng ba thành phần",
+            "5.600",
+            "5.000 + 500 + 100"
+          ]
+        ]
+      },
+      {
+        "type": "table",
+        "id": "finance-20261217-08",
+        "caption": "Hai cách trình bày cùng ba thành phần — triệu đồng",
+        "headers": [
+          "Cách ghi giả định",
+          "Số tiền ghi",
+          "Khoản cần cộng để so đủ",
+          "Tổng so sánh"
+        ],
+        "rows": [
+          [
+            "A: đã VAT, chưa bảo trì",
+            "5.500",
+            "100",
+            "5.600"
+          ],
+          [
+            "B: đã VAT và bảo trì",
+            "5.600",
+            "0",
+            "5.600"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261217-09",
+        "body": "A và B chỉ tương đương về tổng ba thành phần nếu cùng căn hộ, cùng giá nền, cùng thuế và cùng khoản bảo trì như ví dụ. Chưa thể suy ra hai giao dịch tương đương về nội thất, thời hạn thanh toán, ưu đãi hoặc nghĩa vụ khác. Cộng thêm 100 triệu đồng bảo trì vào B sẽ thành 5,7 tỷ đồng, làm bảng dự toán đếm trùng 100 triệu đồng."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261217-10",
+        "body": "Trong chính ví dụ này, lấy 2% nhân 5,5 tỷ đồng cho kết quả 110 triệu đồng, cao hơn khoản đã xác định 10 triệu đồng; nhân 5,6 tỷ đồng cho 112 triệu đồng, cao hơn 12 triệu đồng. Bước cần làm là xác nhận giá trị làm căn cứ trong hồ sơ và số tiền bảo trì được tách riêng, thay vì lấy bất kỳ tổng giá nào trên ảnh làm cơ sở tính."
+      },
+      {
+        "type": "image",
+        "id": "finance-20261217-11",
+        "src": "/assets/green-skyline/bang-gia-va-chinh-sach-ban-hang-green-skyline.webp",
+        "alt": "Bảng giá và chính sách Green Skyline ghi khoảng giá và thanh toán 15%, chưa ghi rõ VAT và kinh phí bảo trì",
+        "caption": "Ảnh Green Skyline thể hiện khoảng giá và nhãn thanh toán 15%, nhưng không ghi rõ phạm vi VAT, kinh phí bảo trì. Cần bảng giá và bảng đối chiếu riêng cho mã căn; không tự coi ghi chú của Vlasta Premier cũng áp dụng cho ảnh này.",
+        "url": "https://staging.realness.vn/assets/green-skyline/bang-gia-va-chinh-sach-ban-hang-green-skyline.webp"
+      },
+      {
+        "type": "heading",
+        "id": "finance-20261217-12",
+        "title": "3. Tính số tiền cần có tại đợt nhận nhà"
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261217-13",
+        "body": "Tiếp tục giả định người mua còn một đợt tiền nhà 550 triệu đồng theo bảng đối chiếu công nợ; kinh phí bảo trì 100 triệu đồng chưa nộp. Người mua dự kiến chi thêm 200 triệu đồng nội thất và 10 triệu đồng chuyển nhà. Các khoản nội thất, chuyển nhà do bài đặt ra; mức 550 triệu đồng không phải lịch thanh toán hoặc tỷ lệ thu bắt buộc của dự án."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261217-14",
+        "body": "Ngân hàng trong mô hình còn giải ngân 300 triệu đồng, chỉ để thanh toán phần tiền nhà của đợt này. Đây là giả định về mục đích và số tiền giải ngân, không phải kết luận mọi ngân hàng đều loại trừ hoặc đều tài trợ kinh phí bảo trì. Phần ngân hàng cấp và ngày chuyển tiền phải được xác nhận riêng trong hồ sơ vay."
+      },
+      {
+        "type": "table",
+        "id": "finance-20261217-15",
+        "caption": "Nguồn tiền cho đợt nhận nhà giả định — triệu đồng",
+        "headers": [
+          "Khoản mục",
+          "Tổng phải chi trong đợt",
+          "Ngân hàng giải ngân",
+          "Tự có cần bố trí"
+        ],
+        "rows": [
+          [
+            "Đợt tiền nhà còn lại",
+            "550",
+            "300",
+            "250"
+          ],
+          [
+            "Bảo trì chưa nộp",
+            "100",
+            "0",
+            "100"
+          ],
+          [
+            "Nội thất dự kiến",
+            "200",
+            "0",
+            "200"
+          ],
+          [
+            "Chuyển nhà dự kiến",
+            "10",
+            "0",
+            "10"
+          ],
+          [
+            "Tổng",
+            "860",
+            "300",
+            "560"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261217-16",
+        "body": "Nếu số dư tiền sẵn dùng là 450 triệu đồng sau các khoản đã thanh toán trước đó, người mua thiếu 110 triệu đồng. Công thức là: tiền tự có cần = tiền nhà còn lại − giải ngân dùng cho tiền nhà + bảo trì chưa nộp + chi phí khác đến hạn. Trong ví dụ: 550 − 300 + 100 + 200 + 10 = 560 triệu đồng. Số thiếu bằng 560 − 450 = 110 triệu đồng."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261217-17",
+        "body": "Con số 450 triệu đồng cần là tiền thực sự dùng được vào ngày chi. Nếu một phần vẫn nằm trong khoản đầu tư chưa bán, tiền gửi chưa rút hoặc đã dành cho nghĩa vụ khác, không thể tính toàn bộ là nguồn sẵn có. Bảng cũng chưa tính lãi vay hàng tháng, phí dịch vụ, gửi xe hoặc nghĩa vụ thuế, lệ phí khác có thể phát sinh; khi áp vào căn thực tế cần bổ sung đúng khoản và đúng ngày, không hiểu 560 triệu đồng là mức đủ chung."
+      },
+      {
+        "type": "heading",
+        "id": "finance-20261217-18",
+        "title": "4. Đã gồm trong giá và đã nộp tiền là hai trạng thái khác nhau"
+      },
+      {
+        "type": "table",
+        "id": "finance-20261217-19",
+        "caption": "Thay đổi trạng thái thanh toán và giải ngân — triệu đồng",
+        "headers": [
+          "Trường hợp độc lập",
+          "Tự có cần chi tiếp",
+          "Tiền hiện có",
+          "Còn thiếu"
+        ],
+        "rows": [
+          [
+            "Chưa nộp bảo trì; giải ngân 300",
+            "560",
+            "450",
+            "110"
+          ],
+          [
+            "Đã nộp; số dư sau nộp vẫn là 450",
+            "460",
+            "450",
+            "10"
+          ],
+          [
+            "Đã nộp từ chính số tiền 450 ban đầu",
+            "460",
+            "350",
+            "110"
+          ],
+          [
+            "Chưa nộp bảo trì; giải ngân chỉ 200",
+            "660",
+            "450",
+            "210"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261217-20",
+        "body": "Dòng thứ hai giả định số dư 450 triệu đồng đã được đo sau khi nộp bảo trì bằng nguồn tiền trước đó. Vì chỉ còn chi 460 triệu đồng, khoảng thiếu là 10 triệu đồng. Đây là một ảnh chụp nguồn tiền khác với dòng đầu, không chứng minh rằng nộp bảo trì sớm sẽ tự làm gia đình giàu thêm 100 triệu đồng."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261217-21",
+        "body": "Nếu dùng chính 450 triệu đồng ban đầu để nộp 100 triệu đồng bảo trì, số dư còn 350 triệu đồng. Tiền phải chi tiếp là 460 triệu đồng và khoảng thiếu vẫn 110 triệu đồng. Thời điểm ghi nhận thay đổi, tổng nghĩa vụ không đổi. Đây là lý do bảng ngân sách cần ghi cả khoản đã trả lẫn số dư sau trả, thay vì chỉ đánh dấu giá đã bao gồm."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261217-22",
+        "body": "Dòng cuối giả định khoản giải ngân giảm từ 300 xuống 200 triệu đồng, còn các khoản khác giữ nguyên. Tiền tự có cần tăng lên 660 triệu đồng, khoảng thiếu thành 210 triệu đồng. Không nên dùng tỷ lệ vay tối đa trong tài liệu giới thiệu để thay cho số tiền được giải ngân ở đợt nhận nhà."
+      },
+      {
+        "type": "heading",
+        "id": "finance-20261217-23",
+        "title": "5. Chốt bảng công nợ theo mã căn, không theo nhãn quảng cáo"
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261217-24",
+        "body": "Với một căn Green Skyline, câu hỏi đầu tiên là mức giá được gửi đã bao gồm những thành phần nào. Với một căn Vlasta Premier có báo giá ghi đã gồm VAT và bảo trì, cần yêu cầu bảng tách số tiền và tình trạng thanh toán. Cả hai trường hợp đều cần cùng một bộ số: giá theo hợp đồng, căn cứ và khoản bảo trì, VAT, chiết khấu đã được xác nhận, số đã nộp, số còn phải nộp và ngày đến hạn."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261217-25",
+        "body": "Sau đó đối chiếu xác nhận đóng bảo trì với bảng công nợ, thông tin tài khoản trong hợp đồng và thông báo thanh toán. Nếu các bên đưa ra số khác nhau, cần làm rõ chênh lệch trước khi chuyển tiền; không dùng ảnh tổng hợp để tự sửa số phải nộp. Bài không xác nhận bất kỳ dự án nào đang thu thiếu, thu trùng hoặc áp dụng sai khoản này."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261217-26",
+        "body": "Bước cuối là ghép ngày ngân hàng chuyển tiền với ngày người mua phải thanh toán. Nội thất có thể chia giai đoạn theo nhu cầu, nhưng việc điều chỉnh lịch tiền nhà hoặc khoản phải nộp cần được bên có thẩm quyền chấp thuận. Với các đầu vào đã đặt, phần thiếu 110 triệu đồng xuất hiện vì nguồn vốn và tổng chi trong đợt không khớp; không thể giải quyết bằng cách bỏ một dòng bảo trì chưa thanh toán khỏi bảng."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Giá ghi đã bao gồm bảo trì có chứng minh người mua đã nộp chưa?",
+        "answer": "Không. Phạm vi giá và trạng thái thanh toán cần kiểm tra riêng bằng bảng công nợ và chứng từ của mã căn."
+      },
+      {
+        "question": "Hai mức 5,5 và 5,6 tỷ trong bài có phải giá dự án?",
+        "answer": "Không. Đây là ví dụ có cùng giá nền 5 tỷ, VAT đầu vào 500 triệu và khoản bảo trì 100 triệu đồng; không phải báo giá Green Skyline hoặc Vlasta Premier."
+      },
+      {
+        "question": "Nộp bảo trì sớm có tự làm giảm khoảng thiếu tiền không?",
+        "answer": "Không. Nếu dùng 100 triệu từ chính 450 triệu hiện có để nộp, số dư còn 350 triệu; mô hình vẫn thiếu 110 triệu đồng cho các khoản chi tiếp theo."
+      }
+    ]
+  },
+  {
+    "id": "staging-macro-20261217-the-prive-an-phu-fdi",
+    "slug": "the-prive-an-phu-dieu-tiet-lien-nganh-fdi-singapore-20261217",
+    "legacySlugs": [],
+    "title": "The Privé và kế hoạch điều tiết An Phú: đọc đúng chỉ tiêu giao thông, dòng vốn Singapore",
+    "summary": "Kế hoạch điều tiết liên ngành quanh An Phú bổ sung một lớp quản lý vận hành bên cạnh xây dựng cầu, đường. Đánh giá kết nối The Privé cần theo dõi kết quả thực tế của kế hoạch và tách số liệu FDI theo quốc gia khỏi vốn đầu tư vào từng dự án.",
+    "topic": "macro",
+    "contentType": "analysis",
+    "status": "staging",
+    "workflow_status": "staging",
+    "originalUrl": "https://staging.realness.vn/phan-tich/the-prive-an-phu-dieu-tiet-lien-nganh-fdi-singapore-20261217/",
+    "sourceName": "Quốc Công",
+    "authorName": "Quốc Công",
+    "authorId": "quoc-cong",
+    "readingTime": "8 phút đọc",
+    "sourceRefs": [
+      "https://dantri.com.vn/thoi-su/tphcm-lap-to-lien-nganh-giam-un-tac-o-nut-giao-noi-san-bay-long-thanh-20261215162519804.htm",
+      "https://htv.vn/tp-ho-chi-minh-khan-truong-di-doi-hon-200-tru-dien-cu-tren-duong-nguyen-thi-dinh-222261213132108032.htm",
+      "https://itpc.hochiminhcity.gov.vn/en_US/-/von-au-tu-nuoc-ngoai-fdi-vao-viet-nam-11-thang-nam-2026-at-58-11-ty-usd",
+      "https://realness.vn/du-an/the-prive/"
+    ],
+    "publishedAt": "17/12/2026",
+    "modifiedAt": "17/12/2026",
+    "relatedEntityIds": [
+      "the-prive"
+    ],
+    "parentProjectSlug": "the-prive",
+    "parentProjectName": "The Privé",
+    "disclosure": "",
+    "canonical": true,
+    "heroImage": "/assets/the-prive/vi-tri-main.svg",
+    "heroImageUrl": "https://staging.realness.vn/assets/the-prive/vi-tri-main.svg",
+    "secondaryImageUrl": "https://staging.realness.vn/assets/the-prive/ban-dao-thinh-vuong.jpg",
+    "images": [
+      {
+        "src": "/assets/the-prive/vi-tri-main.svg",
+        "alt": "Sơ đồ vị trí The Privé trong tương quan với nút giao An Phú, Mai Chí Thọ và Đồng Văn Cống",
+        "caption": "Sơ đồ kết nối từ tư liệu The Privé. Hình có các tuyến quy hoạch và không thể hiện rào chắn tạm; vị trí trên sơ đồ không thay thế chỉ dẫn lưu thông có hiệu lực tại hiện trường.",
+        "url": "https://staging.realness.vn/assets/the-prive/vi-tri-main.svg",
+        "aspectRatio": "16:9",
+        "cleanUrl": "/assets/the-prive/vi-tri-main.svg"
+      },
+      {
+        "src": "/assets/the-prive/ban-dao-thinh-vuong.jpg",
+        "alt": "Phối cảnh tổng thể The Privé ven sông Giồng Ông Tố cùng không gian đô thị và hạ tầng xung quanh",
+        "caption": "Phối cảnh tổng thể The Privé trong tư liệu dự án. Ga Bình Trưng và các công trình giao thông trên hình minh họa định hướng không gian, chưa xác nhận đã hoàn thành hoặc vận hành.",
+        "url": "https://staging.realness.vn/assets/the-prive/ban-dao-thinh-vuong.jpg",
+        "aspectRatio": "16:9",
+        "cleanUrl": "/assets/the-prive/ban-dao-thinh-vuong.jpg"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "heading",
+        "title": "1. An Phú có thêm kế hoạch quản lý vận hành",
+        "id": "macro-20261217-01"
+      },
+      {
+        "type": "paragraph",
+        "body": "Dân trí ngày 15/12/2026 dẫn kế hoạch UBND TP.HCM thí điểm sáu tổ công tác liên ngành trong sáu tháng. Phạm vi An Phú gồm Mai Chí Thọ, Lương Định Của, Nguyễn Thị Định, Đồng Văn Cống, Song Hành và đường dẫn cao tốc. Nhiệm vụ gồm điều tiết từ xa, rà soát tổ chức giao thông, kiểm tra rào chắn và phối hợp hoàn trả mặt đường.",
+        "id": "macro-20261217-02"
+      },
+      {
+        "type": "paragraph",
+        "body": "Chỉ tiêu tại mỗi địa bàn là giảm ít nhất 15% số lượt ùn tắc kéo dài trên 30 phút trong giờ cao điểm và 5% số vụ tai nạn. Tháng đầu thu thập số liệu nền; các giải pháp thực hiện trong tháng hai đến tháng năm, tháng cuối đánh giá. Nguồn còn nêu yêu cầu tham mưu thành lập các tổ trong mười ngày làm việc sau ban hành kế hoạch, chưa xác nhận mọi giải pháp đã được triển khai.",
+        "id": "macro-20261217-03"
+      },
+      {
+        "type": "paragraph",
+        "body": "Nguồn: Dân trí, kế hoạch điều tiết liên ngành ngày 15/12/2026, 17:07. https://dantri.com.vn/thoi-su/tphcm-lap-to-lien-nganh-giam-un-tac-o-nut-giao-noi-san-bay-long-thanh-20261215162519804.htm",
+        "id": "macro-20261217-04"
+      },
+      {
+        "type": "paragraph",
+        "body": "The Privé nằm trong không gian kết nối tới các trục đường quanh An Phú được thể hiện trên sơ đồ dự án. Với người ở, giá trị của việc điều tiết cần được kiểm tra từ cổng thực tế tới điểm đến, qua hướng rẽ được phép sử dụng. Khả năng tiếp cận vào một buổi sáng đi làm có thể khác với chuyến trở về cuối ngày, kể cả khi dùng cùng trục đường.",
+        "id": "macro-20261217-05"
+      },
+      {
+        "type": "paragraph",
+        "body": "Nhận định của tác giả: chỉ tiêu giảm số lượt ùn tắc là thước đo tần suất một loại sự cố giao thông. Nó chưa cho biết mỗi chuyến đi tiết kiệm bao nhiêu phút, hàng chờ ngắn đi bao nhiêu hoặc mọi hướng rẽ cùng cải thiện. Một đợt ùn tắc ít xuất hiện hơn vẫn có thể kéo dài khi xảy ra; cần đọc thêm độ dài và phân bố của các lần chậm.",
+        "id": "macro-20261217-06"
+      },
+      {
+        "type": "heading",
+        "title": "2. Nguyễn Thị Định: mặt đường và hạ tầng kỹ thuật cần hoàn thiện cùng nhau",
+        "id": "macro-20261217-07"
+      },
+      {
+        "type": "paragraph",
+        "body": "HTV ngày 13/12 ghi nhận việc thu hồi 214 trụ điện cũ và 13 trạm biến áp trên đường Nguyễn Thị Định, đoạn cầu Giồng Ông Tố–Mỹ Thủy. Cáp viễn thông còn treo trên trụ là một vướng mắc phối hợp. Nguồn đặt mục tiêu thu hồi trụ trước 15/12 và dự kiến đưa tuyến đường vào sử dụng ngày 25/12/2026.",
+        "id": "macro-20261217-08"
+      },
+      {
+        "type": "paragraph",
+        "body": "Nguồn: HTV, ghi nhận di dời hạ tầng Nguyễn Thị Định ngày 13/12/2026, 18:16. https://htv.vn/tp-ho-chi-minh-khan-truong-di-doi-hon-200-tru-dien-cu-tren-duong-nguyen-thi-dinh-222261213132108032.htm",
+        "id": "macro-20261217-09"
+      },
+      {
+        "type": "paragraph",
+        "body": "Ngày đối chiếu của bài đã qua hạn thu hồi trụ mà bản tin nêu. Vì nguồn được công bố trước hạn, cần thông tin xác nhận sau đó để kết luận hạng mục đã xong hay còn tồn đọng. Tương tự, ngày sử dụng dự kiến của một đoạn đường không đồng nghĩa toàn bộ nút An Phú hoàn thành cùng thời điểm.",
+        "id": "macro-20261217-10"
+      },
+      {
+        "type": "paragraph",
+        "body": "Về vận hành, bề rộng mặt đường chỉ phát huy đầy đủ khi phần dành cho xe chạy liên tục, tầm nhìn tại giao lộ rõ và điểm nhập dòng được tổ chức phù hợp. Nếu một phần hành trình còn bị thu hẹp do công trường hoặc công trình kỹ thuật, năng lực của đoạn rộng hơn có thể chưa chuyển thành chuyến đi ổn định. Đây là lý do cần theo dõi cả hoàn trả mặt đường lẫn cách lưu thông sau thi công.",
+        "id": "macro-20261217-11"
+      },
+      {
+        "type": "paragraph",
+        "body": "Đối với The Privé, cần xác định hộ gia đình có thường đi qua đúng đoạn được cải tạo hay không. Người làm việc theo hướng Thủ Thiêm, khu cảng hoặc cao tốc sẽ có hành trình khác nhau. Bài chưa có khảo sát để phân bổ một mức lợi ích chung cho toàn bộ căn hộ chỉ từ tên dự án giao thông.",
+        "id": "macro-20261217-12"
+      },
+      {
+        "type": "heading",
+        "title": "3. FDI Singapore: tỷ trọng lớn trong một phạm vi thống kê cụ thể",
+        "id": "macro-20261217-13"
+      },
+      {
+        "type": "paragraph",
+        "body": "Bản tổng hợp trên ITPC TP.HCM, dẫn số liệu Cục Thống kê qua Thời báo Kinh tế Việt Nam, xếp Singapore đứng đầu về vốn FDI cấp mới vào Việt Nam trong 11 tháng năm 2026. Các khoản dưới đây thuộc cùng nhóm vốn đăng ký cấp mới, tổng cộng 31,59 tỷ USD trên cả nước.",
+        "id": "macro-20261217-14"
+      },
+      {
+        "type": "paragraph",
+        "body": "Ba đối tác dẫn đầu về vốn FDI cấp mới, 11 tháng năm 2026: Singapore — 9,69 tỷ USD — 30,7%; Hàn Quốc — 5,86 tỷ USD — 18,5%; Luxembourg — 4,99 tỷ USD — 15,8%.",
+        "id": "macro-20261217-15"
+      },
+      {
+        "type": "paragraph",
+        "body": "Cũng trong bản tổng hợp, ngành kinh doanh bất động sản nhận 7,38 tỷ USD vốn cấp mới và điều chỉnh, bằng 14,9% tổng 49,67 tỷ USD của nhóm này. Số theo ngành bao gồm vốn điều chỉnh, trong khi bảng đối tác ở trên chỉ xét cấp mới.",
+        "id": "macro-20261217-16"
+      },
+      {
+        "type": "paragraph",
+        "body": "Nguồn: ITPC TP.HCM, bản tổng hợp FDI 11 tháng năm 2026. https://itpc.hochiminhcity.gov.vn/en_US/-/von-au-tu-nuoc-ngoai-fdi-vao-viet-nam-11-thang-nam-2026-at-58-11-ty-usd",
+        "id": "macro-20261217-17"
+      },
+      {
+        "type": "paragraph",
+        "body": "Nhận định của tác giả: hai cách phân loại chưa tạo thành bảng giao nhau giữa quốc gia và ngành. Không thể lấy tỷ trọng Singapore nhân với tổng vốn bất động sản để ước số vốn Singapore vào ngành, càng không thể quy khoản đó về The Privé. Muốn xác nhận ở cấp dự án cần công bố nêu đúng pháp nhân, bên góp vốn, giá trị và trạng thái giao dịch.",
+        "id": "macro-20261217-18"
+      },
+      {
+        "type": "paragraph",
+        "body": "Một chỉ báo quốc gia lớn có thể gợi câu hỏi về địa điểm hoạt động của doanh nghiệp và nhu cầu dịch vụ liên quan. Tuy nhiên, nơi đăng ký của nhà đầu tư không tự xác định quốc tịch nhân sự hoặc nơi các hộ gia đình chọn ở. Đối với thị trường căn hộ, bằng chứng gần hơn là địa chỉ văn phòng, số người thực sự cần chuyển chỗ ở và ngân sách thuê phù hợp.",
+        "id": "macro-20261217-19"
+      },
+      {
+        "type": "heading",
+        "title": "4. Phối cảnh The Privé cần đặt cạnh lịch sử dụng công trình",
+        "id": "macro-20261217-20"
+      },
+      {
+        "type": "paragraph",
+        "body": "Phối cảnh tổng thể thể hiện các khối nhà ven sông trong tương quan với hạ tầng xung quanh. Một quyết định cư trú cần tách phần thuộc khu căn hộ, phần thuộc mạng đường công cộng và công trình thể hiện định hướng tương lai. Mỗi phần có chủ thể triển khai và lịch sử dụng riêng; sự hiện diện trên cùng một hình không làm các lịch này trở thành đồng thời.",
+        "id": "macro-20261217-21"
+      },
+      {
+        "type": "paragraph",
+        "body": "Ga và tuyến đường sắt trên phối cảnh giúp nhận diện ý tưởng kết nối, nhưng chưa thay thế hồ sơ tiến độ hoặc phương án khai thác được công bố. Trong khi chờ các kết nối bổ sung, khả năng đi lại hiện có vẫn là cơ sở để đánh giá sinh hoạt. Với một hộ có con đi học hoặc thường xuyên đón trả khách, phần đường tiếp cận và điểm dừng có thể quan trọng hơn quãng đường liên vùng.",
+        "id": "macro-20261217-22"
+      },
+      {
+        "type": "paragraph",
+        "body": "Nhận định của tác giả: cải thiện hạ tầng có thể làm một hành trình thuận tiện hơn, nhưng nhu cầu thuê còn phải đáp ứng điều kiện công năng, dịch vụ và khả năng chi trả. Để gắn câu chuyện vốn ngoại với sản phẩm cụ thể tại The Privé, cần chứng minh được chuỗi từ nơi làm việc tới nhu cầu cư trú và giao dịch thuê, thay vì dừng ở tổng vốn đăng ký.",
+        "id": "macro-20261217-23"
+      },
+      {
+        "type": "heading",
+        "title": "5. Đánh giá kết quả bằng đúng thước đo",
+        "id": "macro-20261217-24"
+      },
+      {
+        "type": "paragraph",
+        "body": "Các lớp bằng chứng cần theo dõi cho The Privé: Điều tiết khu vực An Phú — Số liệu trước và sau theo cùng phạm vi, khung giờ — Phân biệt số lần ùn tắc với thời gian mỗi chuyến đi; Hoàn thiện đường tiếp cận — Thông báo hoàn thành và phương án lưu thông có hiệu lực — Xác định đúng đoạn đường và hướng rẽ được sử dụng; Nhu cầu cư trú liên quan doanh nghiệp FDI — Địa điểm làm việc và hợp đồng thuê sản phẩm tương đồng — Đối chiếu nhu cầu có khả năng chi trả ở cấp căn hộ.",
+        "id": "macro-20261217-25"
+      },
+      {
+        "type": "paragraph",
+        "body": "Khi đối chiếu trước và sau một biện pháp giao thông, cần ghi nhận thay đổi về rào chắn, lịch học, giờ làm, thời tiết và lưu lượng xe. Nếu nhiều yếu tố thay đổi cùng lúc, kết quả quan sát không thể tự quy hoàn toàn cho một giải pháp. Với cư dân, nên giữ cùng điểm đầu, điểm cuối, phương tiện và khung giờ để đánh giá độ ổn định của hành trình.",
+        "id": "macro-20261217-26"
+      },
+      {
+        "type": "paragraph",
+        "body": "Bài chưa có bộ dữ liệu hành trình hoặc hợp đồng thuê đủ để lượng hóa mức tăng giá, lợi suất hay số khách thuê do kế hoạch điều tiết tạo ra cho The Privé. Các công bố hiện có cho phép nhận diện việc cần theo dõi: tổ chức vận hành của An Phú, hoàn thiện tuyến tiếp cận và phạm vi thực sự của từng dòng vốn.",
+        "id": "macro-20261217-27"
+      },
+      {
+        "type": "heading",
+        "title": "Nguồn và phạm vi đối chiếu",
+        "id": "macro-20261217-28"
+      },
+      {
+        "type": "paragraph",
+        "body": "Đối chiếu ngày 17/12/2026 từ bản tin Dân trí ngày 15/12, ghi nhận HTV ngày 13/12 và bản tổng hợp FDI trên ITPC. Bài phân biệt chỉ tiêu với kết quả, hạn hoàn thành với xác nhận hoàn thành và số liệu quốc gia với giao dịch dự án. Hai hình lấy từ tư liệu The Privé; sơ đồ có thành phần quy hoạch, phối cảnh mang tính minh họa. Các liên hệ về hành trình và nhu cầu cư trú là phân tích có điều kiện của tác giả.",
+        "id": "macro-20261217-29"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Chỉ tiêu giảm ùn tắc có phải cam kết giảm tương ứng thời gian đi từ The Privé không?",
+        "answer": "Không thể đồng nhất. Số lượt ùn tắc và thời gian của từng chuyến đi là hai thước đo; cần khảo sát hành trình cụ thể để lượng hóa lợi ích."
+      },
+      {
+        "question": "Mốc sử dụng đường Nguyễn Thị Định trong bản tin có xác nhận công trình đã hoàn thành không?",
+        "answer": "Nguồn nêu kế hoạch tại ngày công bố. Trạng thái hoàn thành và phương án lưu thông thực tế cần được xác nhận riêng sau đó."
+      },
+      {
+        "question": "FDI từ Singapore có xác nhận vốn ngoại vào The Privé không?",
+        "answer": "Chưa. Thống kê đối tác có phạm vi cả nước; kết luận về dự án cần công bố giao dịch nêu đúng pháp nhân và trạng thái thực hiện."
+      }
+    ]
+  },
+  {
     "id": "staging-comparison-20261216-the-prive-green-skyline",
     "slug": "so-sanh-the-prive-green-skyline-phan-von-tang-them-tien-thue-20261216",
     "legacySlugs": [],
