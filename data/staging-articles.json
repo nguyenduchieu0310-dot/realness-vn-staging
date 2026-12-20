@@ -1,5 +1,1026 @@
 [
   {
+    "id": "staging-comparison-20261220-happy-one-elite-green-skyline",
+    "slug": "so-sanh-happy-one-elite-green-skyline-gia-mua-theo-dong-tien-thue-20261220",
+    "legacySlugs": [],
+    "title": "Happy One Elite và Green Skyline: giá mua nào phù hợp với dòng tiền thuê?",
+    "summary": "Đối chiếu cơ cấu sản phẩm, diện tích sử dụng và điều kiện bàn giao của hai dự án trước khi tính ngược ngân sách mua từ tiền thuê. Một tháng trống phòng có thể làm thay đổi đáng kể mức vốn phù hợp với mục tiêu tỷ suất.",
+    "topic": "project",
+    "contentType": "analysis",
+    "status": "staging",
+    "workflow_status": "staging",
+    "originalUrl": "https://staging.realness.vn/phan-tich/so-sanh-happy-one-elite-green-skyline-gia-mua-theo-dong-tien-thue-20261220/",
+    "sourceName": "Phương Nghi",
+    "authorName": "Phương Nghi",
+    "authorId": "phuong-nghi",
+    "readingTime": "11 phút đọc",
+    "publishedAt": "20/12/2026",
+    "modifiedAt": "20/12/2026",
+    "sourceRefs": [
+      "https://vanxuangroup.com.vn/vi/du-an/sap-trien-khai/happy-one-tam-binh.html",
+      "https://happy-one.vn/",
+      "https://happyoneelite.com.vn/mat-bang-happy-one-elite/",
+      "https://tbsland.vn/products/green-skyline",
+      "https://green-skyline.net/tin-tuc/",
+      "https://green-skyline.net/mat-bang/",
+      "https://happyoneelite.com.vn/wp-content/themes/happyoneelite/assets/docs/phap-ly-quy-hoach-tong-mat-bang.pdf",
+      "https://realness.vn/du-an/happy-one-elite/",
+      "https://realness.vn/du-an/green-skyline/"
+    ],
+    "relatedEntityIds": [
+      "happy-one-elite",
+      "green-skyline"
+    ],
+    "parentProjectSlug": "happy-one-elite",
+    "parentProjectName": "Happy One Elite & Green Skyline",
+    "disclosure": "Đối chiếu nguồn công khai và kho tư liệu ngày 20/12/2026; chưa khảo sát hiện trường hoặc đối soát đủ hồ sơ và mẫu thuê theo căn. Phương án A/B và các mục tiêu tỷ suất là giả định độc lập, không phải giá mua, giá thuê, tỷ suất thị trường hay định giá hai dự án.",
+    "canonical": true,
+    "heroImage": "/assets/happy-one-elite/Phoi-canh-du-an-happy-one-elite-tam-binh.jpg",
+    "heroImageUrl": "https://staging.realness.vn/assets/happy-one-elite/Phoi-canh-du-an-happy-one-elite-tam-binh.jpg",
+    "secondaryImageUrl": "https://staging.realness.vn/assets/green-skyline/phoi-canh-thap-green-skyline.jpg",
+    "images": [
+      {
+        "src": "/assets/happy-one-elite/Phoi-canh-du-an-happy-one-elite-tam-binh.jpg",
+        "alt": "Phối cảnh tổng thể Happy One Elite với hai khối tháp và cảnh quan xung quanh tại Tam Bình",
+        "caption": "Happy One Elite: phối cảnh tổng thể từ kho tư liệu dự án Realness.vn. Hình minh họa kiến trúc, không xác nhận tiến độ, tầm nhìn hoặc danh mục bàn giao theo một căn cụ thể.",
+        "url": "https://staging.realness.vn/assets/happy-one-elite/Phoi-canh-du-an-happy-one-elite-tam-binh.jpg",
+        "cleanUrl": "/assets/happy-one-elite/Phoi-canh-du-an-happy-one-elite-tam-binh.jpg",
+        "aspectRatio": "16:9"
+      },
+      {
+        "src": "/assets/green-skyline/phoi-canh-thap-green-skyline.jpg",
+        "alt": "Tổng thể các khối tháp Green Skyline có nhận diện tên dự án tại khu vực QL1K",
+        "caption": "Green Skyline: hình tổng thể các khối tháp trong kho tư liệu dự án Realness.vn, dùng để nhận diện kiến trúc. Tư liệu không thay kiểm tra hiện trạng, mốc nhận nhà hoặc hồ sơ theo mã căn.",
+        "url": "https://staging.realness.vn/assets/green-skyline/phoi-canh-thap-green-skyline.jpg",
+        "cleanUrl": "/assets/green-skyline/phoi-canh-thap-green-skyline.jpg",
+        "aspectRatio": "16:9"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "heading",
+        "title": "1. Giá mua cần được kiểm tra bằng tổng vốn và tiền thực nhận",
+        "id": "comparison-20261220-01"
+      },
+      {
+        "type": "paragraph",
+        "body": "Happy One Elite và Green Skyline phục vụ những hành trình cư trú khác nhau trong khu vực Đông Bắc TP.HCM. Đối với người mua cho thuê, đơn giá trên mét vuông hoặc số lượng tiện ích chưa trả lời được câu hỏi cần trả: sau phần vốn chuẩn bị căn và các khoản chủ nhà chịu, thu nhập có phù hợp số tiền bỏ vào hay không? Bài đi từ bảy tiêu chí dự án đến cách tính ngược ngân sách theo một mục tiêu tỷ suất, với các giả định được tách riêng.",
+        "id": "comparison-20261220-02"
+      },
+      {
+        "type": "paragraph",
+        "body": "Trang Vạn Xuân Group xác nhận dự án thương hiệu Happy One tại khu dân cư Tam Bình nhưng còn để trống một số trường quy mô. Trang giới thiệu happy-one.vn nêu khoảng 8.760,7 m², hai tháp 25 tầng nổi và hai hầm. Cần dùng bản vẽ, hồ sơ và loại căn được cung cấp để chốt thông số áp dụng, thay vì ghép các bảng quảng bá khác thời điểm.",
+        "id": "comparison-20261220-03"
+      },
+      {
+        "type": "source",
+        "title": "Vạn Xuân Group: dự án Happy One tại Tam Bình",
+        "url": "https://vanxuangroup.com.vn/vi/du-an/sap-trien-khai/happy-one-tam-binh.html",
+        "id": "comparison-20261220-04"
+      },
+      {
+        "type": "source",
+        "title": "Happy-one.vn: thông tin giới thiệu quy mô, mật độ và tiến độ dự kiến",
+        "url": "https://happy-one.vn/",
+        "id": "comparison-20261220-05"
+      },
+      {
+        "type": "paragraph",
+        "body": "Vạn Xuân Service phân loại 784 sản phẩm Happy One Elite thành 556 căn hộ ở, 159 officetel và 69 căn thương mại. TBS Land công bố Green Skyline có bốn tháp, 1.296 căn hộ; T1–T2 cao 28 tầng, T3A–T3B cao 40 tầng. Không lấy toàn bộ sản phẩm nhiều công năng của Happy One Elite đặt cạnh số căn hộ ở của Green Skyline để suy ra chênh lệch nguồn cung cho thuê tương đương.",
+        "id": "comparison-20261220-06"
+      },
+      {
+        "type": "source",
+        "title": "Vạn Xuân Service: mặt bằng và cơ cấu sản phẩm Happy One Elite",
+        "url": "https://happyoneelite.com.vn/mat-bang-happy-one-elite/",
+        "id": "comparison-20261220-07"
+      },
+      {
+        "type": "source",
+        "title": "TBS Land: quy mô và vị trí Green Skyline",
+        "url": "https://tbsland.vn/products/green-skyline",
+        "id": "comparison-20261220-08"
+      },
+      {
+        "type": "paragraph",
+        "body": "Happy One Elite tiếp cận đường Tam Bình; Green Skyline ở trục QL1K–GS1, với GS5 trong mô tả vị trí dự án. Mỗi nhóm khách thuê có nơi làm việc, trường học và phương tiện riêng. Cần khảo sát hành trình theo giờ đi làm, lối vào và chỗ gửi xe, rồi chọn mẫu thuê có điều kiện tương đồng. Một tuyến hạ tầng dự kiến chưa tự tạo ra tiền thuê tăng thêm trong hợp đồng hiện tại.",
+        "id": "comparison-20261220-09"
+      },
+      {
+        "type": "source",
+        "title": "Vạn Xuân Group: dự án Happy One tại Tam Bình",
+        "url": "https://vanxuangroup.com.vn/vi/du-an/sap-trien-khai/happy-one-tam-binh.html",
+        "id": "comparison-20261220-10"
+      },
+      {
+        "type": "source",
+        "title": "TBS Land: quy mô và vị trí Green Skyline",
+        "url": "https://tbsland.vn/products/green-skyline",
+        "id": "comparison-20261220-11"
+      },
+      {
+        "type": "heading",
+        "title": "2. Diện tích và mật độ phải được đọc đúng phạm vi",
+        "id": "comparison-20261220-12"
+      },
+      {
+        "type": "image",
+        "src": "/assets/green-skyline/phoi-canh-thap-green-skyline.jpg",
+        "alt": "Tổng thể các khối tháp Green Skyline có nhận diện tên dự án tại khu vực QL1K",
+        "caption": "Green Skyline: hình tổng thể các khối tháp trong kho tư liệu dự án Realness.vn, dùng để nhận diện kiến trúc. Tư liệu không thay kiểm tra hiện trạng, mốc nhận nhà hoặc hồ sơ theo mã căn.",
+        "url": "https://staging.realness.vn/assets/green-skyline/phoi-canh-thap-green-skyline.jpg",
+        "cleanUrl": "/assets/green-skyline/phoi-canh-thap-green-skyline.jpg",
+        "aspectRatio": "16:9",
+        "id": "comparison-20261220-13"
+      },
+      {
+        "type": "paragraph",
+        "body": "Trang happy-one.vn giới thiệu mật độ xây dựng 39,87%; tư liệu Green Skyline tại Realness.vn ghi hơn 36%. Bài chưa đối soát hai tỷ lệ theo cùng ranh đất, định nghĩa và phạm vi khối đế hoặc khối tháp. Chúng không đủ để tính chất lượng cảnh quan chênh nhau bao nhiêu. Với căn chọn, cần xem khoảng cách tháp, hướng mở cửa, hành lang, phân luồng thang và khả năng tiếp cận tiện ích thực sự.",
+        "id": "comparison-20261220-14"
+      },
+      {
+        "type": "source",
+        "title": "Happy-one.vn: thông tin giới thiệu quy mô, mật độ và tiến độ dự kiến",
+        "url": "https://happy-one.vn/",
+        "id": "comparison-20261220-15"
+      },
+      {
+        "type": "source",
+        "title": "Realness.vn: mật độ giới thiệu và hình loại căn Green Skyline",
+        "url": "https://realness.vn/du-an/green-skyline/",
+        "id": "comparison-20261220-16"
+      },
+      {
+        "type": "paragraph",
+        "body": "Vạn Xuân Service công bố ví dụ 2BR Happy One Elite 70,82 m² tim tường và 63,15 m² sử dụng. Hình A2 Green Skyline trong kho Realness.vn ghi dải 70,67–71,24 m² tim tường và 63,26–63,88 m² sử dụng. Đây là số của loại căn, chưa phải diện tích nghiệm thu hay xác nhận căn còn bán. Cần chọn đúng tầng, mã căn và cùng cơ sở đo trước khi chia tổng tiền thành đơn giá.",
+        "id": "comparison-20261220-17"
+      },
+      {
+        "type": "source",
+        "title": "Vạn Xuân Service: mặt bằng và cơ cấu sản phẩm Happy One Elite",
+        "url": "https://happyoneelite.com.vn/mat-bang-happy-one-elite/",
+        "id": "comparison-20261220-18"
+      },
+      {
+        "type": "source",
+        "title": "Realness.vn: mật độ giới thiệu và hình loại căn Green Skyline",
+        "url": "https://realness.vn/du-an/green-skyline/",
+        "id": "comparison-20261220-19"
+      },
+      {
+        "type": "paragraph",
+        "body": "Trang mặt bằng Green Skyline khi đọc ngày 20/12 vẫn để dấu trống ở nhiều trường diện tích trong phần văn bản. Vì vậy, hình loại căn cần đi cùng bản vẽ có kích thước và phụ lục liên quan; không tự ghép đầu dải tim tường với cuối dải sử dụng. Diện tích gần nhau cũng chưa bảo đảm công năng tương đương: vị trí cửa, số nhà vệ sinh, chỗ máy giặt, gió và ánh sáng cần được kiểm tra trên căn chọn.",
+        "id": "comparison-20261220-20"
+      },
+      {
+        "type": "source",
+        "title": "Green Skyline: trang mặt bằng công khai",
+        "url": "https://green-skyline.net/mat-bang/",
+        "id": "comparison-20261220-21"
+      },
+      {
+        "type": "paragraph",
+        "body": "Đối với căn hai phòng ngủ cho gia đình, thử đặt hai giường, tủ, bàn ăn và góc làm việc lên bản vẽ sẽ hữu ích hơn so tên loại căn. Phần diện tích tăng thêm chỉ tạo giá trị khi giải quyết đúng nhu cầu sử dụng. Nếu tiền mua tăng mà khách thuê chưa trả thêm tương ứng, tỷ suất có thể giảm dù căn rộng hơn. Bài chưa có mẫu hợp đồng thuê để lượng hóa phần cộng tiền này cho hai dự án.",
+        "id": "comparison-20261220-22"
+      },
+      {
+        "type": "heading",
+        "title": "3. Bàn giao và hồ sơ quyết định những khoản vốn còn thiếu",
+        "id": "comparison-20261220-23"
+      },
+      {
+        "type": "paragraph",
+        "body": "Happy-one.vn nêu bàn giao Happy One Elite dự kiến quý III–IV/2029 và lưu ý chi tiết theo hợp đồng. Đây là mốc giới thiệu, không xác nhận nghĩa vụ giao nhà của một căn đã được bài đối soát. Một mô hình cho thuê năm ổn định chưa bao gồm các năm chờ, nên không dùng nó như nguồn tiền có sẵn ngay từ khi ký thỏa thuận.",
+        "id": "comparison-20261220-24"
+      },
+      {
+        "type": "source",
+        "title": "Happy-one.vn: thông tin giới thiệu quy mô, mật độ và tiến độ dự kiến",
+        "url": "https://happy-one.vn/",
+        "id": "comparison-20261220-25"
+      },
+      {
+        "type": "paragraph",
+        "body": "Tin ngày 28/11/2026 trên trang Green Skyline công bố bắt đầu bàn giao tháng 10/2026 và hoàn tất những giấy chứng nhận đầu tiên trong tháng 11. Đó là thông tin có phạm vi từng đợt, chưa xác nhận mọi căn nhận ngay hoặc đã có sổ. Cũng trong loạt tin này, dự án phân biệt căn tiêu chuẩn bàn giao cơ bản với bộ sưu tập Skyline Central có nội thất đầy đủ. Không gán cùng một gói đồ cho toàn bộ dự án.",
+        "id": "comparison-20261220-26"
+      },
+      {
+        "type": "source",
+        "title": "Green Skyline: tin ngày 28/11/2026 về bàn giao, giấy chứng nhận và gói hoàn thiện",
+        "url": "https://green-skyline.net/tin-tuc/",
+        "id": "comparison-20261220-27"
+      },
+      {
+        "type": "paragraph",
+        "body": "Với Happy One Elite, phần quảng bá hoàn thiện cần được thay bằng danh mục vật liệu và thiết bị theo căn khi lập ngân sách. Với Green Skyline, cần kiểm tra gói bàn giao của sản phẩm đang được chào và hiện trạng có thể khảo sát. Cả hai cần một bảng ghi đồ có sẵn, đồ phải mua thêm, công lắp, thời gian chuẩn bị và điều kiện bảo hành. Hình nhà mẫu chưa xác nhận đồ rời được bao gồm trong giá.",
+        "id": "comparison-20261220-28"
+      },
+      {
+        "type": "paragraph",
+        "body": "Bản PDF công khai mang số 2230/UBND, ngày 03/09/2026 của UBND phường Tam Bình, có nội dung chấp thuận quy hoạch tổng mặt bằng dự án Vạn Xuân Tam Bình. Bản sao được mở chỉ gồm trang đầu và trang cuối, chưa đủ toàn văn và phụ lục để đối soát các chỉ tiêu quy hoạch. Bài chưa đối soát đầy đủ giấy tờ đất, điều kiện giao dịch, tình trạng bảo đảm, phụ lục và nghĩa vụ cấp giấy chứng nhận theo từng căn của cả hai dự án.",
+        "id": "comparison-20261220-29"
+      },
+      {
+        "type": "source",
+        "title": "Văn bản 2230/UBND ngày 03/09/2026: chấp thuận quy hoạch tổng mặt bằng Vạn Xuân Tam Bình",
+        "url": "https://happyoneelite.com.vn/wp-content/themes/happyoneelite/assets/docs/phap-ly-quy-hoach-tong-mat-bang.pdf",
+        "id": "comparison-20261220-30"
+      },
+      {
+        "type": "table",
+        "title": "Bảy tiêu chí trước khi so ngân sách cho thuê",
+        "rows": [
+          [
+            "Tiêu chí",
+            "Happy One Elite",
+            "Green Skyline"
+          ],
+          [
+            "Quy mô và sản phẩm",
+            "Hai tháp; nguồn phân phối tách 556 căn hộ khỏi officetel và thương mại",
+            "TBS Land công bố bốn tháp, 1.296 căn hộ, cao 28–40 tầng"
+          ],
+          [
+            "Mật độ giới thiệu",
+            "39,87%; chưa đối soát cùng cơ sở",
+            "Hơn 36% trong tư liệu lưu; chưa đối soát cùng cơ sở"
+          ],
+          [
+            "Vị trí",
+            "Đường Tam Bình, khu vực Thủ Đức",
+            "QL1K–GS1–GS5, khu vực Dĩ An"
+          ],
+          [
+            "Mặt bằng 2PN minh họa",
+            "70,82 m² tim tường / 63,15 m² sử dụng",
+            "A2: dải 70,67–71,24 / 63,26–63,88 m²"
+          ],
+          [
+            "Tiêu chuẩn bàn giao",
+            "Cần danh mục thiết bị theo căn và ngân sách bổ sung",
+            "Cần phân biệt gói cơ bản, gói nội thất và hiện trạng căn"
+          ],
+          [
+            "Pháp lý",
+            "Có văn bản quy hoạch công khai; chưa đủ kết luận theo căn",
+            "Tin về giấy chứng nhận đầu tiên; chưa đủ kết luận mọi căn"
+          ],
+          [
+            "Hiệu suất đầu tư/thuê",
+            "Cần tiền thuê, tháng thu tiền, chi phí và lịch đưa vào khai thác",
+            "Cùng phương pháp; chưa có mẫu thuê đủ để xếp hạng"
+          ]
+        ],
+        "id": "comparison-20261220-31"
+      },
+      {
+        "type": "heading",
+        "title": "4. Tính ngược tổng vốn từ một năm thu nhập",
+        "id": "comparison-20261220-32"
+      },
+      {
+        "type": "paragraph",
+        "body": "Hai phương án A/B sau do tác giả đặt ra độc lập; không gắn A với Happy One Elite hoặc B với Green Skyline. Giá chào, tiền thuê, chi phí, tỷ suất và ngân sách bổ sung đều là giả định, không phải định giá hay dự báo hai dự án. Mô hình xét một năm vận hành ổn định, không dùng vốn vay, chưa tính thuế cho thuê, tăng giá tài sản, thời gian chờ hoặc giá trị hiện tại của tiền.",
+        "id": "comparison-20261220-33"
+      },
+      {
+        "type": "paragraph",
+        "body": "Gọi N là tiền thuê thực thu trong năm trừ các khoản chủ nhà chịu và khoản dự phòng vận hành đã đặt ra. Gọi y là mục tiêu tỷ suất năm ổn định do người mua tự chọn. Điều kiện N / tổng vốn ≥ y dẫn tới ngưỡng tổng vốn = N / y. Lấy ngưỡng này trừ ngân sách bổ sung sẽ được mức tiền giá căn phù hợp với riêng bộ giả định đó. Đây là phép kiểm tra mục tiêu thu nhập, không phải giá trị thị trường được thẩm định.",
+        "id": "comparison-20261220-34"
+      },
+      {
+        "type": "paragraph",
+        "body": "Trong ví dụ, tiền giá căn đã gồm phần thuế trong báo giá giả định. Ngân sách bổ sung K gồm các khoản ngoài giá cần chi để đưa căn vào khai thác, như đồ còn thiếu và chi phí giao dịch do người mua dự kiến; không cộng trùng những khoản đã nằm trong giá. Chi phí năm gồm phí chủ nhà chịu, sửa nhỏ, môi giới phân bổ và dự phòng thay đồ. K là chi ban đầu, khác phần dự phòng chi vận hành về sau.",
+        "id": "comparison-20261220-35"
+      },
+      {
+        "type": "table",
+        "title": "Mô hình độc lập A/B; triệu đồng, trừ số tháng và tỷ suất",
+        "rows": [
+          [
+            "Chỉ tiêu",
+            "A",
+            "B"
+          ],
+          [
+            "Tiền thuê một tháng thu đủ",
+            "20",
+            "17"
+          ],
+          [
+            "Số tháng thu đủ tiền trong năm",
+            "10",
+            "11"
+          ],
+          [
+            "Tiền thuê thực thu trong năm",
+            "200",
+            "187"
+          ],
+          [
+            "Chi phí và dự phòng chủ nhà chịu trong năm",
+            "40",
+            "32"
+          ],
+          [
+            "Thu nhập theo mô hình N",
+            "160",
+            "155"
+          ],
+          [
+            "Mục tiêu tỷ suất năm ổn định y",
+            "4,00%",
+            "4,00%"
+          ],
+          [
+            "Ngưỡng tổng vốn N / y",
+            "4.000",
+            "3.875"
+          ],
+          [
+            "Ngân sách bổ sung ngoài tiền giá căn K",
+            "300",
+            "200"
+          ],
+          [
+            "Ngưỡng tiền giá căn sau khi dành K",
+            "3.700",
+            "3.675"
+          ]
+        ],
+        "id": "comparison-20261220-36"
+      },
+      {
+        "type": "paragraph",
+        "body": "A tạo ra N cao hơn B năm triệu đồng, nhưng cần ngân sách bổ sung nhiều hơn 100 triệu đồng. Với cùng mục tiêu 4%, ngưỡng tiền giá căn của A chỉ cao hơn B 25 triệu đồng. So riêng tiền thuê tháng 20 với 17 triệu sẽ bỏ qua số tháng thu tiền và các khoản phải chi. Các ngưỡng 3.700 và 3.675 triệu đồng chỉ thuộc ví dụ; chúng không phải khuyến nghị giá mua tại Happy One Elite hoặc Green Skyline.",
+        "id": "comparison-20261220-37"
+      },
+      {
+        "type": "paragraph",
+        "body": "Nếu vẫn trả giá căn giả định 4.000 triệu cho A và 3.800 triệu cho B, cộng K thành tổng vốn 4.300 và 4.000 triệu đồng, tỷ suất theo N chỉ còn khoảng 3,72% và 3,88%. Cách lấy tiền thuê tháng nhân đủ 12 rồi chia riêng giá căn cho ra lần lượt 6,00% và khoảng 5,37%. Hai cách đang dùng doanh thu, số tháng và mẫu số khác nhau; không được đặt cạnh nhau như cùng một chỉ tiêu.",
+        "id": "comparison-20261220-38"
+      },
+      {
+        "type": "heading",
+        "title": "5. Một tháng thu tiền có thể thay đổi ngưỡng mua bao nhiêu?",
+        "id": "comparison-20261220-39"
+      },
+      {
+        "type": "paragraph",
+        "body": "Giữ tiền thuê tháng và chi phí năm không đổi để xét độ nhạy: nếu A chỉ thu tiền chín tháng, N còn 140 triệu, ngưỡng tổng vốn 3.500 triệu và tiền giá căn 3.200 triệu. Nếu B chỉ thu tiền mười tháng, các số tương ứng là 138, 3.450 và 3.250 triệu. Ngân sách K vẫn được giữ nguyên; đây là hai kịch bản suy giảm riêng, không thay bảng cơ sở.",
+        "id": "comparison-20261220-40"
+      },
+      {
+        "type": "table",
+        "title": "Độ nhạy của ngưỡng tiền giá căn tại mục tiêu 4%; triệu đồng",
+        "rows": [
+          [
+            "Kịch bản",
+            "A",
+            "B"
+          ],
+          [
+            "Cơ sở: 10 tháng A, 11 tháng B",
+            "3.700",
+            "3.675"
+          ],
+          [
+            "Mỗi phương án mất một tháng thu đủ tiền",
+            "3.200",
+            "3.250"
+          ],
+          [
+            "Ngưỡng giảm so với cơ sở",
+            "500",
+            "425"
+          ]
+        ],
+        "id": "comparison-20261220-41"
+      },
+      {
+        "type": "paragraph",
+        "body": "Vì giữ mục tiêu 4%, mỗi triệu đồng thu nhập năm thay đổi tương ứng 25 triệu đồng ngưỡng tổng vốn. Một tháng thuê 20 triệu làm thay đổi ngưỡng 500 triệu; tháng thuê 17 triệu tương ứng 425 triệu. Đó là độ nhạy của phép tính, không phải mức tài sản sẽ giảm giá khi trống phòng. Thực tế một số chi phí có thể giảm hoặc tăng trong tháng trống, cần thay giả định khi có chứng từ.",
+        "id": "comparison-20261220-42"
+      },
+      {
+        "type": "table",
+        "title": "Cùng N cơ sở và K: mục tiêu tỷ suất thay đổi ngưỡng mua; triệu đồng",
+        "rows": [
+          [
+            "Mục tiêu năm ổn định",
+            "Tiền giá căn A",
+            "Tiền giá căn B"
+          ],
+          [
+            "3,50%",
+            "4.271,43",
+            "4.228,57"
+          ],
+          [
+            "4,00%",
+            "3.700,00",
+            "3.675,00"
+          ],
+          [
+            "4,50%",
+            "3.255,56",
+            "3.244,44"
+          ]
+        ],
+        "id": "comparison-20261220-43"
+      },
+      {
+        "type": "paragraph",
+        "body": "Mục tiêu càng cao thì số vốn có thể bỏ vào càng thấp khi thu nhập giữ nguyên. Mức 3,5%, 4% và 4,5% chỉ để thử độ nhạy, không được bài khảo sát như tỷ suất vốn hóa thị trường, lãi suất ngân hàng hay mức bù rủi ro hợp lý. Người mua cần chọn mục tiêu sau khi cân nhắc thời gian, thanh khoản và nguồn vốn, rồi đối chiếu với bằng chứng cho thuê phù hợp.",
+        "id": "comparison-20261220-44"
+      },
+      {
+        "type": "paragraph",
+        "body": "Một căn chưa nhận nhà còn có giai đoạn không tạo tiền thuê và lịch thanh toán nhiều kỳ. Không chuyển thẳng ngưỡng năm ổn định thành giá nên trả hôm nay. Muốn đánh giá toàn thời gian nắm giữ phải thêm các dòng chi theo ngày, thời gian chờ, chi phí vốn, thuế và tiền thu khi bán. Bài chưa có đủ dữ kiện để lập dòng tiền đầu tư đầy đủ hoặc tính IRR cho hai dự án.",
+        "id": "comparison-20261220-45"
+      },
+      {
+        "type": "heading",
+        "title": "6. Chọn căn trước, chọn giả định thuê sau",
+        "id": "comparison-20261220-46"
+      },
+      {
+        "type": "paragraph",
+        "body": "Với Happy One Elite, bước cần làm rõ là sản phẩm có đúng công năng nhà ở hay không, diện tích theo căn, danh mục bàn giao và nghĩa vụ thanh toán tới khi đủ điều kiện sử dụng. Với Green Skyline, cần xác nhận căn nào có thể giao theo lịch của giao dịch đang xem, gói đồ đi kèm và chất lượng vận hành có thể kiểm tra. Thông tin đã có cư dân nhận nhà hỗ trợ việc khảo sát, chưa bảo đảm căn chọn có khách thuê ngay.",
+        "id": "comparison-20261220-47"
+      },
+      {
+        "type": "paragraph",
+        "body": "Bảng so sánh giá nên kèm hợp đồng thuê hoặc chứng cứ tiền thuê thực nhận của căn gần tương đương về vị trí, diện tích, nội thất, tầng và thời điểm. Ghi rõ thời hạn thuê, tháng miễn tiền, phí bao gồm và chủ thể chịu sửa chữa. Giá rao chưa phải giá ký; tiền cọc có nghĩa vụ hoàn lại chưa phải doanh thu. Nếu chưa đủ mẫu, dùng một dải kịch bản và ghi đúng mức tin cậy thay vì chốt một con số thuận lợi.",
+        "id": "comparison-20261220-48"
+      },
+      {
+        "type": "paragraph",
+        "body": "Chỉ sau khi có tổng chi ban đầu và ngân sách vận hành mới đưa báo giá mua vào phép tính. Nếu báo giá vượt ngưỡng của mục tiêu cá nhân, cần chỉ ra bằng chứng nào cho phép tăng tiền thuê, số tháng thu tiền hoặc giảm chi phí. Chưa có bằng chứng thì giữ kết quả như một khoảng cần kiểm tra. Bài chưa đủ cơ sở kết luận Happy One Elite hay Green Skyline rẻ hơn hoặc cho thuê hiệu quả hơn toàn diện.",
+        "id": "comparison-20261220-49"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Ngưỡng 3.700 và 3.675 triệu đồng có phải định giá hai dự án không?",
+        "answer": "Không. Chúng là kết quả của hai phương án A/B giả định độc lập, sau khi trừ ngân sách bổ sung. Bài chưa có dữ liệu thuê và giá mua theo căn đủ để định giá Happy One Elite hoặc Green Skyline."
+      },
+      {
+        "question": "Mất một tháng thuê có làm giá thị trường giảm 500 triệu đồng không?",
+        "answer": "Không. Con số 500 triệu là thay đổi ngưỡng tổng vốn của A khi mất 20 triệu thu nhập và giữ mục tiêu 4%. Nó chỉ thể hiện độ nhạy trong mô hình."
+      },
+      {
+        "question": "Có thể dùng 784 sản phẩm Happy One Elite như 784 căn hộ ở không?",
+        "answer": "Không nên. Nguồn phân phối tách căn hộ ở, officetel và thương mại. Cần thống nhất công năng sản phẩm trước khi so nguồn cung hoặc mẫu thuê."
+      },
+      {
+        "question": "Tỷ suất năm ổn định đã tính các năm chờ bàn giao chưa?",
+        "answer": "Chưa. Mô hình không mô phỏng lịch thanh toán và thời gian chờ. Muốn so toàn kỳ đầu tư phải bổ sung dòng tiền theo thời điểm, thuế, chi phí vốn và giả định bán lại."
+      }
+    ]
+  },
+  {
+    "id": "staging-finance-20261220-moc-het-ho-tro",
+    "slug": "moc-het-ho-tro-lai-24-thang-the-prive-vlasta-premier-20261220",
+    "legacySlugs": [],
+    "title": "0% đến một ngày cố định hay đủ 24 tháng: đọc The Privé và Vlasta Premier",
+    "summary": "Ngày giải ngân quyết định thời gian còn được hỗ trợ nếu ưu đãi kết thúc theo lịch. Với cùng khoản vay giả định 3 tỷ đồng, chênh lệch lãi tự trả trong 36 tháng có thể là 0, 148,77 hoặc 300 triệu đồng, dù hai cách giới thiệu đều ghi 0%.",
+    "topic": "finance",
+    "contentType": "analysis",
+    "status": "staging",
+    "workflow_status": "staging",
+    "originalUrl": "https://staging.realness.vn/phan-tich/moc-het-ho-tro-lai-24-thang-the-prive-vlasta-premier-20261220/",
+    "sourceName": "Nhã Phương",
+    "authorName": "Nhã Phương",
+    "authorId": "nha-phuong",
+    "readingTime": "8 phút",
+    "sourceRefs": [
+      "https://realness.vn/du-an/vlasta-premier/",
+      "https://realness.vn/du-an/the-prive/",
+      "https://techcombank.com/khach-hang-ca-nhan/vay/vay-mua-nha/vay-mua-nha-du-an-truc-tiep-tu-chu-dau-tu"
+    ],
+    "publishedAt": "20/12/2026",
+    "modifiedAt": "20/12/2026",
+    "relatedEntityIds": [
+      "vlasta-premier",
+      "the-prive"
+    ],
+    "parentProjectSlug": "vlasta-premier",
+    "parentProjectName": "Vlasta Premier & The Privé",
+    "disclosure": "Hai ảnh là tư liệu chính sách; thời điểm, số vay, lãi và cơ chế hỗ trợ trong bảng là giả định, cần đối chiếu hồ sơ giao dịch.",
+    "canonical": true,
+    "heroImage": "/assets/vlasta-premier/media/vlasta-5-chinh-sach-ban-hang.jpg",
+    "heroImageUrl": "https://staging.realness.vn/assets/vlasta-premier/media/vlasta-5-chinh-sach-ban-hang.jpg",
+    "secondaryImageUrl": "https://staging.realness.vn/assets/the-prive/gia-ban-chinh-sach.jpg",
+    "images": [
+      {
+        "src": "/assets/vlasta-premier/media/vlasta-5-chinh-sach-ban-hang.jpg",
+        "alt": "Tư liệu chính sách Vlasta Premier ghi ưu đãi lãi suất 0% đến 31/12/2028 và ân hạn gốc 3 đến 5 năm",
+        "caption": "Ảnh chính sách Vlasta Premier trong hồ sơ lưu ghi 0% đến 31/12/2028, tách riêng ân hạn gốc 3–5 năm. Ảnh không xác nhận hiệu lực ưu đãi cho giao dịch hiện tại hoặc điều kiện hưởng hỗ trợ của từng người vay.",
+        "url": "https://staging.realness.vn/assets/vlasta-premier/media/vlasta-5-chinh-sach-ban-hang.jpg",
+        "aspectRatio": "16:9",
+        "cleanUrl": "/assets/vlasta-premier/media/vlasta-5-chinh-sach-ban-hang.jpg"
+      },
+      {
+        "src": "/assets/the-prive/gia-ban-chinh-sach.jpg",
+        "alt": "Tư liệu chính sách The Privé ghi ưu đãi lãi suất 0% trong 24 tháng và ân hạn gốc 5 năm",
+        "caption": "Ảnh The Privé ghi 0% trong 24 tháng và ân hạn gốc 5 năm. Riêng nhãn 24 tháng chưa cho biết tính từ ngày ký, giải ngân lần đầu hay từng đợt; mô hình B dưới đây tự đặt mốc giải ngân để so sánh, không coi đó là điều khoản đã xác minh.",
+        "url": "https://staging.realness.vn/assets/the-prive/gia-ban-chinh-sach.jpg",
+        "aspectRatio": "16:9",
+        "cleanUrl": "/assets/the-prive/gia-ban-chinh-sach.jpg"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "heading",
+        "id": "finance-20261220-01",
+        "title": "1. Nhãn 0% cần đi cùng một ngày bắt đầu và kết thúc"
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261220-02",
+        "body": "Trong kho hồ sơ Realness.vn, ảnh Vlasta Premier ghi ưu đãi lãi suất 0% đến 31/12/2028; ảnh The Privé ghi 0% trong 24 tháng. Hai kiểu ghi tạo ra một vấn đề cần định lượng: thời hạn cố định theo lịch không tự kéo dài khi ngày giải ngân muộn hơn. Ngược lại, thời hạn tính bằng số tháng chỉ xác định được ngày kết thúc khi biết chính xác sự kiện bắt đầu."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261220-03",
+        "body": "Bài dùng hai tư liệu để phân tích cách đọc điều kiện hỗ trợ, chưa xác minh chúng còn áp dụng cho mã căn hoặc hợp đồng mới. Không xếp hạng gói vay thực tế của hai dự án. Các tỷ lệ vay, giá căn, phí và điều kiện hỗ trợ khác nhau trên ảnh chưa được quy đổi thành một phương án mua tương đương."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261220-04",
+        "body": "Đặc biệt, ảnh The Privé không đủ để kết luận 24 tháng được đếm từ ngày giải ngân. Bảng dưới tự đặt giả định đó nhằm tách riêng ảnh hưởng của cách xác định thời hạn. Trước giao dịch, cần đối chiếu văn bản bán hàng, hợp đồng tín dụng, khế ước nhận nợ và thỏa thuận hỗ trợ áp dụng cho người mua."
+      },
+      {
+        "type": "heading",
+        "id": "finance-20261220-05",
+        "title": "2. Giữ nguyên dư nợ để chỉ đo chênh lệch thời gian"
+      },
+      {
+        "type": "table",
+        "id": "finance-20261220-06",
+        "caption": "Đầu vào chung của phép so sánh",
+        "headers": [
+          "Thông số",
+          "Giả định dùng trong bài"
+        ],
+        "rows": [
+          [
+            "Dư nợ sau một lần giải ngân",
+            "3 tỷ đồng, giữ nguyên trong 36 tháng"
+          ],
+          [
+            "Cơ chế A",
+            "Hỗ trợ toàn bộ lãi đến hết 31/12/2028; tự trả từ 01/01/2029"
+          ],
+          [
+            "Cơ chế B",
+            "Hỗ trợ toàn bộ lãi đúng 24 tháng lịch kể từ giải ngân"
+          ],
+          [
+            "Cửa sổ quan sát",
+            "36 tháng lịch kể từ ngày giải ngân của từng trường hợp"
+          ],
+          [
+            "Lãi sau hỗ trợ",
+            "10%/năm, cố định trong cửa sổ quan sát"
+          ],
+          [
+            "Cách tính ngày",
+            "Ngày thực tế / 365; tính ngày đầu, không tính ngày cuối"
+          ],
+          [
+            "Trả gốc, phí và lãi nhập gốc",
+            "Giả định ân hạn gốc suốt cửa sổ, không phí, không vốn hóa lãi"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261220-07",
+        "body": "Dư nợ giữ nguyên chỉ là giả định để đo riêng tác động thời hạn hỗ trợ. Nhãn 0% không tự đồng nghĩa được ân hạn gốc, và ân hạn gốc không tự đồng nghĩa được miễn lãi. Nếu hợp đồng yêu cầu trả gốc trong cửa sổ này, phải đưa từng khoản gốc vào lịch rồi tính lãi trên dư nợ thực tế; không giữ nguyên 3 tỷ đồng như ở đây."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261220-08",
+        "body": "Khoản vay vẫn còn dư nợ 3 tỷ đồng khi cửa sổ 36 tháng kết thúc. Bảng không giả định tất toán ở thời điểm đó và không tính tổng chi phí cả thời hạn vay. Lãi suất 10% là đầu vào giả định; không đại diện cho mức hiện hành của ngân hàng hoặc của hai dự án."
+      },
+      {
+        "type": "image",
+        "id": "finance-20261220-09",
+        "src": "/assets/the-prive/gia-ban-chinh-sach.jpg",
+        "alt": "Tư liệu chính sách The Privé ghi ưu đãi lãi suất 0% trong 24 tháng và ân hạn gốc 5 năm",
+        "caption": "Ảnh The Privé ghi 0% trong 24 tháng và ân hạn gốc 5 năm. Riêng nhãn 24 tháng chưa cho biết tính từ ngày ký, giải ngân lần đầu hay từng đợt; mô hình B dưới đây tự đặt mốc giải ngân để so sánh, không coi đó là điều khoản đã xác minh.",
+        "url": "https://staging.realness.vn/assets/the-prive/gia-ban-chinh-sach.jpg"
+      },
+      {
+        "type": "heading",
+        "id": "finance-20261220-10",
+        "title": "3. Cùng 36 tháng quan sát, số ngày tự trả thay đổi"
+      },
+      {
+        "type": "table",
+        "id": "finance-20261220-11",
+        "caption": "Ngày hỗ trợ và ngày tự trả trong từng cửa sổ — ngày",
+        "headers": [
+          "Giải ngân / kết thúc quan sát",
+          "A: được hỗ trợ",
+          "A: tự trả",
+          "B: được hỗ trợ",
+          "B: tự trả"
+        ],
+        "rows": [
+          [
+            "01/01/2027 → 01/01/2030",
+            "731",
+            "365",
+            "731",
+            "365"
+          ],
+          [
+            "01/07/2027 → 01/07/2030",
+            "550",
+            "546",
+            "731",
+            "365"
+          ],
+          [
+            "01/01/2028 → 01/01/2031",
+            "366",
+            "730",
+            "731",
+            "365"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261220-12",
+        "body": "Ở A, cả ba trường hợp cùng bắt đầu tự trả lãi từ 01/01/2029. Ở B, ngày tự trả lần lượt là 01/01/2029, 01/07/2029 và 01/01/2030. Trong bảng, ngày bắt đầu tự trả không còn thuộc kỳ hỗ trợ; ngày kết thúc quan sát không được tính vào số ngày chịu lãi."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261220-13",
+        "body": "Không đổi 24 tháng thành 730 ngày một cách máy móc. Ba khoảng 24 tháng đang xét đều đi qua ngày 29/02/2028 nên có 731 ngày; ba khoảng 36 tháng đều có 1.096 ngày. Quy ước thực tế về ngày hiệu lực phải theo văn bản của khoản vay, còn đây là quy ước được đặt rõ để bảng có thể kiểm tra lại."
+      },
+      {
+        "type": "table",
+        "id": "finance-20261220-14",
+        "caption": "Lãi người mua tự trả ở mức giả định 10% — triệu đồng",
+        "headers": [
+          "Ngày giải ngân",
+          "A: đến ngày cố định",
+          "B: 24 tháng từ giải ngân",
+          "A cao hơn B"
+        ],
+        "rows": [
+          [
+            "01/01/2027",
+            "300,00",
+            "300,00",
+            "0,00"
+          ],
+          [
+            "01/07/2027",
+            "448,77",
+            "300,00",
+            "148,77"
+          ],
+          [
+            "01/01/2028",
+            "600,00",
+            "300,00",
+            "300,00"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261220-15",
+        "body": "Công thức: lãi tự trả = dư nợ × lãi suất năm × số ngày tự trả / 365. Chẳng hạn, giải ngân 01/07/2027 tạo 546 ngày tự trả ở A: 3.000 × 10% × 546 / 365 = 448,767123… triệu đồng. B chỉ có 365 ngày tự trả, tương đương 300 triệu. Phần chênh 148,77 triệu đến từ 181 ngày hỗ trợ ngắn hơn, không phải từ lãi suất cao hơn."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261220-16",
+        "body": "Nếu dời ngày giải ngân từ 01/07/2027 sang 01/01/2028, A tăng thêm 151,23 triệu đồng lãi tự trả trong cửa sổ 36 tháng riêng của mỗi khoản vay. Hai cửa sổ kết thúc ở hai ngày khác nhau; số này không có nghĩa trì hoãn giải ngân luôn làm tổng chi phí mua nhà tăng. Quyết định về thời điểm còn phụ thuộc ngày phải thanh toán cho bên bán và thời gian thực tế sử dụng vốn."
+      },
+      {
+        "type": "heading",
+        "id": "finance-20261220-17",
+        "title": "4. Lãi sau hỗ trợ làm khuếch đại chênh lệch"
+      },
+      {
+        "type": "table",
+        "id": "finance-20261220-18",
+        "caption": "A cao hơn B trong 36 tháng — triệu đồng",
+        "headers": [
+          "Ngày giải ngân",
+          "Lãi 8%/năm",
+          "Lãi 10%/năm",
+          "Lãi 12%/năm"
+        ],
+        "rows": [
+          [
+            "01/01/2027",
+            "0,00",
+            "0,00",
+            "0,00"
+          ],
+          [
+            "01/07/2027",
+            "119,01",
+            "148,77",
+            "178,52"
+          ],
+          [
+            "01/01/2028",
+            "240,00",
+            "300,00",
+            "360,00"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261220-19",
+        "body": "Mỗi cột dùng cùng một mức lãi sau hỗ trợ cho cả A và B, giữ nguyên các ngày và dư nợ. Đây là kiểm tra độ nhạy, không phải dự báo lãi suất. Nếu sau hỗ trợ áp dụng lãi tham chiếu cộng biên độ và tái định giá nhiều lần, phải chia tiếp số ngày theo từng mức lãi; không dùng một tỷ lệ trung bình cho toàn bộ phần thời gian còn lại."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261220-20",
+        "body": "Cũng cần phân biệt chi phí tổng cộng với tiền chuẩn bị cho một kỳ thu nợ. Ở dư nợ 3 tỷ đồng và lãi 10%, một kỳ đủ 30 ngày tạo khoảng 24,66 triệu đồng lãi; 31 ngày tạo khoảng 25,48 triệu. Đây chỉ là tiền lãi, chưa có gốc hoặc phí. Cần dự trù theo số ngày và lịch thu được xác nhận, không coi 25 triệu đồng là khoản thu cố định mọi tháng."
+      },
+      {
+        "type": "heading",
+        "id": "finance-20261220-21",
+        "title": "5. Giải ngân nhiều đợt: 24 tháng tính cho khoản vay hay từng đợt?"
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261220-22",
+        "body": "Một câu hỏi khác xuất hiện khi giải ngân theo tiến độ. Giả sử đã có đợt đầu ngày 01/01/2027 và có thêm một đợt 1 tỷ đồng ngày 01/01/2028. Nếu 24 tháng của toàn bộ khoản vay tính từ lần đầu, mốc hết hỗ trợ là đầu 01/01/2029. Nếu từng đợt có đủ 24 tháng riêng, đợt sau mới hết hỗ trợ đầu 01/01/2030. Chỉ hồ sơ thỏa thuận mới xác định được cách áp dụng."
+      },
+      {
+        "type": "table",
+        "id": "finance-20261220-23",
+        "caption": "Riêng đợt 1 tỷ ngày 01/01/2028, quan sát đến trước 01/01/2031",
+        "headers": [
+          "Cách xác định mốc",
+          "Ngày bắt đầu tự trả",
+          "Ngày tự trả",
+          "Lãi tự trả tại 10%, triệu đồng"
+        ],
+        "rows": [
+          [
+            "Ngày cố định hoặc 24 tháng từ lần đầu 01/01/2027",
+            "01/01/2029",
+            "730",
+            "200,00"
+          ],
+          [
+            "24 tháng riêng từ đợt 01/01/2028",
+            "01/01/2030",
+            "365",
+            "100,00"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261220-24",
+        "body": "Bảng nhỏ giữ riêng dư nợ đợt sau ở 1 tỷ đồng và không cộng chi phí đợt đầu; chênh lệch là 100 triệu đồng. Không mặc định mỗi đợt giải ngân được khởi động lại một kỳ hỗ trợ mới. Đồng thời phải kiểm tra ngày cuối được giải ngân để đủ điều kiện tham gia, vì một hạn chót tham gia chương trình khác với hạn chót được chi hộ lãi."
+      },
+      {
+        "type": "heading",
+        "id": "finance-20261220-25",
+        "title": "6. Chốt ngày thu đầu tiên và bên trả lãi"
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261220-26",
+        "body": "FAQ Techcombank, đối chiếu ngày 20/12/2026, hướng dẫn tra mốc hết hỗ trợ trong hợp đồng tín dụng, khế ước nhận nợ và thỏa thuận chi hộ lãi với chủ đầu tư. Nguồn cũng tách các mốc giải ngân, trả nợ định kỳ và hết hỗ trợ; công thức lãi dùng dư nợ thực tế, lãi suất năm, số ngày và mẫu số 365. Nguồn được dùng để đối chiếu phương pháp, không xác nhận Techcombank tài trợ hai dự án hoặc xác nhận điều kiện trên ảnh."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261220-27",
+        "body": "Bảng giả định lãi trong thời gian hỗ trợ được chi trả đầy đủ, đúng kỳ, nên người mua không phải ứng lãi trong giai đoạn đó. Nếu cơ chế thực tế là người mua trả trước rồi được hoàn lại sau, dòng tiền cần có trên tài khoản vẫn phát sinh trước khi hoàn. Tương tự, trần hỗ trợ, điều kiện duy trì ưu đãi hoặc khoản không được chi hộ sẽ làm số tự trả khác bảng."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261220-28",
+        "body": "Trước khi ký hoặc đổi tiến độ thanh toán, nên yêu cầu một lịch thể hiện từng đợt giải ngân, ngày bắt đầu và kết thúc hỗ trợ, ngày thu lãi đầu tiên sau hỗ trợ, số gốc đến hạn và phần lãi từng bên chịu. Một mốc bàn giao dự kiến trên ảnh không tự thay thế mốc hết hỗ trợ trong văn bản. Nếu hai mốc không trùng nhau, cần bố trí nguồn tiền theo ngày thu nợ đã cam kết."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "0% đến 31/12/2028 có luôn tương đương 24 tháng không?",
+        "answer": "Không. Trong mô hình, giải ngân đầu năm 2027 khiến hai thời hạn trùng nhau; giải ngân đầu năm 2028 chỉ còn 366 ngày hỗ trợ theo mốc cố định, so với 731 ngày nếu được đủ 24 tháng từ giải ngân."
+      },
+      {
+        "question": "Ảnh ghi 24 tháng có đủ để khẳng định tính từ ngày giải ngân không?",
+        "answer": "Chưa đủ. Cần xác nhận sự kiện bắt đầu trong hồ sơ và kiểm tra thời hạn tính cho toàn khoản vay hay riêng từng đợt. Mốc giải ngân ở cơ chế B trong bài là giả định."
+      },
+      {
+        "question": "Các mức lãi 300 và 600 triệu có phải tổng chi phí khoản vay?",
+        "answer": "Không. Đó là lãi người mua tự trả trong cửa sổ 36 tháng của mô hình dư nợ giữ nguyên 3 tỷ đồng, lãi sau hỗ trợ 10%. Chưa tính trả gốc, phí hoặc thời gian sau cửa sổ."
+      }
+    ]
+  },
+  {
+    "id": "staging-macro-20261220-vlasta-bridge-fdi",
+    "slug": "vlasta-premier-thu-thiem-4-do-tre-ha-tang-nhu-cau-fdi-20261220",
+    "legacySlugs": [],
+    "title": "Vlasta Premier: độ trễ cầu Thủ Thiêm 4 trong kịch bản đón nhu cầu FDI",
+    "summary": "Vlasta Premier công bố bàn giao dự kiến năm 2027, trong khi cầu Thủ Thiêm 4 có mục tiêu hoàn thành quý IV/2028 theo bản tin tháng 11. Khoảng cách giữa hai lịch cần được xét cùng cơ cấu FDI đăng ký của TP.HCM và khả năng khai thác căn hộ bằng mạng đường hiện hữu.",
+    "topic": "macro",
+    "contentType": "analysis",
+    "status": "staging",
+    "workflow_status": "staging",
+    "originalUrl": "https://staging.realness.vn/phan-tich/vlasta-premier-thu-thiem-4-do-tre-ha-tang-nhu-cau-fdi-20261220/",
+    "sourceName": "Hải Đăng",
+    "authorName": "Hải Đăng",
+    "authorId": "hai-dang",
+    "readingTime": "8 phút đọc",
+    "sourceRefs": [
+      "https://baoxaydung.vn/tphcm-chon-nhieu-nha-thau-tu-van-du-an-cau-thu-thiem-4-19226111210320406.htm",
+      "https://1thegioi.vn/tp-hcm-du-kien-khoi-cong-7-du-an-hon-246-000-ti-dong-trong-thang-12-263055.html",
+      "https://markettimes.vn/lo-dien-dia-phuong-duy-nhat-ghi-nhan-luong-von-fdi-cao-ky-luc-hon-20-ty-usd-trong-11-thang-2026-bo-xa-toan-bo-33-tinh-thanh-con-lai-136053.html",
+      "https://vlastapremier.vanphu.vn/phuthuan",
+      "https://realness.vn/du-an/vlasta-premier/"
+    ],
+    "publishedAt": "20/12/2026",
+    "modifiedAt": "20/12/2026",
+    "relatedEntityIds": [
+      "vlasta-premier"
+    ],
+    "parentProjectSlug": "vlasta-premier",
+    "parentProjectName": "Vlasta Premier",
+    "disclosure": "",
+    "canonical": true,
+    "heroImage": "/assets/vlasta-premier/media/vlasta-media-19-4c3af68ac8.jpg",
+    "heroImageUrl": "https://staging.realness.vn/assets/vlasta-premier/media/vlasta-media-19-4c3af68ac8.jpg",
+    "secondaryImageUrl": "https://staging.realness.vn/assets/vlasta-premier/media/vlasta-media-02-f4972082d3.jpg",
+    "images": [
+      {
+        "src": "/assets/vlasta-premier/media/vlasta-media-19-4c3af68ac8.jpg",
+        "alt": "Sơ đồ vị trí Vlasta Premier trên trục Đào Trí, kết nối Nguyễn Văn Linh, Phú Mỹ và khu Thủ Thiêm",
+        "caption": "Sơ đồ kết nối từ landing page Vlasta Premier. Cầu Thủ Thiêm 4 được ghi là quy hoạch, cầu Phú Mỹ 2 là tương lai; các nét tuyến và vòng khoảng cách trên hình không xác nhận công trình đã khai thác hoặc thời gian đi thực tế.",
+        "url": "https://staging.realness.vn/assets/vlasta-premier/media/vlasta-media-19-4c3af68ac8.jpg",
+        "cleanUrl": "/assets/vlasta-premier/media/vlasta-media-19-4c3af68ac8.jpg",
+        "aspectRatio": "16:9"
+      },
+      {
+        "src": "/assets/vlasta-premier/media/vlasta-media-02-f4972082d3.jpg",
+        "alt": "Phối cảnh tổng thể cụm tháp Vlasta Premier, khối đế và không gian ven sông",
+        "caption": "Phối cảnh tổng thể Vlasta Premier trong tư liệu dự án. Hình mô tả kiến trúc và bối cảnh quy hoạch, không phải ảnh hiện trạng đường Đào Trí hay xác nhận tiến độ bàn giao.",
+        "url": "https://staging.realness.vn/assets/vlasta-premier/media/vlasta-media-02-f4972082d3.jpg",
+        "cleanUrl": "/assets/vlasta-premier/media/vlasta-media-02-f4972082d3.jpg",
+        "aspectRatio": "16:9"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "heading",
+        "title": "1. Cầu Thủ Thiêm 4 mở một hướng kết nối, nhưng có lịch triển khai riêng",
+        "id": "macro-20261220-01"
+      },
+      {
+        "type": "paragraph",
+        "body": "Vlasta Premier nằm tại phường Phú Thuận, trên trục Đào Trí trong mạng đường khu Nam. Sơ đồ giới thiệu dự án thể hiện hướng Nguyễn Văn Linh, cầu Phú Mỹ và khu Thủ Thiêm. Để đánh giá khả năng đi làm, cần tách hành trình sử dụng được ở thời điểm khảo sát khỏi hành trình phụ thuộc cầu mới. Ghim vị trí và nét tuyến trong tài liệu bán hàng giúp nhận diện không gian, nhưng chưa cho biết đường nào được phép lưu thông và mất bao lâu vào giờ cao điểm.",
+        "id": "macro-20261220-02"
+      },
+      {
+        "type": "paragraph",
+        "body": "Bản tin Báo Xây dựng ngày 12/11/2026 nêu cầu Thủ Thiêm 4 dài khoảng 2,16 km, quy mô tám làn xe, nối khu vực Nguyễn Văn Linh – cầu Tân Thuận 2 với đường Nguyễn Cơ Thạch tại Thủ Thiêm. Tổng mức đầu tư khoảng 5.063,6 tỷ đồng từ ngân sách TP.HCM, gồm khoảng 1.385 tỷ đồng cho bồi thường, hỗ trợ, tái định cư và 3.678,6 tỷ đồng xây dựng cầu. [1]",
+        "id": "macro-20261220-03"
+      },
+      {
+        "type": "paragraph",
+        "body": "Tại thời điểm bản tin, nhà thầu được chọn là các đơn vị tư vấn phục vụ chuẩn bị đầu tư; lựa chọn nhà thầu xây lắp và khởi công cuối năm 2026 vẫn là kế hoạch, mục tiêu hoàn thành là quý IV/2028. Bài không chuyển các gói tư vấn này thành tỷ lệ hoàn thành xây lắp. [1]",
+        "id": "macro-20261220-04"
+      },
+      {
+        "type": "paragraph",
+        "body": "Ngày 12/12, Một Thế Giới đưa tin thành phố chuẩn bị danh mục bảy dự án dự kiến khởi công ngày 31/12/2026; cầu Thủ Thiêm 4 chưa được đưa vào danh sách lần này. Thông tin đó cập nhật phạm vi của một đợt khởi công, không tự xác lập ngày khởi công thay thế hoặc chứng minh dự án đã bị hủy. [2]",
+        "id": "macro-20261220-05"
+      },
+      {
+        "type": "paragraph",
+        "body": "Đối với người mua tại Đào Trí, giá trị cần theo dõi là hành trình từ cổng dự án tới đúng nơi làm việc khi cầu và đường dẫn cùng đủ điều kiện khai thác. Một cây cầu mới có thể bổ sung lựa chọn vượt sông; mức thuận tiện của từng căn hộ còn phụ thuộc đường tiếp cận, vị trí nút giao và tổ chức lưu thông. Bài không gán cho toàn bộ trục Đào Trí một mức tăng giá hoặc số phút tiết kiệm chung.",
+        "id": "macro-20261220-06"
+      },
+      {
+        "type": "heading",
+        "title": "FDI cấp thành phố: ba loại sự kiện cần được đọc riêng",
+        "id": "macro-20261220-07"
+      },
+      {
+        "type": "paragraph",
+        "body": "MarketTimes ngày 17/12/2026 dẫn số liệu Cục Đầu tư nước ngoài cho biết TP.HCM thu hút khoảng 20,52 tỷ USD vốn đăng ký trong 11 tháng, chiếm 35,32% cả nước. Đây là tổng hợp đăng ký mới, điều chỉnh và góp vốn, mua cổ phần; bài không coi con số đó là tiền đã giải ngân tại khu Nam. Cùng nguồn ghi nhận ba nhóm sự kiện sau. [3]",
+        "id": "macro-20261220-08"
+      },
+      {
+        "type": "paragraph",
+        "body": "Cấp mới — 1.927 dự án — Cần xác định ngành, địa điểm và thời điểm triển khai. [3]",
+        "id": "macro-20261220-09"
+      },
+      {
+        "type": "paragraph",
+        "body": "Điều chỉnh vốn — 340 lượt — Có thể liên quan dự án đang tồn tại; chưa đo số cơ sở mới. [3]",
+        "id": "macro-20261220-10"
+      },
+      {
+        "type": "paragraph",
+        "body": "Góp vốn, mua cổ phần — 1.916 lượt — Thay đổi sở hữu không tự xác nhận một địa điểm việc làm mới. [3]",
+        "id": "macro-20261220-11"
+      },
+      {
+        "type": "paragraph",
+        "body": "Các chỉ tiêu có đơn vị khác nhau: dự án, lượt điều chỉnh và lượt giao dịch vốn. Cộng ba cột đếm thành một số doanh nghiệp mới hoặc một số hộ cần thuê sẽ làm sai mẫu phân tích. Một dự án có thể được điều chỉnh nhiều lần; một giao dịch góp vốn cũng có thể diễn ra tại doanh nghiệp đã có nhân sự và nơi làm việc ổn định. Để suy ra nhu cầu cư trú, phải theo dõi thay đổi hoạt động sau giao dịch vốn.",
+        "id": "macro-20261220-12"
+      },
+      {
+        "type": "paragraph",
+        "body": "Dòng vốn ngoại tạo cơ sở để nghiên cứu thị trường nhà ở qua việc làm, thu nhập và dịch vụ. Tuy nhiên, phạm vi thành phố rộng hơn vùng đi lại thuận tiện của một dự án căn hộ. Thông tin cần bổ sung là cơ sở nào nằm trong vùng khách có thể chấp nhận đi làm, số nhân sự thực sự chuyển tới và phần ngân sách họ dành cho chỗ ở. Bài không có dữ liệu xác nhận tỷ lệ trong tổng FDI thành phố sẽ trở thành khách thuê Vlasta Premier.",
+        "id": "macro-20261220-13"
+      },
+      {
+        "type": "heading",
+        "title": "2. Quy mô Vlasta Premier phải được phân tích theo công năng",
+        "id": "macro-20261220-14"
+      },
+      {
+        "type": "paragraph",
+        "body": "Trang dự án của Văn Phú công bố Vlasta Premier – Phú Thuận gồm hai tòa, 602 căn hộ ở và 136 căn thương mại dịch vụ; thời gian bàn giao dự kiến là năm 2027. Đây là thông tin kế hoạch do doanh nghiệp cung cấp, chưa phải xác nhận nghiệm thu hay điều kiện khai thác cho từng sản phẩm. [4]",
+        "id": "macro-20261220-15"
+      },
+      {
+        "type": "paragraph",
+        "body": "Hai nhóm sản phẩm cần được giữ riêng khi so nguồn cung cạnh tranh. Căn hộ ở và căn thương mại dịch vụ có thể khác về mục đích sử dụng, điều kiện khai thác, chi phí vận hành và nhóm người sử dụng. Việc cộng thành một tổng số sản phẩm chỉ hữu ích để mô tả quy mô; nó không tạo ra một tập căn hộ ở có thể thay thế hoàn toàn cho nhau. Người mua cần đối chiếu hồ sơ của đúng căn trước khi xây dựng kế hoạch sử dụng.",
+        "id": "macro-20261220-16"
+      },
+      {
+        "type": "paragraph",
+        "body": "Sự hiện diện của vốn FDI trong kinh tế thành phố cũng khác với việc có nhà đầu tư ngoại góp vốn trực tiếp vào dự án. Trong các tài liệu được dùng ở bài này, bên phát triển được giới thiệu là Công ty Cổ phần Phát triển Bất động sản Văn Phú. Bài không suy từ tệp khách hàng quốc tế hoặc cách giới thiệu sản phẩm để khẳng định một khoản FDI cụ thể đã vào Vlasta Premier. [4]",
+        "id": "macro-20261220-17"
+      },
+      {
+        "type": "heading",
+        "title": "Khoảng thời gian cần tự đứng vững bằng kết nối hiện hữu",
+        "id": "macro-20261220-18"
+      },
+      {
+        "type": "paragraph",
+        "body": "Đặt hai lịch cạnh nhau tạo ra một yêu cầu thực tế: nếu dự án bàn giao theo kế hoạch doanh nghiệp và cầu hoàn thành theo mục tiêu nêu trong bản tin tháng 11, giai đoạn đầu sử dụng căn hộ có thể diễn ra trước khi cầu mới khai thác. Vì nguồn dự án chỉ nêu năm bàn giao, bài không tính cứng khoảng chờ theo số tháng. Cả hai mốc cần được cập nhật bằng thông báo triển khai sau đó.",
+        "id": "macro-20261220-19"
+      },
+      {
+        "type": "paragraph",
+        "body": "Trong kịch bản cơ sở cho giai đoạn đầu, khả năng ở và cho thuê nên dựa trên hành trình hiện hữu tới cơ quan, trường học và dịch vụ. Hạ tầng chưa mở nên được đặt vào kịch bản bổ sung khi có điều kiện khai thác rõ ràng. Cách làm này giúp đánh giá căn hộ có phù hợp với người sử dụng ngay cả khi cây cầu chưa tạo tác động, đồng thời tránh tính trước toàn bộ lợi ích giao thông vào tiền thuê ban đầu.",
+        "id": "macro-20261220-20"
+      },
+      {
+        "type": "paragraph",
+        "body": "Một bài toán cho thuê có thể được theo dõi bằng ba sổ dữ liệu. Sổ giao thông ghi tuyến đi thực tế, giờ xuất phát và mức biến động giữa các ngày. Sổ nhu cầu ghi địa điểm làm việc, thời hạn thuê, quy mô hộ và ngân sách. Sổ căn hộ ghi giá thuê đạt được, chi phí chủ nhà chịu và thời gian trống. Các bản ghi cần cùng thời điểm để việc so sánh không lấy thông tin quy hoạch tương lai thay cho điều kiện đang sử dụng.",
+        "id": "macro-20261220-21"
+      },
+      {
+        "type": "paragraph",
+        "body": "Sau khi có thay đổi hạ tầng, cần kiểm tra lại nhóm người thuê mà tuyến mới thực sự phục vụ. Với người làm tại khu Nam, lợi ích có thể khác người đi thường xuyên sang Thủ Thiêm; với người làm việc kết hợp tại nhà, yêu cầu về số chuyến đi lại cũng khác. Chỉ một mô tả “chuyên gia FDI” chưa đủ để chọn loại căn, diện tích hoặc mức đầu tư nội thất.",
+        "id": "macro-20261220-22"
+      },
+      {
+        "type": "heading",
+        "title": "Những dữ liệu có thể làm thay đổi kết luận",
+        "id": "macro-20261220-23"
+      },
+      {
+        "type": "paragraph",
+        "body": "Ở phía công trình, các mốc có giá trị xác nhận tiếp theo gồm lựa chọn nhà thầu xây lắp, mặt bằng được bàn giao, tiến độ thi công và thông báo khai thác đường dẫn. Ở phía thị trường, bằng chứng đáng chú ý là cơ sở kinh doanh đi vào hoạt động, nhân sự chuyển tới địa bàn và hợp đồng thuê được thực hiện. Những dữ liệu này giúp thu hẹp khoảng cách từ vốn đăng ký cấp thành phố tới nhu cầu tại một khu căn hộ cụ thể.",
+        "id": "macro-20261220-24"
+      },
+      {
+        "type": "paragraph",
+        "body": "Với Vlasta Premier, kết nối Đào Trí – Nguyễn Văn Linh là điểm xuất phát của việc khảo sát; cầu Thủ Thiêm 4 là một điều kiện mở rộng mạng đường cần tiếp tục cập nhật. Số liệu FDI gần đây cho thấy quy mô vốn đăng ký lớn ở cấp thành phố, nhưng việc mua để ở hoặc cho thuê vẫn cần được kiểm tra bằng công năng đúng loại sản phẩm và nhu cầu sử dụng ở giai đoạn nhận nhà.",
+        "id": "macro-20261220-25"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Cầu Thủ Thiêm 4 có nằm trong danh sách bảy dự án khởi công cuối tháng 12 không?",
+        "answer": "Bản tin ngày 12/12 được đối chiếu trong bài cho biết cầu chưa được đưa vào danh sách lần này. Đây là thông tin về một đợt khởi công, không xác lập ngày khởi công mới."
+      },
+      {
+        "question": "Có thể cộng số dự án cấp mới, lượt điều chỉnh và lượt góp vốn thành số khách thuê mới không?",
+        "answer": "Không. Các chỉ tiêu khác đơn vị và có thể liên quan hoạt động đã tồn tại. Cần kiểm chứng địa điểm làm việc, nhân sự chuyển tới và nhu cầu cư trú thực tế."
+      },
+      {
+        "question": "Nên dùng kịch bản giao thông nào cho giai đoạn đầu khai thác Vlasta Premier?",
+        "answer": "Kịch bản cơ sở nên dựa trên mạng đường sử dụng được tại thời điểm nhận nhà; công trình còn dự kiến là kịch bản bổ sung. Tiến độ nhận nhà và khai thác đường phải được cập nhật riêng."
+      }
+    ]
+  },
+  {
     "id": "staging-comparison-20261219-the-prive-vlasta-premier",
     "slug": "so-sanh-the-prive-vlasta-premier-du-phong-thay-thiet-bi-cho-thue-20261219",
     "legacySlugs": [],
