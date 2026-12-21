@@ -1,5 +1,989 @@
 [
   {
+    "id": "staging-comparison-20261221-palm-river-tt-genesis",
+    "slug": "so-sanh-palm-river-tt-genesis-dien-tich-tong-von-cho-thue-20261221",
+    "legacySlugs": [],
+    "title": "Palm River và TT Genesis: cùng hai phòng ngủ, cần so đủ vốn để cho thuê",
+    "summary": "Hai phòng ngủ chưa phải một đơn vị sản phẩm đồng nhất. Đối chiếu diện tích sử dụng, vị trí, phạm vi bàn giao và hồ sơ hai dự án, rồi kiểm tra vì sao giá căn thấp hơn vẫn có thể cần tổng vốn khai thác cao hơn.",
+    "topic": "project",
+    "contentType": "analysis",
+    "status": "staging",
+    "workflow_status": "staging",
+    "originalUrl": "https://staging.realness.vn/phan-tich/so-sanh-palm-river-tt-genesis-dien-tich-tong-von-cho-thue-20261221/",
+    "sourceName": "Trung Dũng",
+    "authorName": "Trung Dũng",
+    "authorId": "trung-dung",
+    "readingTime": "11 phút đọc",
+    "publishedAt": "21/12/2026",
+    "modifiedAt": "21/12/2026",
+    "sourceRefs": [
+      "https://palm-city.com.vn/palm-river/",
+      "https://huongvietproperties.com/khong-gian-xanh-rong-mo-tai-can-ho-ven-song-palm-river/",
+      "https://www.savills.com.vn/residential/ho-chi-minh-city-projects/palm-river.aspx",
+      "https://ttgenesis.vn/",
+      "https://ttgenesis.vn/mat-bang-tang/",
+      "https://ttcapital.vn/tin-tuc/le-ky-ket-lien-doanh-du-an-tt-genesis/",
+      "https://ttgenesis.vn/tien-do/",
+      "https://realness.vn/du-an/palm-river/",
+      "https://realness.vn/du-an/ttgenesis2/"
+    ],
+    "relatedEntityIds": [
+      "palm-river",
+      "tt-genesis"
+    ],
+    "parentProjectSlug": "palm-river",
+    "parentProjectName": "Palm River & TT Genesis",
+    "disclosure": "Đối chiếu nguồn công khai và kho tư liệu ngày 21/12/2026; chưa khảo sát hiện trường hoặc đối soát đủ hồ sơ, phụ lục bàn giao và mẫu thuê theo căn. Mô hình A/B là giả định độc lập, không đại diện giá mua, chi phí, giá thuê hoặc dự báo lợi nhuận hai dự án.",
+    "canonical": true,
+    "heroImage": "/assets/palm-river/uploads/2026/08/palm-river-tong-quan.jpg.webp",
+    "heroImageUrl": "https://staging.realness.vn/assets/palm-river/uploads/2026/08/palm-river-tong-quan.jpg.webp",
+    "secondaryImageUrl": "https://staging.realness.vn/du-an/ttgenesis2/wp-content/uploads/2026/09/CAN-HO-TRI-THUC-NHAT-BAN-TAI-NAM-SAI-GON.jpg",
+    "images": [
+      {
+        "src": "/assets/palm-river/uploads/2026/08/palm-river-tong-quan.jpg.webp",
+        "alt": "Phối cảnh tổng thể bốn tháp Palm River với nhận diện dự án và cảnh quan ven sông",
+        "caption": "Palm River: phối cảnh tổng thể từ kho tư liệu dự án Realness.vn. Hình minh họa kiến trúc, không xác nhận hiện trạng, quyền sử dụng mặt nước hoặc danh mục bàn giao của một căn cụ thể.",
+        "url": "https://staging.realness.vn/assets/palm-river/uploads/2026/08/palm-river-tong-quan.jpg.webp",
+        "cleanUrl": "/assets/palm-river/uploads/2026/08/palm-river-tong-quan.jpg.webp",
+        "aspectRatio": "16:9"
+      },
+      {
+        "src": "/du-an/ttgenesis2/wp-content/uploads/2026/09/CAN-HO-TRI-THUC-NHAT-BAN-TAI-NAM-SAI-GON.jpg",
+        "alt": "Phối cảnh tổng thể các khối tháp TT Genesis có nhận diện tên dự án",
+        "caption": "TT Genesis: phối cảnh tổng thể từ kho tư liệu dự án Realness.vn. Hình dùng để nhận diện kiến trúc, không xác nhận tiến độ thi công, tầm nhìn hoặc lịch nhận nhà theo căn.",
+        "url": "https://staging.realness.vn/du-an/ttgenesis2/wp-content/uploads/2026/09/CAN-HO-TRI-THUC-NHAT-BAN-TAI-NAM-SAI-GON.jpg",
+        "cleanUrl": "/du-an/ttgenesis2/wp-content/uploads/2026/09/CAN-HO-TRI-THUC-NHAT-BAN-TAI-NAM-SAI-GON.jpg",
+        "aspectRatio": "16:9"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "heading",
+        "title": "1. Hai dự án, hai nhóm hành trình cư trú",
+        "id": "comparison-20261221-01"
+      },
+      {
+        "type": "paragraph",
+        "body": "Palm River và TT Genesis cùng có căn hai phòng ngủ, nhưng vị trí, quy mô sử dụng và điều kiện đưa căn vào khai thác khác nhau. Người mua ở cần kiểm tra công năng cho gia đình; người mua cho thuê còn phải xác định nhóm khách và tổng vốn chuẩn bị. Một báo giá thấp hơn chưa đồng nghĩa với phương án ít tốn tiền hơn nếu phần đồ còn thiếu, các khoản ngoài giá hoặc thời gian chờ khác nhau.",
+        "id": "comparison-20261221-02"
+      },
+      {
+        "type": "paragraph",
+        "body": "Hướng Việt Properties giới thiệu Palm River trên diện tích 1,9 ha, bốn tháp 36 tầng và hai hầm, với khoảng 4–6 căn trên một tầng. Trang Palm City tách sản phẩm thành 620 căn hộ, 13 shophouse và 71 officetel. Cần giữ các nhóm này riêng khi so nguồn cung; không cộng tất cả rồi coi như cùng loại căn hộ ở.",
+        "id": "comparison-20261221-03"
+      },
+      {
+        "type": "source",
+        "title": "Hướng Việt Properties: quy mô và tổ chức tầng Palm River",
+        "url": "https://huongvietproperties.com/khong-gian-xanh-rong-mo-tai-can-ho-ven-song-palm-river/",
+        "id": "comparison-20261221-04"
+      },
+      {
+        "type": "source",
+        "title": "Palm City: cơ cấu sản phẩm và diện tích căn hai phòng ngủ Palm River",
+        "url": "https://palm-city.com.vn/palm-river/",
+        "id": "comparison-20261221-05"
+      },
+      {
+        "type": "paragraph",
+        "body": "Trang TT Genesis nêu quỹ đất 1,9 ha, hai tòa tháp đôi cao 30 tầng và hai hầm, cùng 1.438 căn hộ. Bài liên doanh ngày 05/06/2026 của TT Capital từng mô tả khoảng 1.400 căn hộ và 12 nhà phố. Những phạm vi công bố này cần được đối soát theo hồ sơ cập nhật; không tự cộng thành một số tổng mới hoặc suy ra mức độ riêng tư của từng hành lang.",
+        "id": "comparison-20261221-06"
+      },
+      {
+        "type": "source",
+        "title": "TT Genesis: thông tin tổng quan dự án và đơn vị tham gia",
+        "url": "https://ttgenesis.vn/",
+        "id": "comparison-20261221-07"
+      },
+      {
+        "type": "source",
+        "title": "TT Capital: tin ngày 05/06/2026 về liên doanh và vị trí TT Genesis",
+        "url": "https://ttcapital.vn/tin-tuc/le-ky-ket-lien-doanh-du-an-tt-genesis/",
+        "id": "comparison-20261221-08"
+      },
+      {
+        "type": "paragraph",
+        "body": "Một bản giới thiệu TT Genesis lưu tại Realness.vn lại tách 1.363 căn hộ, chín penthouse và 42 duplex, nhưng chưa làm rõ các nhóm có bao hàm nhau hay không. Bài giữ riêng từng phạm vi nguồn và chưa dùng các bản giới thiệu khác thời điểm để lập cơ cấu sản phẩm đã đối soát. Số lượng theo căn cần được chốt bằng hồ sơ cập nhật.",
+        "id": "comparison-20261221-09"
+      },
+      {
+        "type": "source",
+        "title": "Realness.vn: tư liệu và kho ảnh TT Genesis",
+        "url": "https://realness.vn/du-an/ttgenesis2/",
+        "id": "comparison-20261221-10"
+      },
+      {
+        "type": "paragraph",
+        "body": "Savills đặt Palm River trong Palm City, đường Song Hành, Nam Rạch Chiếc, phường Bình Trưng. TT Capital mô tả TT Genesis ở mặt tiền đường 30 m trong khu dân cư Đào Sư Tích – Phước Kiển, khu Nhà Bè. Hai vị trí gắn với những nơi làm việc và trường học khác nhau. Cần kiểm tra hành trình từ cổng thực tế vào giờ đi làm; không dùng một mức tiền thuê chung cho hai khu vực chỉ vì cùng số phòng ngủ.",
+        "id": "comparison-20261221-11"
+      },
+      {
+        "type": "source",
+        "title": "Savills Việt Nam: vị trí và mật độ giới thiệu Palm River",
+        "url": "https://www.savills.com.vn/residential/ho-chi-minh-city-projects/palm-river.aspx",
+        "id": "comparison-20261221-12"
+      },
+      {
+        "type": "source",
+        "title": "TT Capital: tin ngày 05/06/2026 về liên doanh và vị trí TT Genesis",
+        "url": "https://ttcapital.vn/tin-tuc/le-ky-ket-lien-doanh-du-an-tt-genesis/",
+        "id": "comparison-20261221-13"
+      },
+      {
+        "type": "heading",
+        "title": "2. Cùng hai phòng ngủ nhưng khác phần diện tích sử dụng",
+        "id": "comparison-20261221-14"
+      },
+      {
+        "type": "image",
+        "src": "/du-an/ttgenesis2/wp-content/uploads/2026/09/CAN-HO-TRI-THUC-NHAT-BAN-TAI-NAM-SAI-GON.jpg",
+        "alt": "Phối cảnh tổng thể các khối tháp TT Genesis có nhận diện tên dự án",
+        "caption": "TT Genesis: phối cảnh tổng thể từ kho tư liệu dự án Realness.vn. Hình dùng để nhận diện kiến trúc, không xác nhận tiến độ thi công, tầm nhìn hoặc lịch nhận nhà theo căn.",
+        "url": "https://staging.realness.vn/du-an/ttgenesis2/wp-content/uploads/2026/09/CAN-HO-TRI-THUC-NHAT-BAN-TAI-NAM-SAI-GON.jpg",
+        "cleanUrl": "/du-an/ttgenesis2/wp-content/uploads/2026/09/CAN-HO-TRI-THUC-NHAT-BAN-TAI-NAM-SAI-GON.jpg",
+        "aspectRatio": "16:9",
+        "id": "comparison-20261221-15"
+      },
+      {
+        "type": "paragraph",
+        "body": "Palm City công bố ví dụ căn hai phòng ngủ Palm River 84,9 m² tim tường và 75,8 m² thông thủy. Trang mặt bằng TT Genesis ghi căn 2BR Basic B2-3.12 thuộc tầng 3 tháp Lucis: 69,00 m² tim tường và 63,42 m² lọt lòng; loại 2BR Corner B1-3.1 có cặp 71,92/66,77 m². Đây là ví dụ thiết kế, chưa xác nhận mã căn còn bán hoặc diện tích nghiệm thu.",
+        "id": "comparison-20261221-16"
+      },
+      {
+        "type": "source",
+        "title": "Palm City: cơ cấu sản phẩm và diện tích căn hai phòng ngủ Palm River",
+        "url": "https://palm-city.com.vn/palm-river/",
+        "id": "comparison-20261221-17"
+      },
+      {
+        "type": "source",
+        "title": "TT Genesis: các cặp diện tích tim tường/lọt lòng theo loại căn",
+        "url": "https://ttgenesis.vn/mat-bang-tang/",
+        "id": "comparison-20261221-18"
+      },
+      {
+        "type": "paragraph",
+        "body": "Lấy đúng hai ví dụ Palm River 75,8 m² và TT Genesis Basic 63,42 m², chênh lệch diện tích sử dụng là 12,38 m², tương đương khoảng 19,52% so với căn Basic. Tác giả tính tỷ lệ này để mô tả quy mô sử dụng, không xếp hạng hiệu quả thiết kế. Không lấy 84,9 m² tim tường đặt cạnh 63,42 m² lọt lòng để tính mức chênh.",
+        "id": "comparison-20261221-19"
+      },
+      {
+        "type": "paragraph",
+        "body": "Phần diện tích rộng hơn cần được kiểm tra xem nằm ở phòng ngủ, phòng khách, bếp, loggia hay lối lưu thông. Đặt giường, tủ, bàn ăn và góc làm việc lên bản vẽ giúp biết nó giải quyết nhu cầu nào. Cần xem thêm số phòng vệ sinh, cửa mở, chỗ máy giặt, thông gió và vị trí dàn nóng. Một căn rộng hơn chỉ hỗ trợ giá thuê cao hơn khi đúng nhóm khách sẵn sàng trả tiền cho công năng đó.",
+        "id": "comparison-20261221-20"
+      },
+      {
+        "type": "paragraph",
+        "body": "Về mật độ xây dựng, Savills giới thiệu Palm River khoảng 26%. Bài chưa đối soát chỉ tiêu tương đương của TT Genesis trên cùng cơ sở hồ sơ, ranh đất và phạm vi khối đế/khối tháp. Vì vậy không lấy số căn chia diện tích đất để thay mật độ xây dựng hoặc tính mức độ thoáng. Khoảng cách tháp, hướng cửa sổ và phạm vi phục vụ thang phải được xem theo căn chọn.",
+        "id": "comparison-20261221-21"
+      },
+      {
+        "type": "source",
+        "title": "Savills Việt Nam: vị trí và mật độ giới thiệu Palm River",
+        "url": "https://www.savills.com.vn/residential/ho-chi-minh-city-projects/palm-river.aspx",
+        "id": "comparison-20261221-22"
+      },
+      {
+        "type": "heading",
+        "title": "3. Phạm vi bàn giao và hồ sơ quyết định số tiền còn phải chi",
+        "id": "comparison-20261221-23"
+      },
+      {
+        "type": "paragraph",
+        "body": "Palm River có hình nội thất và giới thiệu giải pháp nhà thông minh, nhưng bài chưa có phụ lục hoàn thiện theo mã căn để xác nhận mọi đồ xuất hiện trong hình đều nằm trong giá. TT Genesis có phần thương hiệu nội thất bàn giao trên trang dự án; danh sách nhận diện chưa đủ cho biết mã thiết bị, số lượng và điều kiện thay thế. Cả hai cần bảng kê theo căn để so mức độ sẵn sàng khai thác.",
+        "id": "comparison-20261221-24"
+      },
+      {
+        "type": "source",
+        "title": "Palm City: cơ cấu sản phẩm và diện tích căn hai phòng ngủ Palm River",
+        "url": "https://palm-city.com.vn/palm-river/",
+        "id": "comparison-20261221-25"
+      },
+      {
+        "type": "source",
+        "title": "TT Genesis: thông tin tổng quan dự án và đơn vị tham gia",
+        "url": "https://ttgenesis.vn/",
+        "id": "comparison-20261221-26"
+      },
+      {
+        "type": "paragraph",
+        "body": "Đối với từng báo giá, tách vật liệu cố định, thiết bị bếp và vệ sinh, điều hòa, đèn, rèm, đồ rời cùng công lắp. Ghi rõ món đã có, món phải bổ sung, báo giá có vận chuyển hay chưa và thời gian thi công. Chỉ trừ giá trị một món khỏi ngân sách khi xác nhận món đó thực sự được giao và đáp ứng nhu cầu. Tên thương hiệu hoặc hình nhà mẫu không tự giảm khoản tiền cần chuẩn bị.",
+        "id": "comparison-20261221-27"
+      },
+      {
+        "type": "paragraph",
+        "body": "Trang tiến độ TT Genesis được đọc ngày 21/12 hiển thị chưa có cập nhật tiến độ nào trong phần văn bản. Điều này chỉ phản ánh trang công khai đang đọc, không chứng minh công trường ngừng thi công. Bài chưa có thông báo giao nhà theo căn để chốt ngày có khách. Khi đọc tin liên doanh TT Capital, mốc bàn giao cuối 2027 ở đoạn nói về TT Avio không được chuyển sang TT Genesis.",
+        "id": "comparison-20261221-28"
+      },
+      {
+        "type": "source",
+        "title": "TT Genesis: trang tiến độ thi công công khai",
+        "url": "https://ttgenesis.vn/tien-do/",
+        "id": "comparison-20261221-29"
+      },
+      {
+        "type": "source",
+        "title": "TT Capital: tin ngày 05/06/2026 về liên doanh và vị trí TT Genesis",
+        "url": "https://ttcapital.vn/tin-tuc/le-ky-ket-lien-doanh-du-an-tt-genesis/",
+        "id": "comparison-20261221-30"
+      },
+      {
+        "type": "paragraph",
+        "body": "Bản giới thiệu TT Genesis lưu tại Realness.vn nêu bàn giao dự kiến quý IV/2029 và quảng bá sẵn sàng ở hoặc cho thuê khi nhận nhà. Đây là thông tin giới thiệu, chưa thay nghĩa vụ giao nhận và danh mục hoàn thiện trong hợp đồng. Không dùng mốc này như ngày đã được bài xác nhận cho mọi căn hoặc mặc định ngân sách bổ sung bằng không.",
+        "id": "comparison-20261221-31"
+      },
+      {
+        "type": "source",
+        "title": "Realness.vn: tư liệu và kho ảnh TT Genesis",
+        "url": "https://realness.vn/du-an/ttgenesis2/",
+        "id": "comparison-20261221-32"
+      },
+      {
+        "type": "paragraph",
+        "body": "Với Palm River, bài cũng chưa đối soát hợp đồng và thông báo giao nhà của căn được chọn. Hai phương án cần lịch thanh toán, lịch hoàn thiện sau nhận nhà và dự kiến tìm khách riêng. Một năm vận hành ổn định có thể có tỷ suất nhất định, nhưng không được xem là thu nhập có ngay trong giai đoạn chuẩn bị hoặc chờ bàn giao.",
+        "id": "comparison-20261221-33"
+      },
+      {
+        "type": "paragraph",
+        "body": "Về pháp lý, bài chưa kiểm tra đủ bộ giấy tờ theo căn ở hai dự án. Cần đối chiếu pháp nhân bán, loại sản phẩm, giấy tờ đất, chấp thuận và điều kiện giao dịch liên quan, tình trạng bảo đảm, cùng nghĩa vụ bàn giao và cấp giấy chứng nhận. Vai trò phát triển hoặc liên doanh không tự xác nhận quyền ký bán và phạm vi trách nhiệm của một pháp nhân trong hợp đồng. Căn hộ ở, officetel và thương mại cần được đọc theo đúng công năng.",
+        "id": "comparison-20261221-34"
+      },
+      {
+        "type": "table",
+        "title": "Bảy tiêu chí để đưa hai căn lên cùng một bảng so sánh",
+        "rows": [
+          [
+            "Tiêu chí",
+            "Palm River",
+            "TT Genesis"
+          ],
+          [
+            "Quy mô công bố",
+            "1,9 ha; bốn tháp 36 tầng; tách căn hộ, officetel và shophouse",
+            "1,9 ha; hai tòa tháp đôi 30 tầng; trang dự án nêu 1.438 căn hộ"
+          ],
+          [
+            "Mật độ xây dựng",
+            "Khoảng 26% theo Savills; cần kiểm tra phạm vi áp dụng",
+            "Chưa đối soát chỉ tiêu cùng cơ sở"
+          ],
+          [
+            "Vị trí",
+            "Song Hành, Nam Rạch Chiếc, Bình Trưng",
+            "KDC Đào Sư Tích – Phước Kiển, khu Nhà Bè"
+          ],
+          [
+            "Mặt bằng 2PN minh họa",
+            "84,9 m² tim tường / 75,8 m² thông thủy",
+            "Basic: 69,00 m² tim tường / 63,42 m² lọt lòng"
+          ],
+          [
+            "Tiêu chuẩn bàn giao",
+            "Cần danh mục theo mã căn, tách đồ trưng bày",
+            "Cần mã thiết bị, số lượng và phạm vi cam kết"
+          ],
+          [
+            "Pháp lý",
+            "Chưa kiểm tra đủ bộ hồ sơ theo loại sản phẩm và căn",
+            "Chưa kiểm tra đủ bộ hồ sơ theo căn và pháp nhân bán"
+          ],
+          [
+            "Hiệu suất đầu tư/thuê",
+            "Tính tổng vốn và tiền thuê thực nhận của mẫu tương đồng",
+            "Cùng phương pháp; chưa đủ bằng chứng để xếp hạng lợi suất"
+          ]
+        ],
+        "id": "comparison-20261221-35"
+      },
+      {
+        "type": "heading",
+        "title": "4. Ví dụ: giá căn thấp hơn nhưng tổng vốn cho thuê cao hơn",
+        "id": "comparison-20261221-36"
+      },
+      {
+        "type": "paragraph",
+        "body": "Hai phương án A/B dưới đây do tác giả đặt ra độc lập, không gắn A với Palm River hay B với TT Genesis. Tiền giá căn, phần đồ còn thiếu, chi phí và tiền thuê đều giả định; không phải báo giá hoặc dự báo hai dự án. Mô hình chỉ xét vốn ban đầu và một năm vận hành ổn định, chưa dùng vốn vay, chưa tính thuế cho thuê, thời gian chờ, chi phí vốn hoặc giá bán lại.",
+        "id": "comparison-20261221-37"
+      },
+      {
+        "type": "paragraph",
+        "body": "Giá căn giả định đã gồm phần thuế trong báo giá. Phần chi ngoài giá được ghi riêng một lần, gồm ngân sách đồ còn thiếu và các khoản giao dịch, chuẩn bị do người mua dự tính. Mô hình không xác định một mức thuế, phí pháp định; mọi khoản đã nằm trong giá hoặc đã được thanh toán phải loại khỏi cột ngoài giá để tránh cộng trùng.",
+        "id": "comparison-20261221-38"
+      },
+      {
+        "type": "table",
+        "title": "Cùng là phương án căn 2PN giả định; đơn vị triệu đồng",
+        "rows": [
+          [
+            "Chỉ tiêu vốn ban đầu",
+            "A",
+            "B"
+          ],
+          [
+            "Tiền giá căn theo báo giá giả định",
+            "4.000",
+            "4.200"
+          ],
+          [
+            "Đồ và công hoàn thiện còn thiếu",
+            "350",
+            "100"
+          ],
+          [
+            "Khoản giao dịch và chuẩn bị khác ngoài giá",
+            "100",
+            "100"
+          ],
+          [
+            "Tổng vốn đưa căn vào khai thác",
+            "4.450",
+            "4.400"
+          ]
+        ],
+        "id": "comparison-20261221-39"
+      },
+      {
+        "type": "paragraph",
+        "body": "A có tiền giá căn thấp hơn B 200 triệu đồng nhưng cần thêm 250 triệu cho phần hoàn thiện còn thiếu. Sau khi cộng khoản ngoài giá còn lại bằng nhau, tổng vốn A cao hơn B 50 triệu đồng. Bảng không nói gói bàn giao của dự án nào đầy đủ hơn; nó chỉ cho thấy cần kiểm tra báo giá theo cùng mức sẵn sàng sử dụng trước khi gọi một căn là rẻ hơn.",
+        "id": "comparison-20261221-40"
+      },
+      {
+        "type": "paragraph",
+        "body": "Nếu gói nội thất được báo trị giá 250 triệu đồng, không mặc nhiên trừ tiếp 250 triệu khỏi giá căn rồi đồng thời giảm ngân sách mua đồ. Cần biết giá đã bao gồm món nào, khoản ưu đãi có thể quy đổi thành tiền hay không và điều kiện nhận. Trong mô hình, phần đồ còn thiếu đã phản ánh phạm vi có sẵn; trừ thêm lần nữa cùng một giá trị sẽ làm tổng vốn thấp giả tạo.",
+        "id": "comparison-20261221-41"
+      },
+      {
+        "type": "table",
+        "title": "Một năm vận hành ổn định; triệu đồng trừ tỷ suất",
+        "rows": [
+          [
+            "Chỉ tiêu",
+            "A",
+            "B"
+          ],
+          [
+            "Tiền thuê mỗi tháng thu đủ",
+            "18",
+            "18"
+          ],
+          [
+            "Số tháng thu đủ tiền trong năm",
+            "10",
+            "10"
+          ],
+          [
+            "Tiền thuê thực thu",
+            "180",
+            "180"
+          ],
+          [
+            "Chi phí và dự phòng chủ nhà chịu",
+            "30",
+            "30"
+          ],
+          [
+            "Thu nhập theo mô hình",
+            "150",
+            "150"
+          ],
+          [
+            "Tổng vốn ban đầu",
+            "4.450",
+            "4.400"
+          ],
+          [
+            "Thu nhập / tổng vốn",
+            "Khoảng 3,37%",
+            "Khoảng 3,41%"
+          ]
+        ],
+        "id": "comparison-20261221-42"
+      },
+      {
+        "type": "paragraph",
+        "body": "Chi phí năm giả định gồm các khoản vận hành chủ nhà chịu, sửa nhỏ, môi giới phân bổ và dự phòng thay đồ về sau; không cộng lại bộ đồ mua ban đầu. Thu nhập 150 triệu đồng là phần sau chi phí mô hình, chưa phải lợi nhuận sau thuế hoặc tiền sau trả nợ. Hai tháng không thu tiền đã nằm trong số tháng thu tiền, không trừ thêm một khoản mất thuê cho cùng thời gian đó.",
+        "id": "comparison-20261221-43"
+      },
+      {
+        "type": "heading",
+        "title": "5. Giá trị của món đồ bàn giao phải gắn với nhu cầu thuê",
+        "id": "comparison-20261221-44"
+      },
+      {
+        "type": "paragraph",
+        "body": "Nếu chi hoàn thiện A tăng thêm 100 triệu đồng, tổng vốn lên 4.550 triệu; giữ thu nhập 150 triệu thì tỷ suất còn khoảng 3,30%. Nếu A nhận một mức giá thuê cao hơn 0,5 triệu mỗi tháng trong mười tháng thu đủ, thu nhập tăng năm triệu và tỷ suất trên 4.450 triệu vốn thành khoảng 3,48%. Đây là hai kịch bản tách riêng: không vừa tăng vốn vừa tăng tiền thuê trừ khi người đọc chủ động kết hợp cả hai giả định.",
+        "id": "comparison-20261221-45"
+      },
+      {
+        "type": "paragraph",
+        "body": "Với B giữ thu nhập 150 triệu trên 4.400 triệu vốn, để A đạt cùng tỷ suất trên 4.450 triệu vốn, A cần khoảng 151,70 triệu thu nhập năm. Giữ chi phí 30 triệu và mười tháng thu tiền, mức thuê cần khoảng 18,17 triệu đồng/tháng. Đây là ngưỡng tính từ giả định, không chứng minh thị trường chấp nhận khoản cộng tiền thuê cho bất kỳ căn nào của hai dự án.",
+        "id": "comparison-20261221-46"
+      },
+      {
+        "type": "paragraph",
+        "body": "Phép tính nhạy với số tháng thu tiền và chủ thể trả phí. Nếu cả A và B chỉ thu đủ chín tháng, tiền thuê còn 162 triệu, thu nhập theo mô hình 132 triệu và tỷ suất lần lượt khoảng 2,97% và 3,00%. Nếu đưa thuế, lãi vay hoặc chi phí trong thời gian chờ vào, kết quả sẽ khác. Không lấy các tỷ suất này làm tỷ suất thị trường Palm River hoặc TT Genesis.",
+        "id": "comparison-20261221-47"
+      },
+      {
+        "type": "paragraph",
+        "body": "Một món hoàn thiện đắt tiền có thể tăng tính tiện dụng nhưng cũng tăng chi phí bảo trì và thay thế. Cần kiểm tra liệu nhóm khách mục tiêu quan tâm công năng, độ bền và thời gian sửa hay một thương hiệu cụ thể. Khi chưa có hợp đồng thuê tương đồng, không biến ngân sách nội thất tăng thêm thành tiền thuê tăng thêm theo một tỷ lệ tự đặt.",
+        "id": "comparison-20261221-48"
+      },
+      {
+        "type": "heading",
+        "title": "6. Từ so dự án đến quyết định theo mã căn",
+        "id": "comparison-20261221-49"
+      },
+      {
+        "type": "paragraph",
+        "body": "Với Palm River, kiểm tra phần diện tích rộng hơn phục vụ nhu cầu gia đình nào, căn ở tháp nào, phạm vi chung sảnh và danh mục bàn giao có khớp hình giới thiệu không. Với TT Genesis, đối chiếu Basic, Corner hoặc Plus theo mã căn, lõi thang và phần diện tích lọt lòng. Không dùng ví dụ nhỏ nhất hoặc đẹp nhất của một bên làm đại diện cho toàn bộ dự án.",
+        "id": "comparison-20261221-50"
+      },
+      {
+        "type": "paragraph",
+        "body": "Một bảng vốn hữu ích cần có báo giá mua theo căn, phụ lục thiết bị, báo giá hoàn thiện còn thiếu, các khoản ngoài giá và thời điểm phải trả. Bảng thuê cần chứng cứ tiền thực nhận của căn gần tương đương về khu vực, diện tích, nội thất và thời điểm, cùng thời hạn thuê, miễn tiền và trách nhiệm sửa chữa. Giá rao và tiền cọc hoàn lại chưa thể được ghi như doanh thu thuê đã nhận.",
+        "id": "comparison-20261221-51"
+      },
+      {
+        "type": "paragraph",
+        "body": "Nếu hai phương án có thời điểm nhận nhà khác nhau, cần thêm lịch dòng tiền từ khi bỏ vốn đến khi có khách, thay vì chỉ dùng tỷ suất năm ổn định. Bài chưa có đủ dữ liệu để tính hiệu quả toàn kỳ hoặc xếp hạng Palm River và TT Genesis về giá trị đầu tư. Kết luận ở phạm vi sử dụng là rõ ràng: cùng tên hai phòng ngủ vẫn phải so đúng diện tích, đúng đồ được giao và đúng tổng tiền cần chi.",
+        "id": "comparison-20261221-52"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Có thể so 84,9 m² Palm River với 63,42 m² TT Genesis không?",
+        "answer": "Không nên đặt hai số đó cạnh nhau như cùng một cơ sở đo. Ví dụ Palm River nêu 84,9 m² tim tường và 75,8 m² thông thủy; TT Genesis Basic nêu 63,42 m² lọt lòng. Cần chọn đúng căn và cơ sở diện tích."
+      },
+      {
+        "question": "Các mức giá 4.000 và 4.200 triệu có phải giá hai dự án không?",
+        "answer": "Không. Đó là hai báo giá A/B giả định độc lập để minh họa tổng vốn. Chúng không đại diện báo giá, định giá hoặc dự báo Palm River và TT Genesis."
+      },
+      {
+        "question": "Vì sao căn có giá thấp hơn vẫn cần tổng vốn cao hơn?",
+        "answer": "Phần hoàn thiện và khoản ngoài giá có thể lớn hơn phần chênh giá căn. Trong ví dụ, A rẻ hơn 200 triệu ở giá căn nhưng chi bổ sung nhiều hơn 250 triệu, nên tổng vốn cao hơn 50 triệu."
+      },
+      {
+        "question": "Có thể dùng mốc cuối 2027 trong bài liên doanh làm ngày bàn giao TT Genesis không?",
+        "answer": "Không. Đoạn được dẫn ở bài TT Capital đang nói về TT Avio. Lịch giao nhà TT Genesis cần lấy theo thông báo và hợp đồng đúng dự án, đúng căn."
+      }
+    ]
+  },
+  {
+    "id": "staging-finance-20261221-dien-tich-quyet-toan",
+    "slug": "dien-tich-tim-tuong-thong-thuy-gia-quyet-toan-happy-one-elite-20261221",
+    "legacySlugs": [],
+    "title": "70,01 m² tim tường: quy đổi đơn giá và tiền quyết toán căn 2PN Happy One Elite",
+    "summary": "Hai mặt bằng Basic và Corner đều ghi 70,01 m² tim tường. Con số này chưa cho biết diện tích thông thủy. Bảng tính giả định cho thấy nhầm mẫu số có thể làm sai ngân sách, còn diện tích quyết toán cần đi cùng đơn giá, tiền đã nộp và khoản vay còn được giải ngân.",
+    "topic": "finance",
+    "contentType": "analysis",
+    "status": "staging",
+    "workflow_status": "staging",
+    "originalUrl": "https://staging.realness.vn/phan-tich/dien-tich-tim-tuong-thong-thuy-gia-quyet-toan-happy-one-elite-20261221/",
+    "sourceName": "Hoàng Bách",
+    "authorName": "Hoàng Bách",
+    "authorId": "hoang-bach",
+    "readingTime": "8 phút",
+    "sourceRefs": [
+      "https://realness.vn/du-an/happy-one-elite/",
+      "https://congbaocdn.chinhphu.vn/180507251028987904/2026/4/10/469209-1775794482_v1_1775811756_signed.pdf",
+      "https://xaydungchinhsach.chinhphu.vn/huong-dan-xac-dinh-dien-tich-can-ho-phan-dien-tich-khac-trong-nha-chung-cu-119240822153757449.htm"
+    ],
+    "publishedAt": "21/12/2026",
+    "modifiedAt": "21/12/2026",
+    "relatedEntityIds": [
+      "happy-one-elite",
+      "green-skyline"
+    ],
+    "parentProjectSlug": "happy-one-elite",
+    "parentProjectName": "Happy One Elite",
+    "disclosure": "Diện tích thông thủy, đơn giá, điều kiện điều chỉnh và nguồn vay trong bảng là giả định; không phải báo giá hoặc kết quả đo căn hộ của dự án.",
+    "canonical": true,
+    "heroImage": "/assets/happy-one-elite/Layout-can-2PN-basic-happy-one-elite.jpg",
+    "heroImageUrl": "https://staging.realness.vn/assets/happy-one-elite/Layout-can-2PN-basic-happy-one-elite.jpg",
+    "secondaryImageUrl": "https://staging.realness.vn/assets/happy-one-elite/Layout-can-2PN-corner-happy-one-elite.jpg",
+    "images": [
+      {
+        "src": "/assets/happy-one-elite/Layout-can-2PN-basic-happy-one-elite.jpg",
+        "alt": "Mặt bằng Basic 2PN 2WC Happy One Elite ghi diện tích tim tường 70,01 m²",
+        "caption": "Ảnh Basic trong kho hồ sơ Happy One Elite ghi 70,01 m² tim tường. Ảnh này không xác nhận diện tích thông thủy hoặc đơn giá của mã căn; không lấy 70,01 m² làm diện tích sử dụng mà chưa đối chiếu hồ sơ.",
+        "url": "https://staging.realness.vn/assets/happy-one-elite/Layout-can-2PN-basic-happy-one-elite.jpg",
+        "aspectRatio": "16:9",
+        "cleanUrl": "/assets/happy-one-elite/Layout-can-2PN-basic-happy-one-elite.jpg"
+      },
+      {
+        "src": "/assets/happy-one-elite/Layout-can-2PN-corner-happy-one-elite.jpg",
+        "alt": "Mặt bằng Corner 2PN 2WC Happy One Elite cũng ghi diện tích tim tường 70,01 m²",
+        "caption": "Ảnh Corner cũng ghi 70,01 m² tim tường nhưng có bố trí khác Basic. Cùng một số đo trên ảnh không đủ kết luận diện tích thông thủy, tổng giá hoặc điều kiện quyết toán của hai mã căn giống nhau.",
+        "url": "https://staging.realness.vn/assets/happy-one-elite/Layout-can-2PN-corner-happy-one-elite.jpg",
+        "aspectRatio": "16:9",
+        "cleanUrl": "/assets/happy-one-elite/Layout-can-2PN-corner-happy-one-elite.jpg"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "heading",
+        "id": "finance-20261221-01",
+        "title": "1. Đọc đúng nhãn diện tích trước khi đọc đơn giá"
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261221-02",
+        "body": "Hai mặt bằng 2 phòng ngủ, 2WC Basic và Corner Happy One Elite trong hồ sơ Realness.vn cùng ghi 70,01 m² tim tường. Đây là thông tin nhìn thấy trên ảnh đã kiểm tra. Bài chưa có diện tích thông thủy đã xác nhận của một mã căn cụ thể; mọi con số 62, 63, 64, 65 hoặc 66 m² thông thủy dưới đây đều là đầu vào tự đặt để minh họa, không phải kết quả đo hay dự báo diện tích bàn giao của dự án."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261221-03",
+        "body": "Khi một đơn giá dùng diện tích tim tường còn đơn giá khác dùng diện tích thông thủy, so sánh trực tiếp hai con số có thể đảo ngược kết luận về tổng tiền. Người mua cần xác định tổng tiền đang được so trên cùng phạm vi thuế, phí, chiết khấu và cùng thời điểm thanh toán trước khi chia cho diện tích."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261221-04",
+        "body": "Điều 143 Luật Nhà ở trong Văn bản hợp nhất 79/VBHN-VPQH quy định diện tích sử dụng căn hộ theo kích thước thông thủy. Phạm vi gồm tường ngăn phòng bên trong, ban công, lô gia; loại trừ tường bao, tường phân chia căn hộ, sàn có cột và hộp kỹ thuật cùng tường bao hộp kỹ thuật. Vì thế không thay nhãn tim tường trên ảnh bằng nhãn diện tích sử dụng khi lập bảng giá."
+      },
+      {
+        "type": "heading",
+        "id": "finance-20261221-05",
+        "title": "2. Đơn giá 60 chưa chắc tạo ra tổng tiền thấp hơn 65"
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261221-06",
+        "body": "Đặt hai tình huống A và B hoàn toàn giả định. A được giới thiệu 60 triệu đồng/m² tim tường với diện tích 70,01 m². B dùng 65 triệu đồng/m² thông thủy với diện tích 64 m². Để chỉ đo ảnh hưởng của mẫu số, giả định hai tổng tiền có cùng phạm vi giá và cùng điều kiện thanh toán; tạm chưa cộng VAT, kinh phí bảo trì, nội thất hoặc khoản phí ngoài phép tính. Đây không phải báo giá của Basic, Corner hay bất kỳ mã căn nào."
+      },
+      {
+        "type": "table",
+        "id": "finance-20261221-07",
+        "caption": "So sánh hai tình huống tự đặt — triệu đồng",
+        "headers": [
+          "Chỉ tiêu",
+          "A: mẫu số tim tường",
+          "B: mẫu số thông thủy"
+        ],
+        "rows": [
+          [
+            "Diện tích dùng để nhân giá, m²",
+            "70,01",
+            "64,00"
+          ],
+          [
+            "Đơn giá trên mẫu số tương ứng",
+            "60,00",
+            "65,00"
+          ],
+          [
+            "Tổng tiền trong phạm vi mô hình",
+            "4.200,60",
+            "4.160,00"
+          ],
+          [
+            "Tổng tiền A cao hơn B",
+            "40,60",
+            "—"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261221-08",
+        "body": "Phép tính A là 60 × 70,01 = 4.200,60 triệu đồng; B là 65 × 64 = 4.160 triệu đồng. Mặc dù 60 nhỏ hơn 65, tổng A vẫn cao hơn B 40,60 triệu. Kết quả này chỉ đúng với các đầu vào đã đặt, không chứng minh hai căn thật có giá trị sử dụng hoặc chất lượng tương đương."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261221-09",
+        "body": "Nếu nhầm lấy đơn giá của A nhân với 64 m² thông thủy, bảng ngân sách chỉ ghi 3.840 triệu đồng, thiếu 360,60 triệu so với tổng A. Đây là sai số do ghép đơn giá và diện tích khác cơ sở. Nó không phải một khoản phí mới phát sinh và cũng không phải kết luận bên bán tính thừa tiền."
+      },
+      {
+        "type": "heading",
+        "id": "finance-20261221-10",
+        "title": "3. Quy đổi về một mẫu số mà không đổi tổng giá"
+      },
+      {
+        "type": "table",
+        "id": "finance-20261221-11",
+        "caption": "Giữ nguyên tổng A 4.200,60 triệu; thay mẫu số thông thủy giả định",
+        "headers": [
+          "Thông thủy giả định, m²",
+          "Đơn giá quy đổi, triệu đồng/m²",
+          "Cao hơn con số 60"
+        ],
+        "rows": [
+          [
+            "62,00",
+            "67,75",
+            "12,92%"
+          ],
+          [
+            "64,00",
+            "65,63",
+            "9,39%"
+          ],
+          [
+            "66,00",
+            "63,65",
+            "6,08%"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261221-12",
+        "body": "Công thức quy đổi là tổng tiền chia diện tích cùng loại. Với 64 m² thông thủy, A tương đương 4.200,60 / 64 = 65,634375 triệu đồng/m² thông thủy. So với con số 60, mức quy đổi cao hơn 9,390625% vì mẫu số nhỏ hơn; tổng tiền căn hộ vẫn là 4.200,60 triệu đồng. Không diễn giải tỷ lệ này thành mức tăng giá tài sản."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261221-13",
+        "body": "Ba dòng 62, 64 và 66 m² là kiểm tra độ nhạy, không phải khoảng diện tích sử dụng dự kiến của sản phẩm. Không có một hệ số chuyển đổi chung được xác nhận từ hai ảnh. Với Basic và Corner, cần bản vẽ và bảng diện tích áp dụng cho từng mã căn; không suy ra thông thủy bằng cách trừ một tỷ lệ ước lượng khỏi 70,01 m²."
+      },
+      {
+        "type": "image",
+        "id": "finance-20261221-14",
+        "src": "/assets/happy-one-elite/Layout-can-2PN-corner-happy-one-elite.jpg",
+        "alt": "Mặt bằng Corner 2PN 2WC Happy One Elite cũng ghi diện tích tim tường 70,01 m²",
+        "caption": "Ảnh Corner cũng ghi 70,01 m² tim tường nhưng có bố trí khác Basic. Cùng một số đo trên ảnh không đủ kết luận diện tích thông thủy, tổng giá hoặc điều kiện quyết toán của hai mã căn giống nhau.",
+        "url": "https://staging.realness.vn/assets/happy-one-elite/Layout-can-2PN-corner-happy-one-elite.jpg"
+      },
+      {
+        "type": "heading",
+        "id": "finance-20261221-15",
+        "title": "4. Chênh lệch 1 m² ảnh hưởng thế nào tới tiền còn nộp?"
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261221-16",
+        "body": "Đặt một bài toán quyết toán riêng, không tiếp tục dùng tình huống A. Giả định hợp đồng ghi 64 m² thông thủy với đơn giá 65 triệu đồng/m² trên cùng phạm vi giá, tổng tiền ký là 4.160 triệu. Người mua đã nộp cố định 90% giá ký, tức 3.744 triệu đồng. Giả định điều khoản cho phép điều chỉnh toàn bộ chênh lệch diện tích theo đơn giá đó, không có ngưỡng dung sai trong mô hình."
+      },
+      {
+        "type": "table",
+        "id": "finance-20261221-17",
+        "caption": "Quyết toán giả định — triệu đồng, diện tích tính bằng m²",
+        "headers": [
+          "Diện tích thực tế giả định",
+          "Tổng tiền sau điều chỉnh",
+          "Đã nộp cố định",
+          "Còn phải nộp"
+        ],
+        "rows": [
+          [
+            "63,00",
+            "4.095,00",
+            "3.744,00",
+            "351,00"
+          ],
+          [
+            "64,00",
+            "4.160,00",
+            "3.744,00",
+            "416,00"
+          ],
+          [
+            "65,00",
+            "4.225,00",
+            "3.744,00",
+            "481,00"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261221-18",
+        "body": "Ở dòng 65 m², tổng tiền tăng 65 triệu đồng; khoản còn phải nộp tăng từ 416 lên 481 triệu. Không lấy 10% của tổng mới để tính khoản còn lại, bởi số tiền đã nộp thực tế vẫn là 3.744 triệu. Tính lại như thể đã nộp 90% của giá mới sẽ bỏ sót phần chênh chưa thanh toán."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261221-19",
+        "body": "Tương tự, nếu 63 m² được quyết toán theo giả định, tổng tiền giảm 65 triệu và khoản còn nộp giảm còn 351 triệu. Bảng không mặc định diện tích giảm sẽ làm phát sinh hoàn tiền ngay, vì kết quả còn phụ thuộc tiền đã nộp, các khoản phải đối trừ và điều khoản của giao dịch. Khi dùng hồ sơ thật, phải thay số tiền 3.744 bằng số đã thanh toán được xác nhận."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261221-20",
+        "body": "Điều kiện điều chỉnh giá khi diện tích thay đổi là một đầu vào cần đọc trong hợp đồng, không được suy ra từ mặt bằng quảng bá. Bài không áp một mức dung sai phổ quát hoặc kết luận mọi chênh lệch 1 m² đều phải quyết toán đúng theo bảng. Cần đối chiếu phương pháp đo, diện tích dùng tính tiền, đơn giá, ngưỡng điều chỉnh nếu có và cách xử lý tranh chấp trong hồ sơ cụ thể."
+      },
+      {
+        "type": "heading",
+        "id": "finance-20261221-21",
+        "title": "5. Vốn tự có phụ thuộc khoản giải ngân còn lại"
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261221-22",
+        "body": "Tiếp tục riêng bài toán quyết toán: giả định ngân hàng đã xác nhận còn giải ngân 200 triệu đồng tại thời điểm thanh toán cho cả ba trường hợp. Đây là số tiền cố định của mô hình, không phải tỷ lệ cho vay, không phải hạn mức giới thiệu và không tự tăng theo diện tích đo lại."
+      },
+      {
+        "type": "table",
+        "id": "finance-20261221-23",
+        "caption": "Nguồn tiền để nộp phần còn lại — triệu đồng",
+        "headers": [
+          "Diện tích thực tế giả định, m²",
+          "Còn phải nộp",
+          "Giải ngân còn lại giả định",
+          "Vốn tự có cần bố trí"
+        ],
+        "rows": [
+          [
+            "63,00",
+            "351,00",
+            "200,00",
+            "151,00"
+          ],
+          [
+            "64,00",
+            "416,00",
+            "200,00",
+            "216,00"
+          ],
+          [
+            "65,00",
+            "481,00",
+            "200,00",
+            "281,00"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261221-24",
+        "body": "Công thức là vốn tự có cần bố trí = tổng tiền quyết toán − tiền đã nộp − khoản ngân hàng còn giải ngân cho đợt đó. Khi khoản giải ngân không đổi, phần tăng 65 triệu đồng ở trường hợp 65 m² đi toàn bộ vào vốn tự có. Nếu ngân hàng chưa xác nhận số tiền hoặc ngày giải ngân, không coi khoản dự kiến là tiền đã sẵn có để nộp."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261221-25",
+        "body": "Các con số 151, 216 và 281 triệu đồng chỉ là phần tiền nhà trong cơ sở giá đang xét. VAT, bảo trì, phí, nội thất hoặc nghĩa vụ ngoài bảng cần được bổ sung theo hồ sơ, tránh cộng trùng khoản đã nằm trong tổng giá. Phép tính không khẳng định đây là toàn bộ tiền cần cho ngày nhận nhà."
+      },
+      {
+        "type": "heading",
+        "id": "finance-20261221-26",
+        "title": "6. Ghép hồ sơ diện tích với hồ sơ thanh toán"
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261221-27",
+        "body": "Hướng dẫn của Báo điện tử Chính phủ ngày 22/08/2024 nêu việc ghi diện tích sử dụng thực tế bàn giao và diện tích trong hợp đồng vào biên bản bàn giao hoặc phụ lục. Khi lập ngân sách, nên đối chiếu hai con số đó cùng bản vẽ, đơn giá và các chứng từ đã nộp; không dùng ảnh minh họa thay cho xác nhận diện tích của mã căn."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261221-28",
+        "body": "Một bảng đối chiếu có thể bắt đầu bằng ba dòng: nhãn diện tích trên tài liệu bán hàng, diện tích và cơ sở tính tiền trong hợp đồng, diện tích được các bên ghi nhận khi bàn giao. Sau đó nối sang tổng tiền, các điều chỉnh được chấp nhận, số đã thanh toán và số ngân hàng còn giải ngân. Cách này giúp phát hiện đúng vị trí sai lệch: mẫu số, đơn giá, khoản đã trả hay nguồn vốn đến hạn."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261221-29",
+        "body": "Với hai sản phẩm 2PN đang minh họa, kết luận có thể xác nhận từ ảnh chỉ là cùng ghi 70,01 m² tim tường. Muốn so mức chi trả thực tế, cần bộ hồ sơ từng mã căn và cùng phạm vi giá. Một đơn giá thấp hơn trên ảnh không thay thế phép tính tổng tiền và lịch vốn tự có."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "70,01 m² trên hai ảnh có phải diện tích thông thủy không?",
+        "answer": "Không. Hai ảnh được kiểm tra ghi rõ diện tích tim tường. Bài chưa xác minh diện tích thông thủy của một mã căn; các diện tích thông thủy trong bảng đều là giả định."
+      },
+      {
+        "question": "Vì sao 60 triệu đồng/m² có thể tạo ra tổng tiền cao hơn 65 triệu đồng/m²?",
+        "answer": "Hai đơn giá có thể dùng mẫu số khác nhau. Trong ví dụ, 60 nhân 70,01 bằng 4.200,60 triệu đồng, còn 65 nhân 64 bằng 4.160 triệu đồng, trên cùng phạm vi giá giả định."
+      },
+      {
+        "question": "Diện tích tăng 1 m² có luôn phải trả thêm 65 triệu đồng không?",
+        "answer": "Không thể kết luận chung. Bảng tự đặt điều kiện điều chỉnh toàn bộ chênh lệch theo đơn giá 65 triệu đồng/m²; giao dịch thật cần đối chiếu điều khoản và số đo được xác nhận."
+      }
+    ]
+  },
+  {
+    "id": "staging-macro-20261221-palm-anphu-regional-fdi",
+    "slug": "palm-river-an-phu-von-ngoai-thu-thiem-cung-cau-nha-o-20261221",
+    "legacySlugs": [],
+    "title": "Palm River: tiến độ An Phú và hai tác động của vốn ngoại Thủ Thiêm",
+    "summary": "An Phú được đưa vào khai thác theo từng hạng mục, còn hợp tác Lotte–Phát Đạt tại Thủ Thiêm phát triển cả văn phòng và nhà ở. Với Palm River, vốn ngoại trong vùng có thể mở rộng hoạt động kinh tế, đồng thời bổ sung nguồn cung cạnh tranh; tác động cần được xét cùng hành trình đi lại thực tế.",
+    "topic": "macro",
+    "contentType": "analysis",
+    "status": "staging",
+    "workflow_status": "staging",
+    "originalUrl": "https://staging.realness.vn/phan-tich/palm-river-an-phu-von-ngoai-thu-thiem-cung-cau-nha-o-20261221/",
+    "sourceName": "Lan Khuê",
+    "authorName": "Lan Khuê",
+    "authorId": "lan-khue",
+    "readingTime": "8 phút đọc",
+    "sourceRefs": [
+      "https://baoxaydung.vn/tphcm-tang-toc-hoan-thien-hai-nut-giao-lon-o-cua-ngo-phia-dong-192261212075625795.htm",
+      "https://www.phatdat.com.vn/en/news/lotte-and-phat-dat-commence-construction-of-lotte-eco-smart-city-thu-thiem",
+      "https://www.keppel.com/media/keppel-unlocks-s1414-million-from-divestment-of-palm-city-in-vietnam/",
+      "https://realness.vn/du-an/palm-river/"
+    ],
+    "publishedAt": "21/12/2026",
+    "modifiedAt": "21/12/2026",
+    "relatedEntityIds": [
+      "palm-river"
+    ],
+    "parentProjectSlug": "palm-river",
+    "parentProjectName": "Palm River",
+    "disclosure": "",
+    "canonical": true,
+    "heroImage": "/assets/palm-river/document/palm-river-location-map.jpg",
+    "heroImageUrl": "https://staging.realness.vn/assets/palm-river/document/palm-river-location-map.jpg",
+    "secondaryImageUrl": "https://staging.realness.vn/assets/palm-river/uploads/2026/08/photo-show-1.jpg.webp",
+    "images": [
+      {
+        "src": "/assets/palm-river/document/palm-river-location-map.jpg",
+        "alt": "Sơ đồ vị trí Palm City – Nam Rạch Chiếc và các trục kết nối khu Đông TP.HCM",
+        "caption": "Sơ đồ vị trí Palm City – Nam Rạch Chiếc từ kho tư liệu dự án trên Realness.vn, dùng để nhận diện bối cảnh kết nối của Palm River. Hình có các tuyến đường sắt và công trình dự kiến, không xác nhận tình trạng khai thác hay thời gian đi thực tế.",
+        "url": "https://staging.realness.vn/assets/palm-river/document/palm-river-location-map.jpg",
+        "cleanUrl": "/assets/palm-river/document/palm-river-location-map.jpg",
+        "aspectRatio": "16:9"
+      },
+      {
+        "src": "/assets/palm-river/uploads/2026/08/photo-show-1.jpg.webp",
+        "alt": "Phối cảnh tổng thể các tháp mang tên Palm River và cảnh quan ven sông",
+        "caption": "Phối cảnh tổng thể Palm River từ landing page dự án. Hình minh họa kiến trúc và cảnh quan dự kiến; không phải ảnh công trường hay bằng chứng căn hộ đã sẵn sàng bàn giao.",
+        "url": "https://staging.realness.vn/assets/palm-river/uploads/2026/08/photo-show-1.jpg.webp",
+        "cleanUrl": "/assets/palm-river/uploads/2026/08/photo-show-1.jpg.webp",
+        "aspectRatio": "16:9"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "heading",
+        "title": "1. An Phú: đọc theo hạng mục và hướng đi",
+        "id": "macro-20261221-01"
+      },
+      {
+        "type": "paragraph",
+        "body": "Palm River thuộc không gian Palm City – Nam Rạch Chiếc ở khu Đông TP.HCM. Khi xét kết nối tới Thủ Thiêm hoặc các khu việc làm khác, hành trình cần được bắt đầu từ lối ra của dự án, qua đường tiếp cận rồi mới tới trục chính. Nút An Phú là một thành phần quan trọng trong mạng đường khu vực; tác động của từng nhánh sẽ khác nhau tùy hướng đi và phương tiện, thay vì áp dụng một mức cải thiện chung cho mọi cư dân.",
+        "id": "macro-20261221-02"
+      },
+      {
+        "type": "paragraph",
+        "body": "Bản tin Báo Xây dựng ngày 12/12/2026 dẫn thông tin chủ đầu tư cho biết nhiều hạng mục An Phú đã khai thác, trong khi các nhánh còn lại có lịch riêng. Bảng dưới giữ nguyên sự khác biệt giữa mốc đã thông xe được bản tin ghi nhận và mốc hoàn thành dự kiến; bài không coi kế hoạch là thông báo cho phép lưu thông hôm nay. [1]",
+        "id": "macro-20261221-03"
+      },
+      {
+        "type": "paragraph",
+        "body": "Hầm HC1-02 — Đã thông xe theo bản tin — 2/2/2026 [1]",
+        "id": "macro-20261221-04"
+      },
+      {
+        "type": "paragraph",
+        "body": "Nhánh N3 — Đã thông xe theo bản tin — 1/5/2026 [1]",
+        "id": "macro-20261221-05"
+      },
+      {
+        "type": "paragraph",
+        "body": "Nhánh N4 — Đã thông xe theo bản tin — 21/8/2026 [1]",
+        "id": "macro-20261221-06"
+      },
+      {
+        "type": "paragraph",
+        "body": "Nhánh N1.1, N1.3 — Hoàn thành dự kiến — Trước Tết Nguyên đán 2027 [1]",
+        "id": "macro-20261221-07"
+      },
+      {
+        "type": "paragraph",
+        "body": "Nhánh N1.2 — Hoàn thành dự kiến — 30/4/2027 [1]",
+        "id": "macro-20261221-08"
+      },
+      {
+        "type": "paragraph",
+        "body": "Điểm cần kiểm tra với Palm River là chuyến đi cụ thể có sử dụng hạng mục được cải thiện hay không. Luồng vào cao tốc và luồng đi trên đại lộ Mai Chí Thọ có thể chịu tác động khác nhau; đường tới cơ quan ở Thủ Thiêm cũng không thể được thay bằng đường tới một khu công nghiệp phía Đồng Nai. Việc khảo sát nên ghi cả chiều đi lẫn chiều về và vị trí phải chờ, quay đầu hoặc chuyển làn.",
+        "id": "macro-20261221-09"
+      },
+      {
+        "type": "paragraph",
+        "body": "Trong giai đoạn công trình còn thi công, cần ghi nhận cả sự biến động của hành trình. Một chuyến nhanh vào giờ vắng chưa phản ánh khả năng đến cơ quan đúng giờ ở ngày làm việc. Đối với quyết định ở lâu dài hoặc thuê theo hợp đồng, dữ liệu có ích là một chuỗi chuyến đi đúng khung giờ sử dụng, cùng thông báo phân luồng còn hiệu lực. Bài không có khảo sát để đưa ra số phút tiết kiệm cho Palm River.",
+        "id": "macro-20261221-10"
+      },
+      {
+        "type": "heading",
+        "title": "Một trường hợp vốn ngoại cụ thể ở nơi đến: Lotte Eco Smart City",
+        "id": "macro-20261221-11"
+      },
+      {
+        "type": "paragraph",
+        "body": "Thông báo của Phát Đạt ngày 23/10/2026 xác nhận Lotte và Phát Đạt khởi công Lotte Eco Smart City tại khu chức năng 2A, Thủ Thiêm. Khu đất khoảng 7,45 ha, tổng vốn đầu tư dự án khoảng 60.000 tỷ đồng; Phát Đạt sở hữu 35% vốn tại Công ty TNHH Lotte Properties HCMC. Các hợp phần được công bố bao gồm văn phòng, thương mại, dịch vụ, lưu trú và nhà ở. [2]",
+        "id": "macro-20261221-12"
+      },
+      {
+        "type": "paragraph",
+        "body": "Trong phân công phát triển, hai bên cùng làm hợp phần nhà ở tại các lô 2-2, 2-4 và 2-6. Phần việc của Phát Đạt ở các lô 2-1 và 2-3 gồm cao ốc thương mại, dịch vụ, văn phòng cùng khối đế và tầng hầm, tổng diện tích sàn theo công bố khoảng 219.722 m². Đây là diện tích sàn của phạm vi phát triển, không phải toàn bộ diện tích văn phòng cho thuê thuần. [2]",
+        "id": "macro-20261221-13"
+      },
+      {
+        "type": "paragraph",
+        "body": "Tổng mức đầu tư không đồng nghĩa số tiền FDI đã giải ngân; tỷ lệ sở hữu cũng không đủ để lấy một phép nhân suy ra tiền đã nộp của từng đối tác. Điều hữu ích cho phân tích căn hộ lân cận là cơ cấu sử dụng đất và sản phẩm: tổ hợp có thể hình thành thêm hoạt động kinh doanh, nhưng đồng thời tự cung cấp nhà ở và lưu trú. Lễ khởi công chưa cho biết số doanh nghiệp thuê văn phòng hoặc số nhân sự chuyển tới làm việc.",
+        "id": "macro-20261221-14"
+      },
+      {
+        "type": "heading",
+        "title": "2. Palm River đứng trước cả cơ hội nhu cầu lẫn cạnh tranh nguồn cung",
+        "id": "macro-20261221-15"
+      },
+      {
+        "type": "paragraph",
+        "body": "Phối cảnh tổng thể Palm River cho thấy một cụm nhà ở ven sông trong bối cảnh đô thị khu Đông. Khi đưa vốn ngoại tại Thủ Thiêm vào luận điểm đầu tư, cần giữ riêng đối tượng đang xét: một khu căn hộ có thể phục vụ người làm việc trong vùng, còn một tổ hợp có vốn hợp tác quốc tế ở nơi đến vừa tạo hoạt động kinh tế vừa cung cấp thêm sản phẩm bất động sản.",
+        "id": "macro-20261221-16"
+      },
+      {
+        "type": "paragraph",
+        "body": "Tác động ở phía nhu cầu chỉ rõ hơn khi có cơ sở kinh doanh đi vào hoạt động, nhân sự làm tại chỗ và nhu cầu chuyển nơi ở. Một người làm văn phòng thường xuyên, một người làm theo ca và một nhân sự chỉ tới theo đợt dự án có yêu cầu cư trú khác nhau. Việc chọn Palm River còn phụ thuộc ngân sách, trường học, cấu trúc hộ và khả năng sử dụng mạng đường hiện hữu; quốc tịch của nhà đầu tư không quyết định quốc tịch hoặc nơi ở của người lao động.",
+        "id": "macro-20261221-17"
+      },
+      {
+        "type": "paragraph",
+        "body": "Tác động ở phía cung xuất hiện khi nhà ở và lưu trú trong cùng vùng được đưa ra thị trường. Không thể mặc định toàn bộ nhân sự phát sinh từ tổ hợp sẽ thuê căn hộ bên ngoài. Sản phẩm trong tổ hợp có thể giữ lại một phần người sử dụng; các dự án khác trên hành lang đi lại cũng cạnh tranh bằng mức thuê, diện tích, nội thất và dịch vụ. Vì chưa có số liệu hợp đồng khai thác cho từng nhóm, bài không ước tính phần khách Palm River sẽ thu hút.",
+        "id": "macro-20261221-18"
+      },
+      {
+        "type": "heading",
+        "title": "Giữ đúng cơ cấu vốn của Palm City, tránh gán nhầm cho Palm River",
+        "id": "macro-20261221-19"
+      },
+      {
+        "type": "paragraph",
+        "body": "Công bố của Keppel xác nhận đã hoàn tất chuyển nhượng toàn bộ 42% phần vốn tại pháp nhân phát triển Palm City trong tháng 3/2025. Tổng tiền thu khoảng 2.612 tỷ đồng gồm 1.702 tỷ đồng cho phần vốn và 910 tỷ đồng liên quan chuyển nhượng trái phiếu. Đây là giao dịch thoái vốn lịch sử, không phải bằng chứng một khoản vốn mới của Keppel vào Palm River trong năm 2026. [3]",
+        "id": "macro-20261221-20"
+      },
+      {
+        "type": "paragraph",
+        "body": "Do đó, cần kiểm tra vai trò của mỗi tên doanh nghiệp theo thời điểm. Nhà đầu tư phát triển, đơn vị quản lý, nhà thầu, ngân hàng và doanh nghiệp thuê mặt bằng thực hiện các chức năng khác nhau. Một tên xuất hiện trong hồ sơ giai đoạn cũ của khu đô thị không đủ để xác nhận vai trò trong phân khu hiện tại. Bài giữ riêng giao dịch Palm City với hợp tác Lotte–Phát Đạt tại Thủ Thiêm, không cộng hai phạm vi thành dòng tiền trực tiếp vào Palm River.",
+        "id": "macro-20261221-21"
+      },
+      {
+        "type": "heading",
+        "title": "Ba phép đối chiếu trước khi đưa lợi ích vùng vào giá thuê",
+        "id": "macro-20261221-22"
+      },
+      {
+        "type": "paragraph",
+        "body": "Thứ nhất, đối chiếu tuyến đi làm của người sử dụng với đúng nhánh giao thông đã mở. Ghi điểm đầu, điểm cuối, giờ đi và loại phương tiện; khi tổ chức giao thông thay đổi thì khảo sát lại. Một cải thiện ở nút lớn chỉ chuyển thành lợi ích cư trú khi các đoạn đường tiếp cận và lối ra vào nơi làm việc cũng phù hợp.",
+        "id": "macro-20261221-23"
+      },
+      {
+        "type": "paragraph",
+        "body": "Thứ hai, đối chiếu thời điểm nguồn cung việc làm và nguồn cung căn hộ. Công trường có nhu cầu nhân lực xây dựng, còn văn phòng, bán lẻ và dịch vụ khi vận hành có cấu trúc lao động khác. Không nên kéo dài một nhóm khách thuê ngắn hạn của giai đoạn thi công thành dự báo lấp đầy nhiều năm. Kịch bản dài hạn cần thông tin về đơn vị sử dụng mặt bằng, tiến độ khai thác và ngân sách ở thực tế.",
+        "id": "macro-20261221-24"
+      },
+      {
+        "type": "paragraph",
+        "body": "Thứ ba, so Palm River với các căn có thể thay thế trên cùng hành lang di chuyển. Dữ liệu cần cùng thời điểm, cùng loại diện tích và mức trang bị; số tiền chủ nhà thu được phải đi cùng thời gian trống và khoản chi họ chịu. Khi nguồn cung mới xuất hiện, cần cập nhật tập căn so sánh thay vì chỉ nâng tiền thuê theo tổng mức vốn đầu tư của khu vực.",
+        "id": "macro-20261221-25"
+      },
+      {
+        "type": "paragraph",
+        "body": "Triển vọng Palm River từ hạ tầng và vốn ngoại vì vậy nên được đọc qua hai thay đổi đồng thời: chất lượng hành trình và cấu trúc cạnh tranh nơi ở. Tiến độ từng hạng mục An Phú giúp xác định điều kiện kết nối; cơ cấu hợp phần tại Thủ Thiêm giúp nhận diện cả nơi làm việc tiềm năng lẫn nguồn cung thay thế. Phần còn thiếu để lượng hóa là giao dịch sử dụng thực tế, không phải thêm một phép cộng vốn đầu tư vùng.",
+        "id": "macro-20261221-26"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Một nhánh An Phú hoàn thành có đồng nghĩa mọi chuyến đi từ Palm River đều nhanh hơn không?",
+        "answer": "Cần kiểm tra hành trình có sử dụng đúng hạng mục đó và các đoạn tiếp cận hay không. Bài không có khảo sát thời gian đi lại để đưa ra mức tiết kiệm chung."
+      },
+      {
+        "question": "Diện tích sàn trong công bố Lotte–Phát Đạt có thể quy đổi ngay thành số nhân sự cần thuê nhà không?",
+        "answer": "Chưa. Phạm vi sàn công bố gồm nhiều công năng và cần giữ riêng diện tích cho thuê thuần, mức lấp đầy, cơ cấu doanh nghiệp cùng nhân sự làm tại chỗ."
+      },
+      {
+        "question": "Vốn ngoại trong vùng tác động thế nào tới cạnh tranh cho thuê?",
+        "answer": "Một tổ hợp có thể tạo hoạt động kinh doanh đồng thời bổ sung nhà ở và lưu trú. Cần xem cả hai phía, sau đó đối chiếu sản phẩm có thể thay thế và giao dịch thực tế."
+      }
+    ]
+  },
+  {
     "id": "staging-comparison-20261220-happy-one-elite-green-skyline",
     "slug": "so-sanh-happy-one-elite-green-skyline-gia-mua-theo-dong-tien-thue-20261220",
     "legacySlugs": [],
