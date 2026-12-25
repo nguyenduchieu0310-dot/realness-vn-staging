@@ -1,5 +1,984 @@
 [
   {
+    "id": "staging-comparison-20261225-palm-river-vlasta-premier",
+    "slug": "so-sanh-palm-river-vlasta-premier-loi-suat-thoi-gian-cho-20261225",
+    "legacySlugs": [],
+    "title": "Palm River và Vlasta Premier: lợi suất năm chưa tính hết thời gian chờ",
+    "summary": "Mặt bằng, gói bàn giao và ngày bắt đầu thu tiền cần được kiểm tra trước khi so lợi suất. Đối chiếu hai dự án ven sông và thử một mô hình 36 tháng để thấy vì sao mức thuê cao hơn có thể chưa bù được thời gian chờ.",
+    "topic": "project",
+    "contentType": "analysis",
+    "status": "staging",
+    "workflow_status": "staging",
+    "originalUrl": "https://staging.realness.vn/phan-tich/so-sanh-palm-river-vlasta-premier-loi-suat-thoi-gian-cho-20261225/",
+    "sourceName": "Tuấn Kiệt",
+    "authorName": "Tuấn Kiệt",
+    "authorId": "tuan-kiet",
+    "readingTime": "11 phút đọc",
+    "publishedAt": "25/12/2026",
+    "modifiedAt": "25/12/2026",
+    "sourceRefs": [
+      "https://huongvietproperties.com/khong-gian-xanh-rong-mo-tai-can-ho-ven-song-palm-river/",
+      "https://www.savills.com.vn/residential/ho-chi-minh-city-projects/palm-river.aspx",
+      "https://residential.cbrevietnam.com/du-an/palm-river",
+      "https://vanphu.vn/du-an/vlasta-premier-phu-thuan/",
+      "https://static2.vietstock.vn/vietstock/2026/4/3/1__bc_kqsxkd_nam_2025_va_du_kien_khsxkd_nam_2026.pdf",
+      "https://vlastapremier.vanphu.vn/phuthuan",
+      "https://vtv.vn/vlasta-premier-phu-thuan-tu-tieu-chuan-ban-giao-cao-cap-den-khong-gian-song-tinh-tuyen-100261111150814006.htm",
+      "https://realness.vn/du-an/palm-river/",
+      "https://realness.vn/du-an/vlasta-premier/"
+    ],
+    "relatedEntityIds": [
+      "palm-river",
+      "vlasta-premier"
+    ],
+    "parentProjectSlug": "palm-river",
+    "parentProjectName": "Palm River & Vlasta Premier",
+    "disclosure": "Đối chiếu nguồn công khai và kho tư liệu ngày 25/12/2026; chưa khảo sát hiện trường hoặc đối soát đủ hồ sơ giao dịch và phụ lục bàn giao theo căn. A/B là mô hình độc lập do tác giả đặt, không đại diện giá bán, tiền thuê, lịch thanh toán hoặc dự báo lợi nhuận của hai dự án.",
+    "canonical": true,
+    "heroImage": "/assets/palm-river/uploads/2026/08/palm-river-tong-quan.jpg.webp",
+    "heroImageUrl": "https://staging.realness.vn/assets/palm-river/uploads/2026/08/palm-river-tong-quan.jpg.webp",
+    "secondaryImageUrl": "https://staging.realness.vn/assets/vlasta-premier/media/vlasta-media-02-f4972082d3.jpg",
+    "images": [
+      {
+        "src": "/assets/palm-river/uploads/2026/08/palm-river-tong-quan.jpg.webp",
+        "alt": "Phối cảnh tổng thể bốn tháp Palm River với tên dự án trên mái",
+        "caption": "Palm River: phối cảnh tổng thể bốn tháp từ kho tư liệu dự án Realness.vn. Hình minh họa kiến trúc và cảnh quan dự kiến, không xác nhận hiện trạng, tiến độ hoặc quyền bảo đảm tầm nhìn của từng căn.",
+        "url": "https://staging.realness.vn/assets/palm-river/uploads/2026/08/palm-river-tong-quan.jpg.webp",
+        "cleanUrl": "/assets/palm-river/uploads/2026/08/palm-river-tong-quan.jpg.webp",
+        "aspectRatio": "16:9"
+      },
+      {
+        "src": "/assets/vlasta-premier/media/vlasta-media-02-f4972082d3.jpg",
+        "alt": "Phối cảnh tổng thể hai tháp và khối đế Vlasta Premier Phú Thuận",
+        "caption": "Vlasta Premier – Phú Thuận: phối cảnh hai tháp và khối đế được dùng trong trang dự án Realness.vn. Hình minh họa kiến trúc và bối cảnh, không phải ảnh nghiệm thu hoặc bằng chứng căn hộ đã bàn giao.",
+        "url": "https://staging.realness.vn/assets/vlasta-premier/media/vlasta-media-02-f4972082d3.jpg",
+        "cleanUrl": "/assets/vlasta-premier/media/vlasta-media-02-f4972082d3.jpg",
+        "aspectRatio": "16:9"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "heading",
+        "title": "1. Quy mô và mật độ: giữ đúng phạm vi từng nguồn",
+        "id": "comparison-20261225-01"
+      },
+      {
+        "type": "paragraph",
+        "body": "Palm River và Vlasta Premier đều được giới thiệu theo hướng căn hộ ven sông, nhưng cần đánh giá từ căn cụ thể và thời gian có thể sử dụng. Một căn có tỷ suất năm cao hơn sau khi vận hành vẫn có thể thu ít tiền hơn trong ba năm đầu nếu nhận nhà và tìm khách muộn hơn. Trước phép tính, cần thống nhất loại diện tích, công năng, gói bàn giao và bằng chứng tiến độ.",
+        "id": "comparison-20261225-02"
+      },
+      {
+        "type": "paragraph",
+        "body": "Hướng Việt Properties giới thiệu Palm River trên khoảng 1,9 ha, gồm bốn tháp 36 tầng và hai hầm, khoảng 4–6 căn mỗi tầng. Savills nêu khoảng 620 căn hộ cùng shophouse; CBRE lại ghi tổng số 704 căn hộ. Trang lưu tại Realness.vn tách 620 căn hộ, 13 shophouse và 71 officetel. Bài giữ riêng các cách phân loại, chưa coi 704 là số căn hộ ở đã được đối soát.",
+        "id": "comparison-20261225-03"
+      },
+      {
+        "type": "source",
+        "title": "Hướng Việt Properties: quy mô, thiết kế tầng và không gian Palm River",
+        "url": "https://huongvietproperties.com/khong-gian-xanh-rong-mo-tai-can-ho-ven-song-palm-river/",
+        "id": "comparison-20261225-04"
+      },
+      {
+        "type": "source",
+        "title": "Savills: bảng giới thiệu và mật độ Palm River",
+        "url": "https://www.savills.com.vn/residential/ho-chi-minh-city-projects/palm-river.aspx",
+        "id": "comparison-20261225-05"
+      },
+      {
+        "type": "source",
+        "title": "CBRE: cơ cấu giới thiệu, gói hoàn thiện và lịch Palm River",
+        "url": "https://residential.cbrevietnam.com/du-an/palm-river",
+        "id": "comparison-20261225-06"
+      },
+      {
+        "type": "source",
+        "title": "Realness.vn: trang và mặt bằng Palm River",
+        "url": "https://realness.vn/du-an/palm-river/",
+        "id": "comparison-20261225-07"
+      },
+      {
+        "type": "paragraph",
+        "body": "Báo cáo Văn Phú gửi đại hội năm 2026 nêu Vlasta Premier có đất 9.016,5 m², hai tháp 35 tầng và hai hầm; 738 sản phẩm gồm 602 căn hộ ở và 136 căn thương mại dịch vụ. Trang dự án hiện cũng giữ cơ cấu 602/136 nhưng mô tả năm tầng khối đế và 29 tầng căn hộ, trong khi báo cáo ghi khối đế bốn tầng. Cần bản vẽ áp dụng cho giao dịch để đối soát cách đếm.",
+        "id": "comparison-20261225-08"
+      },
+      {
+        "type": "source",
+        "title": "Văn Phú: báo cáo kết quả 2025 và kế hoạch 2026, trang 6–7",
+        "url": "https://static2.vietstock.vn/vietstock/2026/4/3/1__bc_kqsxkd_nam_2025_va_du_kien_khsxkd_nam_2026.pdf",
+        "id": "comparison-20261225-09"
+      },
+      {
+        "type": "source",
+        "title": "Vlasta Premier: cơ cấu sản phẩm, thang máy và năm bàn giao dự kiến",
+        "url": "https://vlastapremier.vanphu.vn/phuthuan",
+        "id": "comparison-20261225-10"
+      },
+      {
+        "type": "paragraph",
+        "body": "Savills giới thiệu mật độ Palm River khoảng 26%. Lấy 4.237,4 m² diện tích xây dựng chia 9.016,5 m² đất trong báo cáo Văn Phú cho tỷ số khoảng 47,0% ở Vlasta Premier. Số sau do tác giả tính, chưa xác nhận cùng định nghĩa quy hoạch với số trước. Không dùng chênh lệch này để suy ra một mức hơn kém chính xác về độ thoáng; còn phải xem khối đế, khoảng cách tháp và lối đi thực dùng.",
+        "id": "comparison-20261225-11"
+      },
+      {
+        "type": "source",
+        "title": "Savills: bảng giới thiệu và mật độ Palm River",
+        "url": "https://www.savills.com.vn/residential/ho-chi-minh-city-projects/palm-river.aspx",
+        "id": "comparison-20261225-12"
+      },
+      {
+        "type": "source",
+        "title": "Văn Phú: báo cáo kết quả 2025 và kế hoạch 2026, trang 6–7",
+        "url": "https://static2.vietstock.vn/vietstock/2026/4/3/1__bc_kqsxkd_nam_2025_va_du_kien_khsxkd_nam_2026.pdf",
+        "id": "comparison-20261225-13"
+      },
+      {
+        "type": "heading",
+        "title": "2. Vị trí và vận hành cần đi đến hành trình của người ở",
+        "id": "comparison-20261225-14"
+      },
+      {
+        "type": "image",
+        "src": "/assets/vlasta-premier/media/vlasta-media-02-f4972082d3.jpg",
+        "alt": "Phối cảnh tổng thể hai tháp và khối đế Vlasta Premier Phú Thuận",
+        "caption": "Vlasta Premier – Phú Thuận: phối cảnh hai tháp và khối đế được dùng trong trang dự án Realness.vn. Hình minh họa kiến trúc và bối cảnh, không phải ảnh nghiệm thu hoặc bằng chứng căn hộ đã bàn giao.",
+        "url": "https://staging.realness.vn/assets/vlasta-premier/media/vlasta-media-02-f4972082d3.jpg",
+        "cleanUrl": "/assets/vlasta-premier/media/vlasta-media-02-f4972082d3.jpg",
+        "aspectRatio": "16:9",
+        "id": "comparison-20261225-15"
+      },
+      {
+        "type": "paragraph",
+        "body": "Palm River nằm trong Palm City trên trục Song Hành, khu Nam Rạch Chiếc, Bình Trưng. Vlasta Premier ở khu Phú Thuận, tiếp cận các trục Đào Trí và Nguyễn Văn Linh. Hai vị trí tạo những hành trình khác nhau đến nơi làm việc, trường học và dịch vụ. Nên khảo sát cùng khung giờ, phương tiện và điểm đến của hộ gia đình dự kiến, thay vì đặt cạnh nhau các con số phút đi xe trong quảng cáo.",
+        "id": "comparison-20261225-16"
+      },
+      {
+        "type": "source",
+        "title": "Savills: bảng giới thiệu và mật độ Palm River",
+        "url": "https://www.savills.com.vn/residential/ho-chi-minh-city-projects/palm-river.aspx",
+        "id": "comparison-20261225-17"
+      },
+      {
+        "type": "source",
+        "title": "Văn Phú: tổng quan và vị trí Vlasta Premier – Phú Thuận",
+        "url": "https://vanphu.vn/du-an/vlasta-premier-phu-thuan/",
+        "id": "comparison-20261225-18"
+      },
+      {
+        "type": "paragraph",
+        "body": "Palm River công bố ít cửa căn trên tầng; trang Vlasta Premier nêu bảy thang mỗi tòa, trong đó năm thang dân cư và hai thang thương mại. Hai thông tin chưa đủ để xếp hạng thời gian chờ thang. Cần biết đúng số tầng, số căn, tải trọng, phân vùng và lối tiếp cận đang được phục vụ. Tách dòng thương mại khỏi cư dân còn cần được kiểm tra trên thiết kế và quy chế vận hành.",
+        "id": "comparison-20261225-19"
+      },
+      {
+        "type": "source",
+        "title": "Hướng Việt Properties: quy mô, thiết kế tầng và không gian Palm River",
+        "url": "https://huongvietproperties.com/khong-gian-xanh-rong-mo-tai-can-ho-ven-song-palm-river/",
+        "id": "comparison-20261225-20"
+      },
+      {
+        "type": "source",
+        "title": "Vlasta Premier: cơ cấu sản phẩm, thang máy và năm bàn giao dự kiến",
+        "url": "https://vlastapremier.vanphu.vn/phuthuan",
+        "id": "comparison-20261225-21"
+      },
+      {
+        "type": "heading",
+        "title": "3. Hai phòng ngủ chưa chắc là hai sản phẩm có cùng công năng",
+        "id": "comparison-20261225-22"
+      },
+      {
+        "type": "paragraph",
+        "body": "Trang Palm River tại Realness.vn ghi ví dụ 2PN có 84,9 m² tim tường và 75,8 m² thông thủy; loại 2PN đặc biệt là 120,2 và 110,9 m². Không dùng tên hai phòng ngủ để gộp hai loại này thành một sản phẩm đối chứng. Cần mã căn, tầng, bản vẽ có kích thước và cặp diện tích tương ứng trước khi tính giá trên mét vuông.",
+        "id": "comparison-20261225-23"
+      },
+      {
+        "type": "source",
+        "title": "Realness.vn: trang và mặt bằng Palm River",
+        "url": "https://realness.vn/du-an/palm-river/",
+        "id": "comparison-20261225-24"
+      },
+      {
+        "type": "paragraph",
+        "body": "Hình loại 2PN của Vlasta Premier trong cùng kho tư liệu ghi dải 77–80 m², còn hình tổng quan dùng 78–80 m². Phần chú thích được đọc chưa làm rõ tim tường hay thông thủy. Vì vậy bài chưa lấy dải đó đặt cạnh 75,8 m² thông thủy Palm River để kết luận căn nào rộng hơn hoặc có đơn giá thấp hơn. Diện tích nghiệm thu của căn được chào cần được kiểm tra riêng.",
+        "id": "comparison-20261225-25"
+      },
+      {
+        "type": "source",
+        "title": "Realness.vn: trang và hình loại căn Vlasta Premier",
+        "url": "https://realness.vn/du-an/vlasta-premier/",
+        "id": "comparison-20261225-26"
+      },
+      {
+        "type": "paragraph",
+        "body": "Cặp mặt bằng cần được thử bằng cùng đồ dùng: giường và tủ cho từng phòng, bàn ăn, tủ lạnh, máy giặt, vị trí phơi và đường mở cửa. Số phòng vệ sinh, phòng có cửa sổ, thông gió khu bếp và khoảng giao thông trong căn đều ảnh hưởng khả năng ở. Diện tích lớn hơn có thể phục vụ nhu cầu khác, nhưng chưa tự chứng minh khách thuê sẽ trả thêm đủ bù tổng vốn tăng.",
+        "id": "comparison-20261225-27"
+      },
+      {
+        "type": "heading",
+        "title": "4. Bàn giao và hồ sơ quyết định lúc có thể bắt đầu thu",
+        "id": "comparison-20261225-28"
+      },
+      {
+        "type": "paragraph",
+        "body": "CBRE hiện giới thiệu Palm River bàn giao dự kiến quý IV/2028 và hoàn thiện đầy đủ. Trang Vlasta Premier của Văn Phú nêu năm 2027; bài VTV ngày 11/11/2026 nêu kế hoạch quý IV/2027. Đây là lịch giới thiệu từ từng nguồn, không phải xác nhận ngày giao căn. Không tự quy đổi chênh lệch lịch công bố thành đúng 12 tháng thu nhập thuê cho một người mua cụ thể.",
+        "id": "comparison-20261225-29"
+      },
+      {
+        "type": "source",
+        "title": "CBRE: cơ cấu giới thiệu, gói hoàn thiện và lịch Palm River",
+        "url": "https://residential.cbrevietnam.com/du-an/palm-river",
+        "id": "comparison-20261225-30"
+      },
+      {
+        "type": "source",
+        "title": "Vlasta Premier: cơ cấu sản phẩm, thang máy và năm bàn giao dự kiến",
+        "url": "https://vlastapremier.vanphu.vn/phuthuan",
+        "id": "comparison-20261225-31"
+      },
+      {
+        "type": "source",
+        "title": "VTV, 11/11/2026: giới thiệu vật liệu và kế hoạch thi công Vlasta Premier",
+        "url": "https://vtv.vn/vlasta-premier-phu-thuan-tu-tieu-chuan-ban-giao-cao-cap-den-khong-gian-song-tinh-tuyen-100261111150814006.htm",
+        "id": "comparison-20261225-32"
+      },
+      {
+        "type": "paragraph",
+        "body": "VTV ghi tiến độ Vlasta Premier trong tháng 11 là tháp A hoàn thành sàn tầng 8, tháp B hoàn thành sàn tầng 7; bài còn giới thiệu sàn gỗ, tủ, mặt đá và hệ điều hòa. Thông tin có thời điểm riêng, chưa xác nhận hiện trạng cuối tháng 12 hoặc danh mục của mọi căn. Cả hai dự án cần phụ lục vật liệu, thiết bị, công lắp và bảo hành; từ hoàn thiện đầy đủ chưa cho biết ngân sách còn thiếu để đón khách.",
+        "id": "comparison-20261225-33"
+      },
+      {
+        "type": "source",
+        "title": "VTV, 11/11/2026: giới thiệu vật liệu và kế hoạch thi công Vlasta Premier",
+        "url": "https://vtv.vn/vlasta-premier-phu-thuan-tu-tieu-chuan-ban-giao-cao-cap-den-khong-gian-song-tinh-tuyen-100261111150814006.htm",
+        "id": "comparison-20261225-34"
+      },
+      {
+        "type": "paragraph",
+        "body": "Báo cáo Văn Phú nêu hoàn thành móng và đủ điều kiện bán hàng vào tháng 4/2026. Bài chưa đối chiếu bản gốc của cơ quan có thẩm quyền cùng danh mục sản phẩm áp dụng. Với Palm River, thông tin bàn giao và cấp giấy của các phân khu trước trong Palm City cũng chưa xác nhận hồ sơ của phân khu này. Cần đọc đúng pháp nhân bán, công năng sản phẩm, hồ sơ giao dịch và tình trạng bảo đảm theo căn.",
+        "id": "comparison-20261225-35"
+      },
+      {
+        "type": "source",
+        "title": "Văn Phú: báo cáo kết quả 2025 và kế hoạch 2026, trang 6–7",
+        "url": "https://static2.vietstock.vn/vietstock/2026/4/3/1__bc_kqsxkd_nam_2025_va_du_kien_khsxkd_nam_2026.pdf",
+        "id": "comparison-20261225-36"
+      },
+      {
+        "type": "source",
+        "title": "Realness.vn: trang và mặt bằng Palm River",
+        "url": "https://realness.vn/du-an/palm-river/",
+        "id": "comparison-20261225-37"
+      },
+      {
+        "type": "paragraph",
+        "body": "Ngày nhận chìa khóa còn khác ngày căn đủ điều kiện khai thác và ngày khách bắt đầu trả tiền. Lịch thực cần cộng thời gian kiểm tra, khắc phục lỗi, hoàn thiện đồ còn thiếu và tìm khách; ghi rõ phần có thể song song. Chưa chốt các mốc đó thì chưa nên gắn một tỷ suất cho thuê ổn định vào toàn bộ thời gian bỏ vốn.",
+        "id": "comparison-20261225-38"
+      },
+      {
+        "type": "table",
+        "title": "Bảy tiêu chí cần hoàn tất trước khi so hiệu quả cho thuê",
+        "rows": [
+          [
+            "Tiêu chí",
+            "Palm River",
+            "Vlasta Premier"
+          ],
+          [
+            "Quy mô",
+            "Khoảng 1,9 ha; bốn tháp 36 tầng; cơ cấu 620/704 cần đối soát",
+            "Hai tháp 35 tầng theo báo cáo; tách 602 căn hộ ở và 136 căn TMDV"
+          ],
+          [
+            "Mật độ xây dựng",
+            "Savills giới thiệu khoảng 26%",
+            "Tỷ số tác giả tính từ báo cáo khoảng 47%; chưa cùng chuẩn so sánh"
+          ],
+          [
+            "Vị trí",
+            "Song Hành, Nam Rạch Chiếc, Bình Trưng",
+            "Đào Trí, Phú Thuận; trục kết nối Nguyễn Văn Linh"
+          ],
+          [
+            "Mặt bằng",
+            "Ví dụ 2PN: 84,9/75,8 m² tim tường/thông thủy",
+            "Dải 2PN 77–80 m² chưa rõ chuẩn diện tích trong tư liệu"
+          ],
+          [
+            "Bàn giao",
+            "CBRE nêu quý IV/2028; cần hợp đồng và phụ lục theo căn",
+            "Nguồn Văn Phú nêu 2027; VTV nêu quý IV/2027; cần cập nhật theo căn"
+          ],
+          [
+            "Pháp lý",
+            "Chưa đối soát đủ bộ hồ sơ giao dịch của phân khu và mã căn",
+            "Báo cáo doanh nghiệp nêu điều kiện bán; chưa thay đối chiếu văn bản gốc"
+          ],
+          [
+            "Hiệu suất đầu tư/thuê",
+            "Cần tổng vốn, lịch chi, ngày thu và hợp đồng thuê đối chứng",
+            "Cùng phương pháp; chưa có đủ chứng cứ để xếp hạng lợi suất"
+          ]
+        ],
+        "id": "comparison-20261225-39"
+      },
+      {
+        "type": "heading",
+        "title": "5. Mô hình 36 tháng: tỷ suất năm cao hơn vẫn có thể thu ít hơn",
+        "id": "comparison-20261225-40"
+      },
+      {
+        "type": "paragraph",
+        "body": "Để chỉ kiểm tra tác động của thời gian chờ, bài đặt A và B là hai tài sản giả định độc lập, không gán cho Palm River hoặc Vlasta Premier. Mỗi tài sản có tổng vốn 6 tỷ đồng, coi toàn bộ đã chi tại mốc 0. Đây là cách đơn giản hóa để giữ cùng mẫu số và lịch vốn; không mô phỏng chính sách thanh toán thực, giá bán hoặc tiền thuê của hai dự án.",
+        "id": "comparison-20261225-41"
+      },
+      {
+        "type": "paragraph",
+        "body": "A chưa có thu trong tháng 1–18, thu đủ 22 triệu đồng/tháng từ tháng 19 đến hết tháng 36: 18 tháng có tiền. B chưa có thu trong tháng 1–12, thu đủ 20 triệu từ tháng 13 đến hết tháng 36: 24 tháng có tiền. Mỗi bên dùng khoản trừ quy ước 15% trên tiền thực thu cho chi phí khai thác và dự phòng. Không thêm khoản trừ cố định trong tháng chờ; đây là giới hạn của mô hình, không phải xác nhận chờ nhà không tốn chi phí.",
+        "id": "comparison-20261225-42"
+      },
+      {
+        "type": "table",
+        "title": "Mô hình độc lập; tiền tính bằng triệu đồng, cùng cửa sổ 36 tháng",
+        "rows": [
+          [
+            "Chỉ tiêu",
+            "A: thuê cao hơn, chờ lâu hơn",
+            "B: thuê thấp hơn, khai thác sớm hơn"
+          ],
+          [
+            "Tổng vốn giả định tại mốc 0",
+            "6.000",
+            "6.000"
+          ],
+          [
+            "Tiền thuê mỗi tháng có thu",
+            "22",
+            "20"
+          ],
+          [
+            "Số tháng không thu ban đầu",
+            "18",
+            "12"
+          ],
+          [
+            "Số tháng thu đủ trong 36 tháng",
+            "18",
+            "24"
+          ],
+          [
+            "Tiền thuê cộng dồn",
+            "396",
+            "480"
+          ],
+          [
+            "Khoản trừ quy ước 15%",
+            "59,4",
+            "72"
+          ],
+          [
+            "Thu nhập còn lại trong 36 tháng",
+            "336,6",
+            "408"
+          ],
+          [
+            "Thu nhập cộng dồn/tổng vốn",
+            "5,61% cho cả 36 tháng",
+            "6,80% cho cả 36 tháng"
+          ],
+          [
+            "Nếu có đủ 12 tháng thu ở mức ổn định",
+            "224,4; tỷ suất năm 3,74%",
+            "204; tỷ suất năm 3,40%"
+          ]
+        ],
+        "id": "comparison-20261225-43"
+      },
+      {
+        "type": "paragraph",
+        "body": "Nếu chỉ nhìn một năm đã ổn định và thu đủ 12 tháng, A đạt 3,74%, cao hơn 3,40% của B. Nhưng trong cùng 36 tháng từ mốc 0, A còn 336,6 triệu, thấp hơn 408 triệu của B tới 71,4 triệu. Tỷ số 5,61% và 6,80% là cho cả cửa sổ ba năm, không phải tỷ suất mỗi năm. Bảng chưa chiết khấu tiền theo thời gian và không tính giá trị bán lại, nên chưa là IRR hay lợi nhuận đầu tư toàn kỳ.",
+        "id": "comparison-20261225-44"
+      },
+      {
+        "type": "paragraph",
+        "body": "Giữ nguyên 18 tháng có tiền và khoản trừ 15%, A cần mức thuê 408 / (18 × 85%) = khoảng 26,67 triệu đồng/tháng để thu nhập cộng dồn bằng B. Mức này cao hơn giả định 22 triệu khoảng 21,2%. Đó là ngưỡng toán học trong mô hình, không phải dự báo thị trường sẽ chấp nhận. Giá thuê cần được kiểm chứng bằng căn tương đồng về khu vực, nội thất và thời điểm.",
+        "id": "comparison-20261225-45"
+      },
+      {
+        "type": "paragraph",
+        "body": "Nếu A mất hai tháng thu trong 18 tháng dự kiến, còn 16 tháng, thu nhập sau khoản trừ chỉ còn 299,2 triệu, tương đương khoảng 4,99% tổng vốn trong 36 tháng. Ở một kịch bản khác, nếu A bắt đầu khai thác muộn thêm ba tháng và vẫn có khách ngay khi sẵn sàng, chỉ còn 15 tháng thu, kết quả là 280,5 triệu, khoảng 4,68%. Hai tình huống là phép thử riêng, không cộng chồng vào bảng cơ sở.",
+        "id": "comparison-20261225-46"
+      },
+      {
+        "type": "heading",
+        "title": "6. Chuyển từ mô hình sang hồ sơ căn đang xem",
+        "id": "comparison-20261225-47"
+      },
+      {
+        "type": "paragraph",
+        "body": "Cách tính đơn giản trên chưa gồm chi phí vay, thuế, các khoản phải trả trong thời gian chờ, tăng giá thuê, lạm phát hoặc thanh lý tài sản. Khoản trừ 15% không phải biểu phí hay mức thuế của dự án. Lịch thực phải tách khoản chi cố định, khoản chỉ phát sinh khi có khách và dự phòng; tiền cọc hoàn lại không phải doanh thu. Cũng cần phân biệt khoản dự phòng giữ lại với tiền đã thực chi.",
+        "id": "comparison-20261225-48"
+      },
+      {
+        "type": "paragraph",
+        "body": "Với Palm River, ưu tiên xác nhận loại 2PN thường hay đặc biệt, diện tích thông thủy và gói hoàn thiện; sau đó mới lập lịch có thể nhận nhà và thu tiền. Với Vlasta Premier, cần xác định rõ căn hộ ở hay sản phẩm thương mại dịch vụ, chuẩn diện tích cùng mốc giao nhận áp dụng. Tiện ích, tầm nhìn và câu chuyện hạ tầng chỉ đi vào giá thuê khi có bằng chứng khách mục tiêu sử dụng và trả tiền cho chúng.",
+        "id": "comparison-20261225-49"
+      },
+      {
+        "type": "paragraph",
+        "body": "Trước khi quyết định, đặt hai báo giá theo mã căn bên cạnh lịch chi từng đợt, chi phí hoàn thiện và mẫu hợp đồng thuê đã ký. Tính lại từ cùng một ngày và cùng thời hạn nắm giữ. Nếu nguồn tiền chưa chi còn sinh lãi, hoặc vốn đi ra nhiều đợt, phải đưa các dòng tiền ấy vào thay vì dùng giả định chi toàn bộ tại mốc 0. Bài chưa có đủ dữ liệu để kết luận dự án nào sinh lợi cao hơn; điều rút ra là phải kiểm tra cả mức thu lẫn thời điểm bắt đầu thu.",
+        "id": "comparison-20261225-50"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Lịch quý IV/2027 và quý IV/2028 có chứng minh một bên thu sớm hơn đúng một năm không?",
+        "answer": "Chưa. Đó là lịch giới thiệu theo từng nguồn. Cần hợp đồng, tiến độ cập nhật, điều kiện giao nhận, thời gian hoàn thiện và tìm khách của căn cụ thể."
+      },
+      {
+        "question": "Có thể so 75,8 m² Palm River với dải 77–80 m² Vlasta Premier không?",
+        "answer": "Chưa đủ cơ sở. Số Palm River được ghi là thông thủy; dải Vlasta Premier trong tư liệu chưa làm rõ cùng chuẩn diện tích. Cần bản vẽ và phụ lục theo mã căn."
+      },
+      {
+        "question": "3,74% cao hơn 3,40% có nghĩa A hiệu quả hơn trong ba năm không?",
+        "answer": "Không trong ví dụ này. Đó là tỷ suất của một năm thu đủ 12 tháng. A chờ lâu hơn nên thu nhập cộng dồn trong cùng 36 tháng vẫn thấp hơn B."
+      },
+      {
+        "question": "6 tỷ đồng và 26,67 triệu đồng/tháng có phải giá của hai dự án không?",
+        "answer": "Không. Tổng vốn, tiền thuê, thời gian chờ và khoản trừ đều do tác giả đặt cho mô hình A/B độc lập; bài chưa xác nhận giá bán, giá thuê hoặc cam kết thu nhập của hai dự án."
+      }
+    ]
+  },
+  {
+    "id": "staging-finance-20261225-rut-so-truoc-han",
+    "slug": "rut-so-tiet-kiem-truoc-han-thanh-toan-green-skyline-vlasta-premier-20261225",
+    "legacySlugs": [],
+    "title": "Sổ tiết kiệm chưa đáo hạn: chuẩn bị tiền thanh toán Green Skyline, Vlasta Premier",
+    "summary": "Trong mô hình cần bổ sung 600 triệu đồng cho đợt thanh toán căn hộ, rút một phần sổ 1,2 tỷ đồng giữ lại 36,595 triệu đồng tiền lãi, so với 14,801 triệu đồng nếu tất toán toàn bộ rồi tái gửi. Vay để giữ sổ chỉ có lợi khi tính đủ lãi, phí và khả năng giải ngân đúng ngày.",
+    "topic": "finance",
+    "contentType": "analysis",
+    "status": "staging",
+    "workflow_status": "staging",
+    "originalUrl": "https://staging.realness.vn/phan-tich/rut-so-tiet-kiem-truoc-han-thanh-toan-green-skyline-vlasta-premier-20261225/",
+    "sourceName": "Khánh Đoan",
+    "authorName": "Khánh Đoan",
+    "authorId": "khanh-doan",
+    "readingTime": "9 phút",
+    "sourceRefs": [
+      "https://realness.vn/du-an/green-skyline/",
+      "https://realness.vn/du-an/vlasta-premier/",
+      "https://techcombank.com/khach-hang-ca-nhan/tiet-kiem/tiet-kiem-linh-hoat/tien-gui-rut-goc-linh-hoat",
+      "https://www.vietcombank.com.vn/KHCN/SPDV/Tiet-kiem/KHCN---Tien-gui-rut-goc-linh-hoat",
+      "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/Dieu_khoan_Dieu_kien_kiem_Thoa_thuan_tien_gui_RGLH_1_363458fe12_1_docx_bfce7a20f6.pdf"
+    ],
+    "publishedAt": "25/12/2026",
+    "modifiedAt": "25/12/2026",
+    "relatedEntityIds": [
+      "green-skyline",
+      "vlasta-premier"
+    ],
+    "parentProjectSlug": "green-skyline",
+    "parentProjectName": "Green Skyline & Vlasta Premier",
+    "disclosure": "Lịch thanh toán, giá trị hợp đồng, số tiền gửi, mọi mức lãi và phí trong bảng đều là giả định. Hai ảnh là tư liệu chính sách; bài chưa xác nhận hiệu lực hoặc ngày thu tiền hiện hành của dự án.",
+    "canonical": true,
+    "heroImage": "/assets/green-skyline/bang-gia-va-chinh-sach-ban-hang-green-skyline.webp",
+    "heroImageUrl": "https://staging.realness.vn/assets/green-skyline/bang-gia-va-chinh-sach-ban-hang-green-skyline.webp",
+    "secondaryImageUrl": "https://staging.realness.vn/assets/vlasta-premier/media/vlasta-5-chinh-sach-ban-hang.jpg",
+    "images": [
+      {
+        "src": "/assets/green-skyline/bang-gia-va-chinh-sach-ban-hang-green-skyline.webp",
+        "alt": "Tư liệu bảng giá và chính sách Green Skyline có mốc thanh toán 15 phần trăm",
+        "caption": "Tư liệu Green Skyline có nhãn thanh toán 15%. Ngày 01/07/2027 và giá trị hợp đồng 6 tỷ đồng trong mô hình do bài đặt riêng, không được suy ra từ ảnh; cần đối chiếu lịch thu của đúng căn.",
+        "url": "https://staging.realness.vn/assets/green-skyline/bang-gia-va-chinh-sach-ban-hang-green-skyline.webp",
+        "cleanUrl": "/assets/green-skyline/bang-gia-va-chinh-sach-ban-hang-green-skyline.webp",
+        "aspectRatio": "2:3"
+      },
+      {
+        "src": "/assets/vlasta-premier/media/vlasta-5-chinh-sach-ban-hang.jpg",
+        "alt": "Tư liệu chính sách Vlasta Premier ghi thanh toán 15 phần trăm khi ký hợp đồng mua bán",
+        "caption": "Ảnh Vlasta Premier ghi 15% khi ký HĐMB cùng các điều kiện giới thiệu khác. Ảnh không xác nhận một đợt thu 900 triệu đồng vào ngày 01/07/2027; bảng tính chỉ kiểm tra nguồn tiền khi ngày thu đến trước ngày đáo hạn sổ.",
+        "url": "https://staging.realness.vn/assets/vlasta-premier/media/vlasta-5-chinh-sach-ban-hang.jpg",
+        "cleanUrl": "/assets/vlasta-premier/media/vlasta-5-chinh-sach-ban-hang.jpg",
+        "aspectRatio": "2:3"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "heading",
+        "id": "finance-20261225-01",
+        "title": "1. Có tiền trong sổ chưa đồng nghĩa có tiền đúng ngày thu"
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261225-02",
+        "body": "Hai ảnh chính sách Green Skyline và Vlasta Premier trong kho Realness.vn đều có mốc thanh toán 15%, nhưng không thể từ tỷ lệ này xác định ngày thu của từng căn. Người mua cần đối chiếu thông báo thanh toán và hợp đồng trước khi chọn kỳ hạn tiền gửi. Một sổ có tổng gốc lớn hơn nghĩa vụ thanh toán vẫn có thể tạo ra thiếu tiền mặt nếu ngày đáo hạn nằm sau ngày bên bán phải nhận tiền."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261225-03",
+        "body": "Bài đặt tình huống riêng: một hợp đồng giả định 6 tỷ đồng có đợt thanh toán 15%, tương ứng 900 triệu đồng vào 01/07/2027. Gia đình đã giữ sẵn 300 triệu đồng ngoài sổ, nên còn phải lấy thêm 600 triệu đồng. Đây không phải thông báo thu tiền hoặc giá bán của Green Skyline hay Vlasta Premier; mô hình chỉ giúp đọc tác động của lịch gửi tiền lên nguồn thanh toán."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261225-04",
+        "body": "Trang sản phẩm rút gốc linh hoạt của Techcombank, đọc ngày 25/12/2026, mô tả phần rút sớm hưởng mức không kỳ hạn theo điều kiện sản phẩm, phần giữ đến hạn bảo toàn lãi suất đã xác định. Vietcombank cũng công bố sản phẩm cho phép rút một phần và giữ lãi cho số dư còn lại. Đây là đặc tính của sản phẩm cụ thể, không có nghĩa mọi sổ tiết kiệm đều được rút một phần."
+      },
+      {
+        "type": "heading",
+        "id": "finance-20261225-05",
+        "title": "2. Cùng một nghĩa vụ 900 triệu đồng, ba cách bố trí tiền gửi"
+      },
+      {
+        "type": "table",
+        "id": "finance-20261225-06",
+        "caption": "Các đầu vào đều là giả định; đơn vị tiền là triệu đồng",
+        "headers": [
+          "Thông số",
+          "Quy ước"
+        ],
+        "rows": [
+          [
+            "Tiền gửi ban đầu",
+            "1.200; gửi 01/01/2027, đáo hạn 01/01/2028"
+          ],
+          [
+            "Số ngày theo mô hình",
+            "365 ngày; rút tại ngày thứ 181, còn 184 ngày"
+          ],
+          [
+            "Lãi kỳ hạn gốc",
+            "6%/năm; lãi đơn, trả cuối kỳ"
+          ],
+          [
+            "Lãi phần rút trước hạn",
+            "0,2%/năm cho số ngày thực gửi"
+          ],
+          [
+            "Nhu cầu thanh toán",
+            "900 = 300 tiền đã có + 600 lấy thêm"
+          ],
+          [
+            "Lãi tái gửi sau khi tất toán",
+            "4,5%/năm cho 600 trong 184 ngày"
+          ],
+          [
+            "Quy ước chung",
+            "Ngày thực tế/365; không nhập lãi vào gốc; không phí tiền gửi"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261225-07",
+        "body": "A là sổ cho phép rút trước hạn một phần: lấy 600 triệu đồng tại ngày 01/07, giữ 600 triệu đồng còn lại đến ngày đáo hạn cũ. B là tình huống phải tất toán toàn bộ 1.200 triệu đồng, dùng 600 triệu đồng trả bên bán rồi gửi lại 600 triệu đồng theo mức lãi mới. C là phương án đã chia ngay từ đầu thành hai sổ 600 triệu đồng cùng kỳ hạn và cùng lãi 6%; khi cần chỉ tất toán một sổ."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261225-08",
+        "body": "Các mức 6%, 0,2% và 4,5% do bài đặt để so sánh, không phải biểu lãi hiện hành của hai ngân hàng hoặc lãi tương lai được cam kết. Mức lãi của sản phẩm linh hoạt và sổ thông thường thực tế có thể khác nhau. Lãi nhận sớm được giữ riêng với lợi tức 0%, không tái đầu tư và không dùng để giảm số gốc 600 triệu đồng cần lấy; nhờ đó các phương án có cùng cơ sở thanh toán."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261225-09",
+        "body": "Những ngày nêu trên là lịch mô phỏng. Bài chưa điều chỉnh ngày nghỉ, ngày lễ, giờ chốt giao dịch hoặc thời gian chuyển tiền. Khi dùng hồ sơ thật, cần thay bằng ngày giá trị ngân hàng áp dụng và ngày bên bán phải nhận đủ tiền, thay vì chỉ lấy ngày gửi lệnh chuyển khoản."
+      },
+      {
+        "type": "heading",
+        "id": "finance-20261225-10",
+        "title": "3. Rút một phần giữ được bao nhiêu lãi?"
+      },
+      {
+        "type": "table",
+        "id": "finance-20261225-11",
+        "caption": "Tiền lãi cộng đến ngày 01/01/2028; không tính phần gốc là thu nhập",
+        "headers": [
+          "Khoản lãi",
+          "A: rút một phần",
+          "B: tất toán rồi tái gửi",
+          "C: chia hai sổ từ đầu"
+        ],
+        "rows": [
+          [
+            "Lãi nhận khi rút sớm",
+            "0,595",
+            "1,190",
+            "0,595"
+          ],
+          [
+            "Lãi số gốc giữ đến hạn cũ",
+            "36,000",
+            "0",
+            "36,000"
+          ],
+          [
+            "Lãi tái gửi 600 trong 184 ngày",
+            "0",
+            "13,611",
+            "0"
+          ],
+          [
+            "Tổng lãi",
+            "36,595",
+            "14,801",
+            "36,595"
+          ],
+          [
+            "Gốc tiền gửi còn lại sau thanh toán",
+            "600",
+            "600",
+            "600"
+          ],
+          [
+            "Tiền cuối cùng gồm gốc còn lại và toàn bộ lãi",
+            "636,595",
+            "614,801",
+            "636,595"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261225-12",
+        "body": "Với A, phần 600 triệu đồng rút sớm được 600 × 0,2% × 181/365 = 0,595 triệu đồng. Phần 600 triệu đồng giữ trọn 365 ngày được 36 triệu đồng, tổng cộng 36,595 triệu đồng. Với B, toàn bộ 1.200 triệu đồng nhận lãi rút sớm 1,190 triệu đồng; phần 600 triệu đồng tái gửi thêm 184 ngày được 13,611 triệu đồng. Tổng lãi B chỉ còn 14,801 triệu đồng."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261225-13",
+        "body": "Chênh lệch A so với B là 21,794 triệu đồng. B nhận nhiều hơn A khoảng 0,595 triệu đồng lãi rút sớm, nhưng đánh đổi việc giữ lãi 6% trên phần gốc không cần chi. Vì thế không được tính lợi thế bằng cách lấy 36 triệu đồng trừ riêng lãi tái gửi mà bỏ qua khoản lãi đã nhận lúc tất toán."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261225-14",
+        "body": "C có cùng kết quả với A trong bộ đầu vào này vì chỉ một sổ 600 triệu đồng bị tất toán sớm, sổ còn lại giữ đủ kỳ hạn. Kết quả bằng nhau phụ thuộc việc hai sổ cùng lãi, cùng ngày giá trị và không có phí chênh lệch. Chia một sổ đang gửi dở kỳ không đương nhiên giữ nguyên điều kiện ban đầu; lợi ích của cách chia cần được thiết kế trước khi mở tiền gửi."
+      },
+      {
+        "type": "heading",
+        "id": "finance-20261225-15",
+        "title": "4. Lãi tái gửi phải lên bao nhiêu mới bù được tất toán toàn bộ?"
+      },
+      {
+        "type": "table",
+        "id": "finance-20261225-16",
+        "caption": "Giữ nguyên lãi rút sớm 0,2%; chỉ đổi lãi tái gửi cho 184 ngày còn lại",
+        "headers": [
+          "Lãi tái gửi giả định/năm",
+          "Tổng lãi B (triệu đồng)",
+          "A giữ thêm so với B (triệu đồng)"
+        ],
+        "rows": [
+          [
+            "3,0%",
+            "10,264",
+            "26,331"
+          ],
+          [
+            "4,5%",
+            "14,801",
+            "21,794"
+          ],
+          [
+            "6,0%",
+            "19,338",
+            "17,257"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261225-17",
+        "body": "Ngay cả tái gửi cùng mức 6%/năm, B chỉ có tổng lãi 19,338 triệu đồng vì sổ mới chỉ chạy 184 ngày; số gốc còn lại đã mất mức 6% cho 181 ngày trước. So mức lãi năm bằng nhau mà bỏ qua thời gian áp dụng sẽ bỏ sót phần tổn thất này."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261225-18",
+        "body": "Giải phương trình 1.200 × 0,2% × 181/365 + 600 × r × 184/365 = 36,595068 triệu đồng cho r khoảng 11,7054%/năm. Đây là ngưỡng toán học để B bằng A trong mô hình, không phải mức lãi được tìm thấy hoặc khuyến nghị đi gửi. Nếu ngày rút, số gốc cần dùng hay điều kiện hoàn lãi thay đổi thì phải tính lại."
+      },
+      {
+        "type": "heading",
+        "id": "finance-20261225-19",
+        "title": "5. Vay ngắn hạn để giữ sổ: phải trừ cả lãi và phí"
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261225-20",
+        "body": "Một phương án D khác là giữ nguyên sổ 1.200 triệu đồng đến hạn và vay 600 triệu đồng trong 184 ngày để bổ sung cho 300 triệu đồng đã có. Bài giả định khoản vay được phê duyệt hợp lệ, giải ngân đúng 01/07, lãi đơn 8%/năm và phí 3 triệu đồng trả khi tất toán. Toàn bộ gốc vay, lãi và phí được trả ngày sổ đáo hạn. Đây là tình huống tính toán, chưa xác nhận sản phẩm cầm cố, hạn mức hoặc điều kiện tín dụng của ngân hàng nào."
+      },
+      {
+        "type": "table",
+        "id": "finance-20261225-21",
+        "caption": "D: giữ sổ và vay 600 triệu đồng, cùng cơ sở ngày thực tế/365",
+        "headers": [
+          "Khoản mục",
+          "Triệu đồng"
+        ],
+        "rows": [
+          [
+            "Lãi toàn bộ sổ 1.200 trong 365 ngày",
+            "72,000"
+          ],
+          [
+            "Lãi vay 600 trong 184 ngày ở 8%",
+            "24,197"
+          ],
+          [
+            "Phí giả định trả khi tất toán",
+            "3,000"
+          ],
+          [
+            "Lãi tiền gửi trừ lãi vay và phí",
+            "44,803"
+          ],
+          [
+            "Hơn A theo tiền danh nghĩa",
+            "8,208"
+          ],
+          [
+            "Gốc + lãi sổ đến hạn",
+            "1.272,000"
+          ],
+          [
+            "Trả gốc vay + lãi vay + phí",
+            "627,197"
+          ],
+          [
+            "Tiền còn lại sau trả hết khoản vay",
+            "644,803"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261225-22",
+        "body": "Ở D, lãi tiền gửi là 72 triệu đồng, nhưng đây chưa phải số lãi ròng. Trừ 24,197 triệu đồng lãi vay và 3 triệu đồng phí thì còn 44,803 triệu đồng, hơn A 8,208 triệu đồng. Không cộng thêm 36 triệu đồng của phần sổ giữ lại vào 72 triệu đồng: khoản 72 đã bao gồm lãi của toàn bộ số gốc 1.200 triệu đồng."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261225-23",
+        "body": "Với phí 3 triệu đồng giữ nguyên, D hòa vốn so với A khi lãi vay khoảng 10,7136%/năm: [72 − 3 − 36,595068] × 365/(600 × 184). Lãi vay 12%/năm làm D chỉ còn 32,704 triệu đồng, thấp hơn A khoảng 3,891 triệu đồng. Nếu phí thu ngay lúc giải ngân, có lãi trả giữa kỳ hoặc khoản thu khác, cần bổ sung dòng tiền và tiền dự phòng cho đúng thời điểm; phép tính trên không bao gồm các điều kiện đó."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261225-24",
+        "body": "Sổ đang cầm cố có thể bị hạn chế rút và chỉ được xử lý theo thỏa thuận với bên cho vay. Cần xác nhận cách ngân hàng thu nợ từ tiền đáo hạn, điều kiện giải chấp, lịch đáo hạn khoản vay và tiền có sẵn nếu hai lịch lệch nhau. Khoản lợi danh nghĩa 8,208 triệu đồng không bảo đảm người mua có thể thực hiện D, cũng không thay thế được phê duyệt tín dụng."
+      },
+      {
+        "type": "heading",
+        "id": "finance-20261225-25",
+        "title": "6. Bố trí tiền theo hợp đồng trước khi chọn lãi suất tiền gửi"
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261225-26",
+        "body": "Với Green Skyline hoặc Vlasta Premier, bước đầu là lập danh sách từng khoản thu: số tiền, ngày bên bán nhận đủ, điều kiện thay đổi lịch và chứng từ xác nhận. Nhãn 15% trên ảnh chỉ là điểm bắt đầu để đọc hồ sơ. Ngày thu ký HĐMB, đợt tiếp theo và tiền nhận nhà cần đối chiếu riêng; bài không suy từ lịch minh họa ra quyền kéo dài thanh toán."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261225-27",
+        "body": "Sau đó, tách tiền dự kiến cần dùng sớm khỏi phần có thể giữ đến đáo hạn. Kiểm tra sản phẩm có cho rút một phần hay không, số dư tối thiểu, mức lãi áp dụng khi rút, cách xử lý lãi đã lĩnh và ngày giá trị. Một mức lãi niêm yết cao hơn có thể không giữ được lợi thế nếu buộc tất toán toàn bộ trước hạn."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261225-28",
+        "body": "Ba phương án A, B, C cùng trả 900 triệu đồng cho bên bán và còn 600 triệu đồng gốc tài chính; D còn 1.200 triệu đồng gốc sổ nhưng phải trả 600 triệu đồng gốc vay. Vì vậy cùng đưa về số gốc ròng 600 triệu đồng mới so được tiền còn lại. Các tổng lãi trong bài là số cộng danh nghĩa đến ngày mô hình kết thúc, không phải tỷ suất đầu tư căn hộ hoặc phép đo giá trị hiện tại của mọi dòng tiền."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Có phải mọi sổ đều cho rút một phần và giữ lãi cho phần còn lại?",
+        "answer": "Không thể mặc định như vậy. Hai nguồn ngân hàng mô tả sản phẩm rút gốc linh hoạt cụ thể; người gửi cần kiểm tra đúng sản phẩm, thỏa thuận, số dư tối thiểu và cách xử lý lãi của sổ mình."
+      },
+      {
+        "question": "900 triệu đồng đến hạn ngày 01/07/2027 có phải lịch thu của hai dự án?",
+        "answer": "Không. Bài tự đặt hợp đồng 6 tỷ đồng, đợt thu 15% và ngày 01/07/2027 để tính nguồn tiền. Hai ảnh chỉ là tư liệu chính sách, không xác nhận số tiền hoặc ngày thu hiện hành."
+      },
+      {
+        "question": "Giữ sổ và vay có luôn lợi hơn rút trước hạn không?",
+        "answer": "Không. Trong giả định phí 3 triệu đồng, vay 8% cho kết quả hơn A 8,208 triệu đồng; ngưỡng hòa vốn khoảng 10,7136%/năm, còn vay 12% thì kém A. Điều kiện thực hiện và thời điểm thu tiền còn phải kiểm tra riêng."
+      }
+    ]
+  },
+  {
+    "id": "staging-macro-20261225-tt-genesis-nguyen-huu-tho",
+    "slug": "tt-genesis-nguyen-huu-tho-duong-tren-cao-von-nhat-ke-hoach-nha-o-20261225",
+    "legacySlugs": [],
+    "title": "TT Genesis: mở rộng Nguyễn Hữu Thọ và kế hoạch nhà ở có vốn Nhật",
+    "summary": "Đường Nguyễn Hữu Thọ được duyệt mở rộng với mục tiêu hoàn thành năm 2028, trong khi TT Genesis dự kiến bàn giao từ năm 2029. Hai tiến độ cần được đọc cùng điều kiện tiếp cận tại Đào Sư Tích và kế hoạch phục vụ gia đình Việt Nam của liên doanh.",
+    "topic": "macro",
+    "contentType": "analysis",
+    "status": "staging",
+    "workflow_status": "staging",
+    "originalUrl": "https://staging.realness.vn/phan-tich/tt-genesis-nguyen-huu-tho-duong-tren-cao-von-nhat-ke-hoach-nha-o-20261225/",
+    "sourceName": "Gia Khiêm",
+    "authorName": "Gia Khiêm",
+    "authorId": "gia-khiem",
+    "readingTime": "8 phút đọc",
+    "sourceRefs": [
+      "https://vtcnews.vn/can-canh-duong-cua-ngo-tp-hcm-truoc-ngay-mo-rong-len-10-lan-xay-duong-tren-cao-ar1059416.html",
+      "https://vnexpress.net/tp-hcm-duyet-gan-7-000-ty-dong-lam-duong-tren-cao-phia-nam-5158821.html",
+      "https://www.cigr.co.jp/app/uploads/sites/6/2026/10/261029_pj2_vietnam_l_.pdf",
+      "https://www.hinokiya-group.jp/contents/wp-content/uploads/2026/06/20260611.pdf",
+      "https://realness.vn/du-an/ttgenesis2/"
+    ],
+    "publishedAt": "25/12/2026",
+    "modifiedAt": "25/12/2026",
+    "relatedEntityIds": [
+      "tt-genesis"
+    ],
+    "parentProjectSlug": "ttgenesis2",
+    "parentProjectName": "TT Genesis",
+    "disclosure": "",
+    "canonical": true,
+    "heroImage": "/du-an/ttgenesis2/wp-content/uploads/2026/07/Thiet-ke-chua-co-ten-11.png",
+    "heroImageUrl": "https://staging.realness.vn/du-an/ttgenesis2/wp-content/uploads/2026/07/Thiet-ke-chua-co-ten-11.png",
+    "secondaryImageUrl": "https://staging.realness.vn/du-an/ttgenesis2/wp-content/uploads/2026/07/Thiet-ke-chua-co-ten-16.png",
+    "images": [
+      {
+        "src": "/du-an/ttgenesis2/wp-content/uploads/2026/07/Thiet-ke-chua-co-ten-11.png",
+        "alt": "Sơ đồ vị trí TT Genesis tại Đào Sư Tích và các trục kết nối khu Nam TP.HCM",
+        "caption": "Sơ đồ vị trí TT Genesis tại Đào Sư Tích và các trục kết nối khu Nam. Các ký hiệu metro trong hình là nội dung giới thiệu, không xác nhận tuyến hoặc ga đã được phê duyệt theo cấu hình đó hay đưa vào khai thác.",
+        "url": "https://staging.realness.vn/du-an/ttgenesis2/wp-content/uploads/2026/07/Thiet-ke-chua-co-ten-11.png",
+        "cleanUrl": "/du-an/ttgenesis2/wp-content/uploads/2026/07/Thiet-ke-chua-co-ten-11.png",
+        "aspectRatio": "16:9"
+      },
+      {
+        "src": "/du-an/ttgenesis2/wp-content/uploads/2026/07/Thiet-ke-chua-co-ten-16.png",
+        "alt": "Phối cảnh tổng thể hai khối tháp TT Genesis và cảnh quan mặt nước xung quanh",
+        "caption": "Phối cảnh tổng thể TT Genesis bên mặt nước; hình minh họa kiến trúc và cảnh quan dự kiến, không xác nhận tiến độ hoặc hạ tầng giao thông đã vận hành.",
+        "url": "https://staging.realness.vn/du-an/ttgenesis2/wp-content/uploads/2026/07/Thiet-ke-chua-co-ten-16.png",
+        "cleanUrl": "/du-an/ttgenesis2/wp-content/uploads/2026/07/Thiet-ke-chua-co-ten-16.png",
+        "aspectRatio": "16:9"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "heading",
+        "title": "1. Nguyễn Hữu Thọ: quy mô đã duyệt và điều kiện tiếp cận từ Đào Sư Tích",
+        "id": "macro-20261225-01"
+      },
+      {
+        "type": "paragraph",
+        "body": "TT Genesis được giới thiệu tại đường Đào Sư Tích, xã Nhà Bè, TP.HCM. Với vị trí này, mở rộng Nguyễn Hữu Thọ có ý nghĩa ở cấp mạng lưới đi lại khu Nam: hiệu quả tới từng căn hộ còn đi qua đường tiếp cận và điểm nhập trục. Khi xem sơ đồ dự án, cần giữ rõ vị trí Đào Sư Tích; không thể chuyển một thông tin về hành lang giao thông thành mô tả dự án nằm ngay mặt tiền Nguyễn Hữu Thọ. [5]",
+        "id": "macro-20261225-02"
+      },
+      {
+        "type": "paragraph",
+        "body": "Ghi nhận của VTC News ngày 24/12/2026 cho thấy Nguyễn Hữu Thọ hiện có hai làn mỗi chiều. Dự án thành phần 2 trục Bắc–Nam được duyệt với tổng mức đầu tư khoảng 6.928 tỷ đồng, dài khoảng 7,8km. Phương án gồm bốn làn trên cao và sáu làn mặt đất; lịch khởi công được nêu là 31/12/2026. Tại ngày đối chiếu 25/12, đây vẫn là mốc kế hoạch phía trước. [1]",
+        "id": "macro-20261225-03"
+      },
+      {
+        "type": "paragraph",
+        "body": "VnExpress ngày 22/12 mô tả phạm vi từ Nguyễn Văn Linh tới cao tốc Bến Lức–Long Thành, dự kiến hoàn thành năm 2028. Dự án thành phần 1 xử lý bồi thường, tái định cư, di dời hạ tầng kỹ thuật và hai nút giao đầu tuyến bằng ngân sách; thành phần 2 đầu tư tuyến theo BOT. Sự phối hợp giữa tuyến và nút giao là yếu tố cần theo dõi để đánh giá khả năng sử dụng trọn hành trình. [2]",
+        "id": "macro-20261225-04"
+      },
+      {
+        "type": "paragraph",
+        "body": "Đối với người ở Đào Sư Tích, năng lực thông hành trên một đoạn chính chỉ giải quyết một phần chuyến đi. Nếu đoạn tiếp cận còn phải vòng qua công trường hoặc điểm nhập trục chưa thuận chiều, thời gian tiết kiệm trên tuyến mới có thể bị thu hẹp. Bài toán khảo sát nên bắt đầu từ cổng dự án tới nơi làm việc hoặc trường học cụ thể, với cả lượt đi và lượt về vào giờ thường sử dụng.",
+        "id": "macro-20261225-05"
+      },
+      {
+        "type": "paragraph",
+        "body": "Cấu trúc đường trên cao và đường mặt đất cũng tạo ra những lựa chọn khác nhau. Cần đối chiếu phương tiện, vị trí lên xuống và tổ chức giao thông khi phương án được công bố chi tiết. Tốc độ thiết kế không đủ để suy ra số phút từ căn hộ đến trung tâm; quãng chờ ở nút giao, đoạn đường địa phương và điểm đỗ xe vẫn thuộc cùng chuyến đi.",
+        "id": "macro-20261225-06"
+      },
+      {
+        "type": "heading",
+        "title": "2. Quy hoạch TT Genesis và nhóm gia đình mà liên doanh hướng tới",
+        "id": "macro-20261225-07"
+      },
+      {
+        "type": "paragraph",
+        "body": "Thông cáo ngày 29/10/2026 của Cosmos Initia giới thiệu TT Genesis tại Nhà Bè với khu đất khoảng 1,9ha, hai tòa căn hộ cao tối đa 30 tầng cùng 12 căn nhà riêng lẻ, tổng cộng khoảng 1.400 nhà ở. Cơ cấu tổng số này bao gồm nhiều loại sản phẩm. Doanh nghiệp cho biết dự án hướng tới tầng lớp thu nhập trung bình tại Việt Nam, với căn hai phòng ngủ cho gia đình là sản phẩm chủ đạo. [3]",
+        "id": "macro-20261225-08"
+      },
+      {
+        "type": "paragraph",
+        "body": "Công bố của Hinokiya Group ngày 11/6 xác nhận sự tham gia cùng TT Capital, Cosmos Initia và Koterasu Partners; đối tác Koterasu đặt trụ sở tại Singapore. Hồ sơ này giúp nhận diện cấu trúc hợp tác có doanh nghiệp Nhật Bản. Tài liệu được dẫn chưa công bố tỷ lệ sở hữu và giá trị vốn ngoại đã giải ngân cho TT Genesis, nên chưa có cơ sở lượng hóa phần FDI thực hiện tại dự án. [4]",
+        "id": "macro-20261225-09"
+      },
+      {
+        "type": "paragraph",
+        "body": "Định hướng phục vụ gia đình trong nước đặt dòng vốn ngoại vào phía phát triển nguồn cung nhà ở. Khi đánh giá tác động tới thị trường khu Nam, cần xem liên doanh bổ sung sản phẩm gì, cho nhóm người nào và vào thời điểm nào. Việc một doanh nghiệp Nhật tham gia không tự xác định quốc tịch người mua hoặc tạo ra số khách thuê nước ngoài tương ứng.",
+        "id": "macro-20261225-10"
+      },
+      {
+        "type": "paragraph",
+        "body": "Với gia đình sử dụng hai phòng ngủ, chất lượng kết nối thường được cảm nhận qua nhiều chuyến đi trong ngày: đi làm, đưa đón con, mua sắm và chăm sóc sức khỏe. Một tuyến chính thuận lợi hơn có thể mở rộng phạm vi lựa chọn nơi làm việc, nhưng người mua vẫn phải so sánh tổng chi phí ở và đi lại với các khu dân cư thay thế. Mức giá phù hợp với từng hộ cần căn cứ thu nhập và phương án thanh toán thực tế; định vị sản phẩm chưa thay thế được phép tính đó.",
+        "id": "macro-20261225-11"
+      },
+      {
+        "type": "heading",
+        "title": "3. Đặt mục tiêu đường năm 2028 cạnh hai mốc bàn giao năm 2029",
+        "id": "macro-20261225-12"
+      },
+      {
+        "type": "paragraph",
+        "body": "Hai nguồn về TT Genesis đang nêu lịch bàn giao khác nhau. Bảng kế hoạch trong công bố Cosmos Initia ngày 29/10 dự kiến bắt đầu bàn giao khoảng quý III/2029; trang giới thiệu dự án tại Realness.vn, đối chiếu ngày 25/12, ghi dự kiến quý IV/2029. Hai mốc được giữ theo nguồn và ngày công bố, thay vì chọn một mốc làm cam kết áp dụng chung. Lịch của sản phẩm cụ thể cần đối chiếu hồ sơ và hợp đồng tương ứng. [3] [5]",
+        "id": "macro-20261225-13"
+      },
+      {
+        "type": "paragraph",
+        "body": "Các mốc cần đối chiếu theo từng hồ sơ",
+        "id": "macro-20261225-14"
+      },
+      {
+        "type": "paragraph",
+        "body": "Hạng mục: Nguyễn Hữu Thọ · Mốc được nguồn nêu: Khởi công dự kiến 31/12/2026; hoàn thành năm 2028. [1] [2] · Ý nghĩa khi đánh giá: Theo dõi việc khởi công, phạm vi thi công và các hướng lưu thông được mở.",
+        "id": "macro-20261225-15"
+      },
+      {
+        "type": "paragraph",
+        "body": "Hạng mục: TT Genesis — Cosmos Initia · Mốc được nguồn nêu: Bắt đầu bàn giao khoảng quý III/2029 trong công bố 29/10/2026. [3] · Ý nghĩa khi đánh giá: Kế hoạch của đối tác tại thời điểm công bố; cần đối chiếu tiến độ cập nhật.",
+        "id": "macro-20261225-16"
+      },
+      {
+        "type": "paragraph",
+        "body": "Hạng mục: TT Genesis — trang dự án · Mốc được nguồn nêu: Dự kiến quý IV/2029; đối chiếu ngày 25/12/2026. [5] · Ý nghĩa khi đánh giá: Mốc giới thiệu sản phẩm; cần xác định lịch áp dụng cho căn nhà đang xem xét.",
+        "id": "macro-20261225-17"
+      },
+      {
+        "type": "paragraph",
+        "body": "Nếu tuyến đường đạt mục tiêu năm 2028 và căn hộ bàn giao trong năm 2029, người mua có thể có một khoảng quan sát điều kiện lưu thông trước khi chuyển tới ở. Khoảng quan sát đó hữu ích hơn việc định giá toàn bộ lợi ích từ lúc duyệt đầu tư: có thể kiểm tra giờ cao điểm, lựa chọn đường mặt đất hoặc trên cao và những điểm tiếp cận còn bất tiện. Đây là tình huống phân tích theo lịch dự kiến của hai dự án.",
+        "id": "macro-20261225-18"
+      },
+      {
+        "type": "paragraph",
+        "body": "Nếu đường hoàn thành muộn hơn lịch nhà ở, các hộ chuyển tới sớm cần dự toán thời gian và chi phí đi lại theo mạng đường đang khai thác. Nếu nhà ở bàn giao sau khi đường đã vận hành ổn định, lợi ích kết nối có thể được kiểm chứng trước quyết định nhận nhà, nhưng dòng tiền mua nhà vẫn phụ thuộc lịch thanh toán riêng. Hai trường hợp có tác động khác nhau tới ngân sách của người mua, dù cùng xuất phát từ một sơ đồ vị trí.",
+        "id": "macro-20261225-19"
+      },
+      {
+        "type": "heading",
+        "title": "4. Vốn ngoại và hạ tầng cần gặp nhau ở điều kiện sử dụng thực tế",
+        "id": "macro-20261225-20"
+      },
+      {
+        "type": "paragraph",
+        "body": "Đối với TT Genesis, bằng chứng mới cuối tháng 12 nằm ở bước phê duyệt đầu tư tuyến giao thông và kế hoạch chuẩn bị khởi công. Bằng chứng từ phía liên doanh là phương án phát triển nhà ở phục vụ các gia đình Việt Nam. Muốn đánh giá tác động kết hợp, cần quan sát khả năng đưa cả đường và nhà vào sử dụng, rồi mới khảo sát mức độ phù hợp giữa sản phẩm, ngân sách và hành trình của người ở.",
+        "id": "macro-20261225-21"
+      },
+      {
+        "type": "paragraph",
+        "body": "Ở cấp thị trường, nguồn cung do liên doanh phát triển có thể tăng lựa chọn cho người mua đồng thời tạo thêm cạnh tranh giữa các dự án. Chất lượng thiết kế, quản lý vận hành, chi phí sử dụng và khả năng tiếp cận việc làm sẽ quyết định lựa chọn cuối cùng. Dòng vốn quốc tế vì thế cần được phân tích cùng năng lực triển khai sản phẩm; tổng vốn công bố của khu vực không đủ để phân bổ thành nhu cầu tại một địa chỉ.",
+        "id": "macro-20261225-22"
+      },
+      {
+        "type": "paragraph",
+        "body": "Trong giai đoạn chuẩn bị thi công đường, dữ liệu đáng bổ sung là phương án phân luồng, điểm lên xuống theo từng phương tiện và hành trình thực đo từ Đào Sư Tích. Về nhà ở, dữ liệu cần cập nhật là tiến độ xây dựng, hồ sơ sản phẩm và lịch bàn giao áp dụng. Khi các thông tin này xuất hiện, có thể điều chỉnh đánh giá kết nối và chi phí cư trú mà không phải giả định trước mức tăng giá hoặc lượng khách thuê.",
+        "id": "macro-20261225-23"
+      }
+    ],
+    "faq": [
+      {
+        "question": "TT Genesis có nằm ngay trên đường Nguyễn Hữu Thọ không?",
+        "answer": "Trang dự án giới thiệu vị trí tại Đào Sư Tích, Nhà Bè. Tác động từ Nguyễn Hữu Thọ cần được đánh giá qua đường tiếp cận và hành trình cụ thể từ dự án."
+      },
+      {
+        "question": "Lịch bàn giao TT Genesis được các nguồn ghi như thế nào?",
+        "answer": "Cosmos Initia công bố dự kiến bắt đầu khoảng quý III/2029; trang giới thiệu dự án ghi quý IV/2029. Cần đối chiếu lịch áp dụng trong hồ sơ và hợp đồng của sản phẩm cụ thể."
+      },
+      {
+        "question": "Doanh nghiệp Nhật tham gia có cho biết nhu cầu thuê của người nước ngoài không?",
+        "answer": "Cấu trúc liên doanh mô tả phía phát triển dự án. Nhu cầu thuê cần được khảo sát theo người sử dụng, nơi làm việc và ngân sách; chưa thể suy ra từ quốc tịch nhà đầu tư."
+      }
+    ]
+  },
+  {
     "id": "staging-comparison-20261224-tt-genesis-green-skyline",
     "slug": "so-sanh-tt-genesis-green-skyline-kich-ban-tang-tien-thue-20261224",
     "legacySlugs": [],
