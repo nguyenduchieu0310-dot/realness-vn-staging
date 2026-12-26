@@ -1,5 +1,1011 @@
 [
   {
+    "id": "staging-comparison-20261226-the-prive-tt-genesis",
+    "slug": "so-sanh-the-prive-tt-genesis-chi-phi-can-trong-20261226",
+    "legacySlugs": [],
+    "title": "The Privé và TT Genesis: căn trống vẫn có chi phí chủ nhà",
+    "summary": "Căn hai phòng ngủ có diện tích gần nhau chưa chắc có cùng gói bàn giao và chi phí khai thác. Đối chiếu hai dự án, đọc điều khoản phí quản lý và kiểm tra lợi suất khi một phần chi phí vẫn phát sinh trong tháng chưa thu được tiền thuê.",
+    "topic": "project",
+    "contentType": "analysis",
+    "status": "staging",
+    "workflow_status": "staging",
+    "originalUrl": "https://staging.realness.vn/phan-tich/so-sanh-the-prive-tt-genesis-chi-phi-can-trong-20261226/",
+    "sourceName": "Việt Hoàng",
+    "authorName": "Việt Hoàng",
+    "authorId": "viet-hoang",
+    "readingTime": "11 phút đọc",
+    "publishedAt": "26/12/2026",
+    "modifiedAt": "26/12/2026",
+    "sourceRefs": [
+      "https://theprive.vn/",
+      "https://theprive.vn/thap/thap-8/",
+      "https://theprive.vn/wp-content/uploads/2026/06/HDMB-TPV-BLUEMARQ-GROUP.pdf",
+      "https://dantri.com.vn/bat-dong-san/the-prive-cat-noc-tung-buoc-dinh-hinh-ban-dao-thinh-vuong-giua-long-tphcm-20261107114126927.htm",
+      "https://ttgenesis.vn/",
+      "https://ttgenesis.vn/mat-bang-tang/",
+      "https://www.daiwahouse.co.jp/about/release/group/pdf/g_release_20261029.pdf",
+      "https://ttgenesis.vn/tien-do/",
+      "https://realness.vn/du-an/the-prive/",
+      "https://realness.vn/du-an/ttgenesis2/"
+    ],
+    "relatedEntityIds": [
+      "the-prive",
+      "tt-genesis"
+    ],
+    "parentProjectSlug": "the-prive",
+    "parentProjectName": "The Privé & TT Genesis",
+    "disclosure": "Đối chiếu nguồn công khai và tư liệu dự án ngày 26/12/2026; chưa khảo sát hiện trường hoặc đối soát đủ hồ sơ, phụ lục và mẫu thuê theo mã căn. Điều khoản mẫu cần kiểm tra theo phiên bản áp dụng. A/B là mô hình giả định độc lập, không đại diện giá mua, tiền thuê, tổng chi phí hoặc cam kết lợi nhuận của hai dự án.",
+    "canonical": true,
+    "heroImage": "/du-an/the-prive/wp/wp-content/uploads/2025/05/tong-quan.jpg",
+    "heroImageUrl": "https://staging.realness.vn/du-an/the-prive/wp/wp-content/uploads/2025/05/tong-quan.jpg",
+    "secondaryImageUrl": "https://staging.realness.vn/du-an/ttgenesis2/wp-content/uploads/2026/07/Thiet-ke-chua-co-ten-16.png",
+    "images": [
+      {
+        "src": "/du-an/the-prive/wp/wp-content/uploads/2025/05/tong-quan.jpg",
+        "alt": "Phối cảnh tổng thể các khối tháp The Privé bên không gian sông nước",
+        "caption": "The Privé: phối cảnh tổng thể từ trang dự án Realness.vn. Hình minh họa kiến trúc và cảnh quan, không xác nhận tiến độ, thời điểm giao nhận hoặc phạm vi sử dụng riêng của một căn cụ thể.",
+        "url": "https://staging.realness.vn/du-an/the-prive/wp/wp-content/uploads/2025/05/tong-quan.jpg",
+        "cleanUrl": "/du-an/the-prive/wp/wp-content/uploads/2025/05/tong-quan.jpg",
+        "aspectRatio": "16:9"
+      },
+      {
+        "src": "/du-an/ttgenesis2/wp-content/uploads/2026/07/Thiet-ke-chua-co-ten-16.png",
+        "alt": "Phối cảnh tổng thể hai cụm tháp TT Genesis cùng khối đế và cảnh quan mặt nước",
+        "caption": "TT Genesis: phối cảnh tổng thể từ kho tư liệu dự án Realness.vn. Hình dùng để nhận diện kiến trúc, không thay kiểm tra hiện trạng, ranh đất hoặc danh mục bàn giao theo mã căn.",
+        "url": "https://staging.realness.vn/du-an/ttgenesis2/wp-content/uploads/2026/07/Thiet-ke-chua-co-ten-16.png",
+        "cleanUrl": "/du-an/ttgenesis2/wp-content/uploads/2026/07/Thiet-ke-chua-co-ten-16.png",
+        "aspectRatio": "16:9"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "heading",
+        "title": "1. Quy mô lớn hơn chưa cho biết chi phí của căn đang chọn",
+        "id": "comparison-20261226-01"
+      },
+      {
+        "type": "paragraph",
+        "body": "The Privé và TT Genesis cùng có loại hai phòng ngủ với những ví dụ diện tích sử dụng quanh 63–65 m². Tuy vậy, địa điểm, phạm vi tiện ích, gói thiết bị và ngày có thể khai thác khác nhau. Khi mua cho thuê, tiền thuê chỉ xuất hiện lúc thu được, còn một số khoản chủ nhà chịu có thể chạy suốt kỳ vận hành. Vì thế cần đọc cả cấu trúc sản phẩm lẫn cách phát sinh chi phí.",
+        "id": "comparison-20261226-02"
+      },
+      {
+        "type": "paragraph",
+        "body": "Trang The Privé công bố 6,7 ha, 12 tháp và 3.175 căn hộ, mật độ xây dựng 25%. Những con số mô tả toàn dự án, chưa cho biết áp lực dùng chung ở tầng hoặc tháp được chọn. Cần mặt bằng tầng, số thang thực phục vụ, phân vùng cư dân và thời điểm mở các tiện ích trước khi suy ra chất lượng vận hành.",
+        "id": "comparison-20261226-03"
+      },
+      {
+        "type": "source",
+        "title": "The Privé: quy mô và mật độ giới thiệu",
+        "url": "https://theprive.vn/",
+        "id": "comparison-20261226-04"
+      },
+      {
+        "type": "paragraph",
+        "body": "Trang TT Genesis nêu 1,9 ha, hai tòa tháp đôi 30 tầng, hai hầm và 1.438 căn hộ. Công bố Cosmos Initia ngày 29/10/2026 mô tả khoảng 1.400 sản phẩm gồm căn hộ và 12 nhà ở riêng lẻ. Tư liệu Realness.vn lại tách 1.363 căn hộ, chín penthouse và 42 duplex, chưa rõ quan hệ bao hàm. Bài giữ riêng phạm vi nguồn, không cộng ghép thành một cơ cấu đã xác nhận.",
+        "id": "comparison-20261226-05"
+      },
+      {
+        "type": "source",
+        "title": "TT Genesis: tổng quan dự án",
+        "url": "https://ttgenesis.vn/",
+        "id": "comparison-20261226-06"
+      },
+      {
+        "type": "source",
+        "title": "Cosmos Initia, 29/10/2026: kế hoạch TT Genesis trong công bố của tập đoàn Daiwa House",
+        "url": "https://www.daiwahouse.co.jp/about/release/group/pdf/g_release_20261029.pdf",
+        "id": "comparison-20261226-07"
+      },
+      {
+        "type": "source",
+        "title": "Realness.vn: tư liệu TT Genesis",
+        "url": "https://realness.vn/du-an/ttgenesis2/",
+        "id": "comparison-20261226-08"
+      },
+      {
+        "type": "paragraph",
+        "body": "Bài chưa đối soát được tỷ lệ mật độ xây dựng TT Genesis có cùng định nghĩa và ranh đất với mức 25% của The Privé. Không lấy số căn chia diện tích đất để thay chỉ tiêu này. Chất lượng không gian cần kiểm tra riêng khoảng cách tháp, hướng nhìn, khối đế, lối đi và phạm vi sử dụng chung theo thiết kế áp dụng.",
+        "id": "comparison-20261226-09"
+      },
+      {
+        "type": "heading",
+        "title": "2. Vị trí và mặt bằng cần đúng căn, đúng chuẩn diện tích",
+        "id": "comparison-20261226-10"
+      },
+      {
+        "type": "image",
+        "src": "/du-an/ttgenesis2/wp-content/uploads/2026/07/Thiet-ke-chua-co-ten-16.png",
+        "alt": "Phối cảnh tổng thể hai cụm tháp TT Genesis cùng khối đế và cảnh quan mặt nước",
+        "caption": "TT Genesis: phối cảnh tổng thể từ kho tư liệu dự án Realness.vn. Hình dùng để nhận diện kiến trúc, không thay kiểm tra hiện trạng, ranh đất hoặc danh mục bàn giao theo mã căn.",
+        "url": "https://staging.realness.vn/du-an/ttgenesis2/wp-content/uploads/2026/07/Thiet-ke-chua-co-ten-16.png",
+        "cleanUrl": "/du-an/ttgenesis2/wp-content/uploads/2026/07/Thiet-ke-chua-co-ten-16.png",
+        "aspectRatio": "16:9",
+        "id": "comparison-20261226-11"
+      },
+      {
+        "type": "paragraph",
+        "body": "The Privé thuộc khu Nam Rạch Chiếc ở khu Đông; tư liệu giới thiệu đặt dự án trên trục tiếp cận Song Hành. TT Genesis được giới thiệu tại Đào Sư Tích, khu Nhà Bè. Hai vị trí phục vụ những hành trình đi làm, học tập và sinh hoạt khác nhau. Nên khảo sát theo giờ và phương tiện của khách mục tiêu; không chuyển số phút quảng bá hoặc nhu cầu của một khu vực thành mức thuê chắc chắn cho khu vực kia.",
+        "id": "comparison-20261226-12"
+      },
+      {
+        "type": "source",
+        "title": "Realness.vn: tư liệu The Privé",
+        "url": "https://realness.vn/du-an/the-prive/",
+        "id": "comparison-20261226-13"
+      },
+      {
+        "type": "source",
+        "title": "Realness.vn: tư liệu TT Genesis",
+        "url": "https://realness.vn/du-an/ttgenesis2/",
+        "id": "comparison-20261226-14"
+      },
+      {
+        "type": "paragraph",
+        "body": "Phần mặt bằng tầng 3 tháp 8 The Privé ghi B3-2 có hai phòng ngủ, hai phòng tắm, 71,50 m² tim tường và 64,90 m² thông thủy. Trang TT Genesis ghi B2-3.12, loại 2BR Basic tại Lucis tầng 3, có 69,00 m² tim tường và 63,42 m² lọt lòng. Đây là hai ví dụ thiết kế để kiểm tra, chưa xác nhận căn còn bán hoặc diện tích nghiệm thu.",
+        "id": "comparison-20261226-15"
+      },
+      {
+        "type": "source",
+        "title": "The Privé: mặt bằng tháp 8 và cặp diện tích theo loại căn",
+        "url": "https://theprive.vn/thap/thap-8/",
+        "id": "comparison-20261226-16"
+      },
+      {
+        "type": "source",
+        "title": "TT Genesis: mặt bằng tầng 3 Lucis và loại 2BR Basic",
+        "url": "https://ttgenesis.vn/mat-bang-tang/",
+        "id": "comparison-20261226-17"
+      },
+      {
+        "type": "paragraph",
+        "body": "Chênh lệch diện tích sử dụng trong hai ví dụ là 1,48 m², nhưng chưa mô tả hết công năng. Cần thử vị trí giường, tủ, bàn ăn, máy giặt, cửa mở và khu phơi; kiểm tra ánh sáng, thông gió cùng số phòng vệ sinh ở đúng bản vẽ. Đơn giá hoặc phí tính theo mét vuông cũng phải dùng đúng loại diện tích trong hồ sơ, không ghép tim tường một bên với thông thủy bên kia.",
+        "id": "comparison-20261226-18"
+      },
+      {
+        "type": "heading",
+        "title": "3. Bàn giao và pháp lý phải gắn với thời điểm khai thác",
+        "id": "comparison-20261226-19"
+      },
+      {
+        "type": "paragraph",
+        "body": "Bài Dân trí ngày 07/11/2026 ghi The Privé cất nóc giai đoạn 1 và dự kiến giao những căn đầu tiên từ quý III/2027. Cất nóc không phải nghiệm thu để ở hoặc xác nhận mọi tháp giao cùng ngày. Danh mục vật liệu, thiết bị và khối lượng hoàn thiện cần được kiểm tra trong phụ lục của giao dịch đang xem, thay vì suy từ tên thương hiệu hoặc hình nhà mẫu.",
+        "id": "comparison-20261226-20"
+      },
+      {
+        "type": "source",
+        "title": "Dân trí, 07/11/2026: cất nóc giai đoạn 1 và lịch giao căn dự kiến",
+        "url": "https://dantri.com.vn/bat-dong-san/the-prive-cat-noc-tung-buoc-dinh-hinh-ban-dao-thinh-vuong-giua-long-tphcm-20261107114126927.htm",
+        "id": "comparison-20261226-21"
+      },
+      {
+        "type": "paragraph",
+        "body": "Công bố Cosmos Initia ngày 29/10 nêu TT Genesis dự kiến bắt đầu bàn giao khoảng quý III/2029, theo kế hoạch tại 24/10/2026 và có thể thay đổi. Tư liệu Realness.vn ghi quý IV/2029. Hai mốc được giữ theo từng nguồn, chưa chọn một mốc làm cam kết chung. Trang tiến độ TT Genesis khi đọc ngày 26/12 chưa có bài cập nhật trong phần văn bản; trạng thái trang này không chứng minh công trường ngừng thi công.",
+        "id": "comparison-20261226-22"
+      },
+      {
+        "type": "source",
+        "title": "Cosmos Initia, 29/10/2026: kế hoạch TT Genesis trong công bố của tập đoàn Daiwa House",
+        "url": "https://www.daiwahouse.co.jp/about/release/group/pdf/g_release_20261029.pdf",
+        "id": "comparison-20261226-23"
+      },
+      {
+        "type": "source",
+        "title": "Realness.vn: tư liệu TT Genesis",
+        "url": "https://realness.vn/du-an/ttgenesis2/",
+        "id": "comparison-20261226-24"
+      },
+      {
+        "type": "source",
+        "title": "TT Genesis: trang tiến độ được đọc ngày 26/12/2026",
+        "url": "https://ttgenesis.vn/tien-do/",
+        "id": "comparison-20261226-25"
+      },
+      {
+        "type": "paragraph",
+        "body": "The Privé có mẫu hợp đồng công khai, chưa phải hồ sơ đã ký theo căn. Với TT Genesis, giới thiệu liên doanh hoặc giấy phép chưa thay kiểm tra pháp nhân, hồ sơ giao dịch, tình trạng bảo đảm và phụ lục áp dụng.",
+        "id": "comparison-20261226-26"
+      },
+      {
+        "type": "source",
+        "title": "The Privé: mẫu HĐMB công khai, Điều 7.2(g) và 11.5(a)",
+        "url": "https://theprive.vn/wp-content/uploads/2026/06/HDMB-TPV-BLUEMARQ-GROUP.pdf",
+        "id": "comparison-20261226-27"
+      },
+      {
+        "type": "source",
+        "title": "Realness.vn: tư liệu TT Genesis",
+        "url": "https://realness.vn/du-an/ttgenesis2/",
+        "id": "comparison-20261226-28"
+      },
+      {
+        "type": "paragraph",
+        "body": "Ngày nhận nhà cần đi cùng lịch kiểm tra, khắc phục lỗi, lắp đồ còn thiếu và tìm khách. Mô tả hoàn thiện không tự cho biết ngân sách sẵn sàng cho thuê. Trước ngày đủ điều kiện đưa căn vào sử dụng, cần một bảng dòng tiền chờ riêng; sau ngày đó mới bắt đầu kỳ vận hành để kiểm tra tháng có thu và tháng trống.",
+        "id": "comparison-20261226-29"
+      },
+      {
+        "type": "heading",
+        "title": "4. Một điều khoản phí có thể ảnh hưởng cả tháng không sử dụng",
+        "id": "comparison-20261226-30"
+      },
+      {
+        "type": "paragraph",
+        "body": "Theo mẫu HĐMB The Privé, Điều 7.2(g), không sử dụng căn vẫn phải trả kinh phí quản lý. Điều 11.5(a) nêu căn tiêu chuẩn 20.000 đồng/m²/tháng, chưa VAT nếu có, và đóng trước 12 tháng khi bàn giao. Cần kiểm tra bản ký và mức phí áp dụng.",
+        "id": "comparison-20261226-31"
+      },
+      {
+        "type": "source",
+        "title": "The Privé: mẫu HĐMB công khai, Điều 7.2(g) và 11.5(a)",
+        "url": "https://theprive.vn/wp-content/uploads/2026/06/HDMB-TPV-BLUEMARQ-GROUP.pdf",
+        "id": "comparison-20261226-32"
+      },
+      {
+        "type": "paragraph",
+        "body": "Giả sử diện tích tính phí căn tiêu chuẩn là 64,9 m², mức trên cho 1,298 triệu đồng/tháng và 15,576 triệu/12 tháng, chưa VAT. Đây chỉ là phí quản lý. Khoản đã đóng cho kỳ nào không được trừ lặp khi phân bổ chi phí kỳ đó.",
+        "id": "comparison-20261226-33"
+      },
+      {
+        "type": "source",
+        "title": "The Privé: mặt bằng tháp 8 và cặp diện tích theo loại căn",
+        "url": "https://theprive.vn/thap/thap-8/",
+        "id": "comparison-20261226-34"
+      },
+      {
+        "type": "source",
+        "title": "The Privé: mẫu HĐMB công khai, Điều 7.2(g) và 11.5(a)",
+        "url": "https://theprive.vn/wp-content/uploads/2026/06/HDMB-TPV-BLUEMARQ-GROUP.pdf",
+        "id": "comparison-20261226-35"
+      },
+      {
+        "type": "paragraph",
+        "body": "Với TT Genesis, nguồn được đọc chưa đủ để xác nhận mức phí quản lý áp dụng theo căn. Chưa có số đã kiểm tra thì chưa điền bằng 0 hoặc chuyển nguyên mức The Privé sang. Bảng chi phí cần tách khoản chủ nhà chịu, khoản khách hoàn trả, khoản theo mức sử dụng và khoản cố định; nêu rõ ai thanh toán trong thời gian miễn tiền thuê hoặc khi chưa có khách.",
+        "id": "comparison-20261226-36"
+      },
+      {
+        "type": "table",
+        "title": "Bảy tiêu chí trước khi lập bảng thu nhập cho thuê",
+        "rows": [
+          [
+            "Tiêu chí",
+            "The Privé",
+            "TT Genesis"
+          ],
+          [
+            "Quy mô",
+            "6,7 ha; 12 tháp; 3.175 căn hộ theo trang dự án",
+            "1,9 ha; hai tháp đôi 30 tầng; cơ cấu sản phẩm khác nhau giữa nguồn"
+          ],
+          [
+            "Mật độ xây dựng",
+            "Trang dự án công bố 25%",
+            "Chưa có chỉ tiêu được đối soát cùng định nghĩa"
+          ],
+          [
+            "Vị trí",
+            "Nam Rạch Chiếc, khu Đông; tiếp cận trục Song Hành",
+            "Đào Sư Tích, khu Nhà Bè"
+          ],
+          [
+            "Mặt bằng ví dụ",
+            "B3-2, tháp 8 tầng 3: 71,50/64,90 m² tim tường/thông thủy",
+            "B2-3.12 Basic: 69,00/63,42 m² tim tường/lọt lòng"
+          ],
+          [
+            "Bàn giao",
+            "Nguồn tin ngày 07/11 nêu căn đầu tiên từ quý III/2027; cần lịch theo căn",
+            "Cosmos Initia nêu khoảng quý III/2029; tư liệu Realness.vn ghi quý IV/2029"
+          ],
+          [
+            "Pháp lý và phụ lục",
+            "Mẫu hợp đồng để đối chiếu; cần hồ sơ giao dịch và danh mục bàn giao",
+            "Giới thiệu dự án chưa thay hồ sơ, phụ lục và điều kiện theo mã căn"
+          ],
+          [
+            "Hiệu suất khai thác",
+            "Phải tính chi phí còn phát sinh trong tháng không thu tiền",
+            "Cùng phương pháp; chưa đủ dữ liệu để xếp hạng lợi suất dự án"
+          ]
+        ],
+        "id": "comparison-20261226-37"
+      },
+      {
+        "type": "heading",
+        "title": "5. Mô hình độc lập: chi phí cố định chạy đủ 12 tháng",
+        "id": "comparison-20261226-38"
+      },
+      {
+        "type": "paragraph",
+        "body": "Bài đặt A/B là hai tài sản giả định, không gán cho The Privé hoặc TT Genesis. Kỳ tính gồm 12 tháng sau khi căn đã sẵn sàng khai thác, chưa gồm giai đoạn chờ bàn giao. Tổng vốn A là 6 tỷ đồng, B là 4,5 tỷ; đã coi gồm phần chi để sẵn sàng cho thuê. Mức vốn và tiền thuê dưới đây không phải báo giá hoặc dữ liệu thuê thực tế hai dự án.",
+        "id": "comparison-20261226-39"
+      },
+      {
+        "type": "paragraph",
+        "body": "A thu 23 triệu đồng cho mỗi tháng thu đủ; B thu 18 triệu. Cơ sở là mỗi bên thu đủ 10 tháng trong kỳ 12 tháng. Chi phí cố định giả định A ba triệu/tháng, B hai triệu/tháng, phát sinh đủ 12 tháng. Ngoài ra mỗi bên có khoản biến đổi quy ước 5% tiền thực thu. Các khoản này dùng để thử cấu trúc chi phí, không suy từ mức phí quản lý trong mẫu hợp đồng.",
+        "id": "comparison-20261226-40"
+      },
+      {
+        "type": "table",
+        "title": "Mô hình A/B độc lập; tiền tính bằng triệu đồng cho một kỳ 12 tháng",
+        "rows": [
+          [
+            "Chỉ tiêu",
+            "A",
+            "B"
+          ],
+          [
+            "Tổng vốn giả định",
+            "6.000",
+            "4.500"
+          ],
+          [
+            "Tiền thuê mỗi tháng thu đủ",
+            "23",
+            "18"
+          ],
+          [
+            "Số tháng thu đủ trong kỳ",
+            "10",
+            "10"
+          ],
+          [
+            "Tiền thuê thực thu",
+            "230",
+            "180"
+          ],
+          [
+            "Khoản biến đổi 5%",
+            "11,5",
+            "9"
+          ],
+          [
+            "Chi phí cố định đủ 12 tháng",
+            "36",
+            "24"
+          ],
+          [
+            "Thu nhập còn lại trước thuế và tài trợ",
+            "182,5",
+            "147"
+          ],
+          [
+            "Thu nhập/tổng vốn trong kỳ 12 tháng",
+            "3,04%",
+            "3,27%"
+          ],
+          [
+            "Nếu chỉ thu đủ 8 tháng: thu nhập còn lại",
+            "138,8",
+            "112,8"
+          ],
+          [
+            "Nếu chỉ thu đủ 8 tháng: thu nhập/tổng vốn",
+            "2,31%",
+            "2,51%"
+          ]
+        ],
+        "id": "comparison-20261226-41"
+      },
+      {
+        "type": "paragraph",
+        "body": "Công thức cơ sở là tiền thuê mỗi tháng × số tháng thu đủ × 95% rồi trừ chi phí cố định cả kỳ. A còn 23 × 10 × 95% − 36 = 182,5 triệu; B còn 18 × 10 × 95% − 24 = 147 triệu. A nhận nhiều tiền hơn nhưng tỷ số trên vốn thấp hơn. Các tỷ số là của kỳ vận hành 12 tháng theo giả định, chưa phản ánh hiệu quả từ ngày bắt đầu bỏ vốn hoặc giá trị tài sản cuối kỳ.",
+        "id": "comparison-20261226-42"
+      },
+      {
+        "type": "paragraph",
+        "body": "Nếu chỉ tính chi phí cố định A cho 10 tháng có thu, bảng sẽ trừ 30 triệu thay vì 36 triệu. Thu nhập bị ghi cao thêm sáu triệu, thành 188,5 triệu và tỷ suất khoảng 3,14%, thay vì 3,04%. Khoản sáu triệu là chi phí của hai tháng không thu vẫn đã nằm trong 36 triệu cả kỳ; không trừ thêm sáu triệu một lần nữa sau khi đã dùng 36 triệu.",
+        "id": "comparison-20261226-43"
+      },
+      {
+        "type": "paragraph",
+        "body": "Khi số tháng thu đủ giảm từ 10 xuống 8, khoản cố định vẫn là 36 và 24 triệu. Thu nhập A giảm 43,7 triệu, còn 138,8 triệu; B giảm 34,2 triệu, còn 112,8 triệu. Ở kịch bản không có tháng nào thu được tiền, mô hình vẫn âm 36 và 24 triệu do khoản cố định. Những kết quả đó chưa gồm thuế, lãi vay hoặc khoản chi đột xuất nên chưa là số tiền cuối cùng gia đình giữ lại.",
+        "id": "comparison-20261226-44"
+      },
+      {
+        "type": "paragraph",
+        "body": "Muốn A đạt cùng tỷ số chưa làm tròn của B trong kịch bản 10 tháng, A cần thu nhập 6.000 × (147 / 4.500) = 196 triệu. Giữ khoản cố định 36 triệu và tỷ lệ biến đổi 5%, tiền thuê cần khoảng (196 + 36) / (10 × 95%) = 24,42 triệu/tháng, cao hơn 23 triệu khoảng 6,2%. Đây là ngưỡng đem đi khảo sát, không phải bằng chứng thị trường trả được hoặc dự án cam kết mức thuê đó.",
+        "id": "comparison-20261226-45"
+      },
+      {
+        "type": "heading",
+        "title": "6. Dùng ngân sách chi phí để kiểm tra từng phương án",
+        "id": "comparison-20261226-46"
+      },
+      {
+        "type": "paragraph",
+        "body": "Khoản biến đổi 5% chỉ là cách quy ước; thực tế phí tìm khách có thể tính theo hợp đồng và không giảm đều với số tháng thu tiền. Chi phí cố định cũng có thể đổi giữa kỳ hoặc gồm khoản đóng trước. Cần lịch thanh toán để kiểm tra tiền mặt, đồng thời phân bổ đúng kỳ khi tính thu nhập. Tiền cọc hoàn lại không phải doanh thu; khoản khách hoàn phí cần ghi cùng khoản chi tương ứng để tránh đếm thiếu hoặc đếm hai lần.",
+        "id": "comparison-20261226-47"
+      },
+      {
+        "type": "paragraph",
+        "body": "Với The Privé, cần xác nhận loại căn và chuẩn diện tích tính phí, bên chịu phí trong hợp đồng thuê và phần trang bị còn thiếu. Với TT Genesis, cần chốt gói bàn giao cùng biểu phí, lịch bắt đầu thu và nghĩa vụ theo căn; thông tin chưa đủ không được thay bằng giả định miễn phí. Cả hai cần mẫu thuê tương đồng về nội thất, tầng, hướng, thời điểm và số tiền thực nhận, thay vì chỉ dùng giá rao.",
+        "id": "comparison-20261226-48"
+      },
+      {
+        "type": "paragraph",
+        "body": "Tổng vốn phải tách giá mua, thuế và phí đầu tư, khoản bảo trì phần chung nếu có, nội thất và chi phí để căn sẵn sàng. Khoản đã tính trong vốn không được trừ lặp như một khoản mua mới hằng năm; dự phòng thay thế cần ghi riêng với chi thực. Bài chưa tính thuế cho thuê, vay, biến động giá tài sản hoặc chiết khấu dòng tiền và không đưa ra IRR. Chưa đủ báo giá, hồ sơ và mẫu thuê thực nhận thì chưa kết luận The Privé hay TT Genesis có hiệu quả đầu tư cao hơn.",
+        "id": "comparison-20261226-49"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Chi phí cố định ba triệu và hai triệu có phải phí hai dự án không?",
+        "answer": "Không. Đó là đầu vào của A/B độc lập do tác giả đặt. Chúng không được gán cho The Privé hoặc TT Genesis và không suy từ mức phí quản lý trong mẫu hợp đồng."
+      },
+      {
+        "question": "Đã trừ 36 triệu cả năm có cần trừ thêm phí hai tháng trống không?",
+        "answer": "Không trong mô hình. Khoản cố định đã gồm đủ 12 tháng; hai tháng không thu tiền nằm trong kỳ đó. Chỉ thêm một khoản khác khi xác định đó là chi phí riêng chưa được tính."
+      },
+      {
+        "question": "Tỷ suất 3,04% và 3,27% có mô tả thời gian chờ nhận nhà không?",
+        "answer": "Không. Kỳ giả định bắt đầu sau khi căn sẵn sàng khai thác. Muốn đánh giá từ ngày mua phải đưa lịch chi, thời gian chờ, thuế, tài trợ và giá trị tài sản vào phân tích riêng."
+      },
+      {
+        "question": "Diện tích sử dụng gần nhau có làm chi phí và tiền thuê bằng nhau không?",
+        "answer": "Chưa đủ cơ sở. Cần cùng chuẩn diện tích, công năng, gói bàn giao, trách nhiệm trả phí và chứng cứ thuê theo khu vực. Diện tích chỉ là một đầu vào."
+      }
+    ]
+  },
+  {
+    "id": "staging-finance-20261226-lai-cham-tra",
+    "slug": "lai-cham-tra-goc-qua-han-the-prive-palm-river-20261226",
+    "legacySlugs": [],
+    "title": "Chậm trả khoản vay: tách gốc quá hạn và lãi chưa trả tại The Privé, Palm River",
+    "summary": "Với dư nợ giả định 3 tỷ đồng, chỉ 12,5 triệu đồng gốc bị chuyển quá hạn và 25 triệu đồng lãi chưa trả, không thể áp lãi quá hạn lên toàn bộ 3 tỷ đồng. Bảng tính 20 ngày tách riêng từng số dư, phần phát sinh do trả chậm và lãi vẫn chạy trên gốc trong hạn.",
+    "topic": "finance",
+    "contentType": "analysis",
+    "status": "staging",
+    "workflow_status": "staging",
+    "originalUrl": "https://staging.realness.vn/phan-tich/lai-cham-tra-goc-qua-han-the-prive-palm-river-20261226/",
+    "sourceName": "Nhã Phương",
+    "authorName": "Nhã Phương",
+    "authorId": "nha-phuong",
+    "readingTime": "9 phút",
+    "sourceRefs": [
+      "https://realness.vn/du-an/the-prive/",
+      "https://realness.vn/du-an/palm-river/",
+      "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/86-vbhn-nhnn.pdf",
+      "https://congbaocdn.chinhphu.vn/180507251028987904/2026/7/13/469916-1783917088_v1_1783927034_signed.pdf",
+      "https://baochinhphu.vn/thu-tu-thu-no-voi-khoan-vay-giai-ngan-nhieu-lan-102261021111951237.htm"
+    ],
+    "publishedAt": "26/12/2026",
+    "modifiedAt": "26/12/2026",
+    "relatedEntityIds": [
+      "the-prive",
+      "palm-river"
+    ],
+    "parentProjectSlug": "the-prive",
+    "parentProjectName": "The Privé & Palm River",
+    "disclosure": "Đây là tình huống khoản vay giả định đã phát sinh nghĩa vụ trả gốc và lãi, không phải hồ sơ chậm trả thực tế tại hai dự án. Mức lãi và số dư trong bảng không phải điều kiện đang áp dụng của ngân hàng hoặc chủ đầu tư.",
+    "canonical": true,
+    "heroImage": "/assets/the-prive/gia-ban-chinh-sach.jpg",
+    "heroImageUrl": "https://staging.realness.vn/assets/the-prive/gia-ban-chinh-sach.jpg",
+    "secondaryImageUrl": "https://staging.realness.vn/assets/palm-river/uploads/2026/10/palm-river-gia-ban-chinh-sach.png",
+    "images": [
+      {
+        "src": "/assets/the-prive/gia-ban-chinh-sach.jpg",
+        "alt": "Tư liệu chính sách The Privé có ưu đãi lãi 0 phần trăm trong 24 tháng và ân hạn gốc 5 năm",
+        "caption": "Ảnh chính sách The Privé có nhãn 0% và ân hạn gốc. Ảnh không quy định lãi chậm trả, số dư chuyển quá hạn hoặc trách nhiệm hỗ trợ khi vi phạm; không dùng ảnh để suy ra điều khoản phạt.",
+        "url": "https://staging.realness.vn/assets/the-prive/gia-ban-chinh-sach.jpg",
+        "cleanUrl": "/assets/the-prive/gia-ban-chinh-sach.jpg",
+        "aspectRatio": "2:3"
+      },
+      {
+        "src": "/assets/palm-river/uploads/2026/10/palm-river-gia-ban-chinh-sach.png",
+        "alt": "Tư liệu chính sách Palm River giới thiệu ưu đãi lãi 0 phần trăm trong 24 tháng và ân hạn gốc 5 năm",
+        "caption": "Tư liệu Palm River cũng giới thiệu ưu đãi lãi và ân hạn. Tình huống trả chậm trong bài được đặt riêng khi đã có nghĩa vụ trả gốc, lãi; không nói một khoản vay đang được ân hạn đã tự phát sinh gốc đến hạn.",
+        "url": "https://staging.realness.vn/assets/palm-river/uploads/2026/10/palm-river-gia-ban-chinh-sach.png",
+        "cleanUrl": "/assets/palm-river/uploads/2026/10/palm-river-gia-ban-chinh-sach.png",
+        "aspectRatio": "2:3"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "heading",
+        "id": "finance-20261226-01",
+        "title": "1. Ảnh ưu đãi không thay cho điều khoản thu nợ"
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261226-02",
+        "body": "Tư liệu chính sách The Privé và Palm River đều có nhãn ưu đãi lãi 0% trong 24 tháng, tách riêng ân hạn gốc 5 năm. Những nhãn này chưa cho biết xử lý thế nào khi có khoản phải trả bị trễ, điều kiện duy trì hỗ trợ hoặc số tiền ngân hàng chuyển quá hạn. Bài chưa xác minh hiệu lực hiện tại của ảnh hay hồ sơ tín dụng cụ thể của người mua tại hai dự án."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261226-03",
+        "body": "Phép thử dưới đây đặt tại một thời điểm người vay đã phải trả cả gốc và lãi theo hợp đồng. Không coi thời điểm đó là một kỳ đang được ân hạn hoặc được bên khác trả thay đầy đủ. Số gốc 12,5 triệu đồng và lãi kỳ trước 25 triệu đồng là hai đầu vào riêng; không suy ra từ nhãn ưu đãi, cũng không xác nhận có khách hàng tại hai dự án đang chậm trả."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261226-04",
+        "body": "Khi đọc báo nợ, câu hỏi đầu tiên là phần nào đã đến hạn, phần nào đã chuyển quá hạn và từ ngày nào. Lấy lãi suất quá hạn nhân toàn bộ số vay ban đầu có thể thổi phồng số tiền phải trả. Ngược lại, chỉ tính khoản lãi tăng thêm trên phần trễ mà bỏ qua tiền gốc, lãi cũ đến hạn sẽ làm thiếu ngân sách thanh toán."
+      },
+      {
+        "type": "heading",
+        "id": "finance-20261226-05",
+        "title": "2. Phạm vi pháp lý cần đối chiếu"
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261226-06",
+        "body": "Đối chiếu ngày 26/12/2026, khoản 4 Điều 13 Thông tư 39/2016/TT-NHNN trong Văn bản hợp nhất 86/VBHN-NHNN phân biệt: lãi chậm trả trên số lãi chưa trả theo thỏa thuận không vượt 10%/năm; lãi trên gốc đã chuyển quá hạn không vượt 150% lãi trong hạn tại thời điểm chuyển. Đây là giới hạn, không phải mức tự động cho mọi hồ sơ. Điều 20 yêu cầu thông báo số gốc, thời điểm chuyển quá hạn và mức lãi áp dụng."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261226-07",
+        "body": "Điều 4 Thông tư 29/2026/TT-NHNN sửa khoản 4 Điều 18 về thứ tự thu nợ đối với khoản nợ quá hạn. Thông tư có hiệu lực từ 15/08/2026 và có quy định chuyển tiếp tại Điều 10 cho hợp đồng ký trước đó. Vì vậy, khi có thanh toán một phần cần đối chiếu ngày ký, nội dung thỏa thuận và bảng phân bổ thực tế, không tự chọn khoản lãi hoặc gốc đã được thanh toán chỉ từ nội dung chuyển khoản."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261226-08",
+        "body": "Hướng dẫn của Ngân hàng Nhà nước được Báo Điện tử Chính phủ đăng ngày 21/10/2026 làm rõ nguyên tắc thu gốc trước, lãi sau áp dụng cho khoản nợ quá hạn, không gộp cả nghĩa vụ đến hạn hoặc chưa đến hạn. Phân tích này không coi toàn bộ dư nợ là quá hạn, không mô phỏng thu hồi trước hạn toàn khoản và không xác định nhóm nợ của khách hàng."
+      },
+      {
+        "type": "heading",
+        "id": "finance-20261226-09",
+        "title": "3. Ba số dư, ba dòng tính lãi"
+      },
+      {
+        "type": "table",
+        "id": "finance-20261226-10",
+        "caption": "Đầu vào giả định tại thời điểm bắt đầu 20 ngày theo dõi; triệu đồng",
+        "headers": [
+          "Khoản mục",
+          "Số tiền / mức lãi",
+          "Quy ước"
+        ],
+        "rows": [
+          [
+            "Tổng gốc đang còn nợ",
+            "3.000",
+            "Số dư tại thời điểm xét, không phải toàn bộ đã quá hạn"
+          ],
+          [
+            "Gốc đã chuyển quá hạn",
+            "12,5",
+            "Giả định có thông báo chuyển từ đầu khoảng tính"
+          ],
+          [
+            "Gốc còn trong hạn",
+            "2.987,5",
+            "3.000 − 12,5; chưa phát sinh kỳ gốc kế tiếp"
+          ],
+          [
+            "Lãi kỳ trước chưa trả",
+            "25",
+            "Khoản đã đến hạn riêng; không nhập vào gốc"
+          ],
+          [
+            "Lãi trên gốc trong hạn",
+            "10%/năm",
+            "Giữ nguyên suốt khoảng tính"
+          ],
+          [
+            "Lãi trên gốc quá hạn",
+            "15%/năm",
+            "Giả định thỏa thuận ở mức 150% × 10%"
+          ],
+          [
+            "Lãi chậm trả trên lãi",
+            "10%/năm",
+            "Giả định thỏa thuận ở mức này, không tự mặc định từ trần"
+          ],
+          [
+            "Thời gian và phương pháp",
+            "20 ngày; ngày thực tế/365",
+            "Lãi đơn; chưa thanh toán, không cơ cấu hạn hoặc phí khác"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261226-11",
+        "body": "Công thức chung là số dư chịu lãi × mức lãi năm × số ngày/365. Dư nợ 3 tỷ đồng đã bao gồm phần 12,5 triệu đồng gốc quá hạn; không cộng thêm 12,5 triệu đồng vào 3 tỷ đồng. Khoản lãi cũ 25 triệu đồng được theo dõi riêng để tính lãi chậm trả, không chuyển thành một khoản gốc mới trong mô hình."
+      },
+      {
+        "type": "table",
+        "id": "finance-20261226-12",
+        "caption": "Nếu các số dư không đổi; lãi phát sinh trong từng khoảng, đơn vị triệu đồng",
+        "headers": [
+          "Số ngày",
+          "Lãi gốc quá hạn 12,5",
+          "Lãi chậm trả trên lãi 25",
+          "Lãi gốc trong hạn 2.987,5",
+          "Tổng lãi mới"
+        ],
+        "rows": [
+          [
+            "5",
+            "0,025685",
+            "0,034247",
+            "4,092466",
+            "4,152397"
+          ],
+          [
+            "10",
+            "0,051370",
+            "0,068493",
+            "8,184932",
+            "8,304795"
+          ],
+          [
+            "20",
+            "0,102740",
+            "0,136986",
+            "16,369863",
+            "16,609589"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261226-13",
+        "body": "Trong 20 ngày, lãi trên gốc quá hạn là 0,102740 triệu đồng; lãi chậm trả trên số lãi cũ là 0,136986 triệu đồng. Phần gốc còn trong hạn phát sinh thêm 16,369863 triệu đồng, nên tổng lãi mới trong khoảng là 16,609589 triệu đồng. Khoản tổng này không gồm 25 triệu đồng lãi cũ, không gồm gốc đến hạn và không có nghĩa tất cả lãi mới đều phải thu đúng ngày thứ 20."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261226-14",
+        "body": "Riêng lãi gắn với hai nghĩa vụ đã trễ là 0,239726 triệu đồng, khoảng 239.726 đồng. Nếu người vay trả đúng 12,5 triệu đồng gốc và 25 triệu đồng lãi cũ ngay đầu khoảng, phần 2.987,5 triệu đồng còn trong hạn vẫn phát sinh lãi. Vì thế 16,609589 triệu đồng không phải toàn bộ chi phí tăng thêm do chậm trả; trong đối chiếu này, phần tăng so với trả đúng hạn là 0,239726 triệu đồng."
+      },
+      {
+        "type": "heading",
+        "id": "finance-20261226-15",
+        "title": "4. Hai cách tính dễ làm sai ngân sách"
+      },
+      {
+        "type": "table",
+        "id": "finance-20261226-16",
+        "caption": "Cùng khoảng 20 ngày; chỉ áp dụng cho bộ đầu vào trong bài",
+        "headers": [
+          "Cách tính",
+          "Kết quả (triệu đồng)",
+          "Ý nghĩa"
+        ],
+        "rows": [
+          [
+            "3.000 × 15% × 20/365",
+            "24,657534",
+            "Sai nếu chỉ 12,5 gốc bị chuyển quá hạn"
+          ],
+          [
+            "12,5 × 15% × 20/365",
+            "0,102740",
+            "Toàn bộ lãi của gốc quá hạn trong 20 ngày"
+          ],
+          [
+            "12,5 × (15% − 10%) × 20/365",
+            "0,034247",
+            "Chỉ là phần chênh lãi suất trên cùng số gốc"
+          ],
+          [
+            "25 × 10% × 20/365",
+            "0,136986",
+            "Lãi chậm trả tính riêng trên số lãi cũ"
+          ],
+          [
+            "Gốc trễ 12,5 + lãi cũ 25 + hai dòng lãi do trễ",
+            "37,739726",
+            "Số cộng của nhóm nghĩa vụ trễ; chưa gồm lãi mới của gốc trong hạn"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261226-17",
+        "body": "Mức 150% của lãi trong hạn 10% là 15%/năm, không phải 150%/năm. Trong bảng, 15% đã là toàn bộ mức áp cho gốc quá hạn: không thu thêm 10% trên cùng 12,5 triệu đồng cho cùng 20 ngày. Nếu đã tính lãi 10% trên cả 3 tỷ đồng rồi cộng tiếp toàn bộ lãi 15% trên 12,5 triệu đồng thì phần gốc này bị tính trùng."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261226-18",
+        "body": "Con số 0,034247 triệu đồng chỉ là chênh giữa 15% và 10% trên gốc trễ, không thay cho 0,102740 triệu đồng lãi thực tính theo mức 15%. Cũng không thể bỏ khoản 0,136986 triệu đồng lãi chậm trả trên số lãi cũ nếu thỏa thuận của mô hình áp dụng khoản đó. Khi lập ngân sách, phải phân biệt số tiền tăng thêm do trễ với tổng nghĩa vụ đã trễ còn phải hoàn trả."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261226-19",
+        "body": "Số cộng 37,739726 triệu đồng trong dòng cuối chưa phải báo giá tất toán hoặc xác nhận đã đủ tiền khắc phục toàn bộ tình trạng chậm trả. Ngân hàng còn phải đối chiếu số ngày, các khoản thực đến hạn, khoản đã ghi có, lãi trong hạn đến kỳ thu và điều kiện hợp đồng. Bài không thay thế thông báo thu nợ của một hồ sơ cụ thể."
+      },
+      {
+        "type": "heading",
+        "id": "finance-20261226-20",
+        "title": "5. Trả một phần thì chia khoảng tính theo số dư mới"
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261226-21",
+        "body": "Đặt tiếp tình huống riêng: sau 10 ngày đầu, người vay trả 10 triệu đồng và ngân hàng xác nhận phân bổ toàn bộ vào gốc quá hạn. Trong 10 ngày sau, gốc quá hạn còn 2,5 triệu đồng; số lãi cũ 25 triệu đồng vẫn chưa được trả. Giả định này chỉ dùng để tính toán sau khi đã biết cách phân bổ, không khẳng định mọi khoản chuyển 10 triệu đồng đều được hạch toán như vậy."
+      },
+      {
+        "type": "table",
+        "id": "finance-20261226-22",
+        "caption": "So sánh cùng tổng thời gian 20 ngày, đơn vị triệu đồng",
+        "headers": [
+          "Khoản mục",
+          "Không trả giữa khoảng",
+          "Trả 10 gốc sau 10 ngày"
+        ],
+        "rows": [
+          [
+            "Lãi gốc quá hạn 10 ngày đầu",
+            "0,051370",
+            "0,051370"
+          ],
+          [
+            "Lãi gốc quá hạn 10 ngày sau",
+            "0,051370",
+            "0,010274"
+          ],
+          [
+            "Tổng lãi gốc quá hạn",
+            "0,102740",
+            "0,061644"
+          ],
+          [
+            "Lãi chậm trả trên 25 lãi cũ",
+            "0,136986",
+            "0,136986"
+          ],
+          [
+            "Gốc quá hạn còn phải trả",
+            "12,5",
+            "2,5"
+          ],
+          [
+            "Lãi gốc quá hạn giảm được",
+            "0",
+            "0,041096"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261226-23",
+        "body": "Lãi gốc quá hạn sau thanh toán một phần là 12,5 × 15% × 10/365 + 2,5 × 15% × 10/365 = 0,061644 triệu đồng, giảm khoảng 41.096 đồng so với không trả giữa khoảng. Mức giảm chỉ thuộc 10 triệu đồng gốc đã trả trong 10 ngày cuối, không áp ngược cho 10 ngày đầu. Lãi chậm trả trên 25 triệu đồng chưa trả vẫn chạy đủ 20 ngày theo giả định."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261226-24",
+        "body": "Khoản trả gốc 10 triệu đồng làm tổng gốc còn nợ giảm từ 3.000 xuống 2.990 triệu đồng, trong đó vẫn có 2.987,5 triệu đồng trong hạn và 2,5 triệu đồng quá hạn. Không chuyển số gốc quá hạn đã trả sang số gốc trong hạn, cũng không tự coi số lãi 25 triệu đồng đã được xóa. Khi số tiền được phân bổ vào nhiều khoản hoặc có thêm kỳ thu mới, cần chia lại từng khoảng ngày với số dư tương ứng."
+      },
+      {
+        "type": "heading",
+        "id": "finance-20261226-25",
+        "title": "6. Những dòng cần kiểm tra trên hồ sơ vay mua căn hộ"
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261226-26",
+        "body": "Với khoản vay liên quan The Privé hoặc Palm River, cần đối chiếu hợp đồng tín dụng, khế ước, lịch thu nợ và thông báo chuyển quá hạn: nghĩa vụ nào đến hạn, số gốc nào bị chuyển, ngày bắt đầu và các mức lãi thực được thỏa thuận. Cùng lúc, đọc thỏa thuận hỗ trợ để biết ưu đãi còn hiệu lực trong tình huống đó hay không. Ảnh 0% không tự chứng minh được miễn lãi chậm trả, cũng không tự chứng minh ưu đãi bị thu hồi."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261226-27",
+        "body": "Khi đã chuyển tiền, phải kiểm tra ngày ghi có và cách ngân hàng phân bổ trên bảng dư nợ cập nhật. Một lệnh chuyển khoản chưa hạch toán chưa đủ để giảm số ngày chịu lãi trong phép tính. Nếu cần đổi lịch trả, việc được xem xét không đồng nghĩa đã được chấp thuận; không sửa trạng thái quá hạn trong bảng cá nhân khi chưa có xác nhận tương ứng."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261226-28",
+        "body": "Mô hình cố ý giữ một kỳ gốc và một khoản lãi cũ không đổi để nhìn rõ công thức. Nó không mô phỏng lãi suất điều chỉnh, phí khác, nhiều lần giải ngân, thu hồi nợ trước hạn hoặc phân loại nợ. Số tiền minh họa nhỏ không phải lý do coi việc trả chậm là ít ảnh hưởng: đánh giá hồ sơ phải dựa vào nghĩa vụ và trạng thái ngân hàng thực ghi nhận."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Lãi quá hạn bằng 150% có nghĩa là 150%/năm?",
+        "answer": "Không. Trong mô hình, 150% nhân lãi trong hạn 10%/năm cho mức 15%/năm. Mức pháp lý là giới hạn; lãi thực áp dụng cần căn cứ thỏa thuận và thông báo chuyển quá hạn."
+      },
+      {
+        "question": "Vì sao không lấy 3 tỷ đồng nhân lãi quá hạn?",
+        "answer": "Mô hình chỉ có 12,5 triệu đồng gốc bị chuyển quá hạn; 2.987,5 triệu đồng còn trong hạn. Mỗi số dư phải dùng đúng mức lãi và khoảng ngày, không tính trùng trên phần gốc quá hạn."
+      },
+      {
+        "question": "Có ưu đãi 0% thì được miễn lãi chậm trả?",
+        "answer": "Chưa thể kết luận từ ảnh ưu đãi. Cần đọc hợp đồng tín dụng và thỏa thuận hỗ trợ của đúng hồ sơ. Bài không xác nhận điều kiện miễn hoặc thu hồi ưu đãi tại The Privé hay Palm River."
+      }
+    ]
+  },
+  {
+    "id": "staging-macro-20261226-vlasta-premier-lotte",
+    "slug": "vlasta-premier-thu-thiem-4-co-cau-von-lotte-phat-dat-20261226",
+    "legacySlugs": [],
+    "title": "Vlasta Premier: cầu Thủ Thiêm 4 và cơ cấu vốn Lotte–Phát Đạt",
+    "summary": "Hợp tác Lotte–Phát Đạt bổ sung một tổ hợp văn phòng, thương mại và nhà ở tại Thủ Thiêm. Với Vlasta Premier trên đường Đào Trí, triển vọng tiếp cận hoạt động kinh tế mới cần được đọc cùng tiến độ cầu Thủ Thiêm 4 và cơ cấu sản phẩm trong tổ hợp.",
+    "topic": "macro",
+    "contentType": "analysis",
+    "status": "staging",
+    "workflow_status": "staging",
+    "originalUrl": "https://staging.realness.vn/phan-tich/vlasta-premier-thu-thiem-4-co-cau-von-lotte-phat-dat-20261226/",
+    "sourceName": "Hải Đăng",
+    "authorName": "Hải Đăng",
+    "authorId": "hai-dang",
+    "readingTime": "8 phút đọc",
+    "sourceRefs": [
+      "https://baoxaydung.vn/tphcm-chon-nhieu-nha-thau-tu-van-du-an-cau-thu-thiem-4-19226111210320406.htm",
+      "https://1thegioi.vn/tp-hcm-du-kien-khoi-cong-7-du-an-hon-246-000-ti-dong-trong-thang-12-263055.html",
+      "https://www.phatdat.com.vn/en/news/lotte-and-phat-dat-commence-construction-of-lotte-eco-smart-city-thu-thiem",
+      "https://www.phatdat.com.vn/en/news/phat-dat-and-lotte-eco-smart-city-thu-thiem-turning-an-ma-deal-into-tangible-value",
+      "https://www.phatdat.com.vn/en/news/phat-dat-clarifies-land-related-financial-obligations-for-lotte-eco-smart-city-thu-thiem",
+      "https://realness.vn/du-an/vlasta-premier/"
+    ],
+    "publishedAt": "26/12/2026",
+    "modifiedAt": "26/12/2026",
+    "relatedEntityIds": [
+      "vlasta-premier"
+    ],
+    "parentProjectSlug": "vlasta-premier",
+    "parentProjectName": "Vlasta Premier",
+    "disclosure": "",
+    "canonical": true,
+    "heroImage": "/assets/vlasta-premier/media/vlasta-media-19-4c3af68ac8.jpg",
+    "heroImageUrl": "https://staging.realness.vn/assets/vlasta-premier/media/vlasta-media-19-4c3af68ac8.jpg",
+    "secondaryImageUrl": "https://staging.realness.vn/assets/vlasta-premier/media/vlasta-media-02-f4972082d3.jpg",
+    "images": [
+      {
+        "src": "/assets/vlasta-premier/media/vlasta-media-19-4c3af68ac8.jpg",
+        "alt": "Sơ đồ vị trí Vlasta Premier tại Đào Trí và các trục kết nối khu Nam với Thủ Thiêm",
+        "caption": "Sơ đồ kết nối trong tư liệu Vlasta Premier. Cầu Thủ Thiêm 4 được ghi là quy hoạch, cầu Phú Mỹ 2 là tương lai; các ký hiệu cầu, metro và vòng khoảng cách trên hình không xác nhận trạng thái khai thác của từng công trình hoặc thời gian đi thực tế.",
+        "url": "https://staging.realness.vn/assets/vlasta-premier/media/vlasta-media-19-4c3af68ac8.jpg",
+        "cleanUrl": "/assets/vlasta-premier/media/vlasta-media-19-4c3af68ac8.jpg",
+        "aspectRatio": "16:9"
+      },
+      {
+        "src": "/assets/vlasta-premier/media/vlasta-media-02-f4972082d3.jpg",
+        "alt": "Phối cảnh tổng thể cụm tháp Vlasta Premier, khối đế và không gian ven sông Đào Trí",
+        "caption": "Phối cảnh tổng thể Vlasta Premier với cụm tháp, khối đế và bối cảnh ven sông. Hình giới thiệu kiến trúc và quy hoạch, không phản ánh hiện trạng đường Đào Trí hoặc tiến độ xây dựng.",
+        "url": "https://staging.realness.vn/assets/vlasta-premier/media/vlasta-media-02-f4972082d3.jpg",
+        "cleanUrl": "/assets/vlasta-premier/media/vlasta-media-02-f4972082d3.jpg",
+        "aspectRatio": "16:9"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "heading",
+        "title": "1. Từ Đào Trí tới Thủ Thiêm: xác định đúng đoạn kết nối còn chờ",
+        "id": "macro-20261226-01"
+      },
+      {
+        "type": "paragraph",
+        "body": "Vlasta Premier được giới thiệu trên đường Đào Trí, khu Phú Thuận, TP.HCM. Từ địa chỉ này, kết nối với Thủ Thiêm cần được xem thành một hành trình gồm đường địa phương, trục tiếp cận cầu và đường tới điểm đến bên kia sông. Sơ đồ dự án giúp nhận diện vị trí tương đối của các khu vực, nhưng các vòng khoảng cách không mô tả chiều dài chạy xe hay thời gian qua nút giao. [6]",
+        "id": "macro-20261226-02"
+      },
+      {
+        "type": "paragraph",
+        "body": "Báo Xây dựng ngày 12/11/2026 ghi nhận đã chọn nhà thầu một số gói tư vấn của dự án thành phần bồi thường, hỗ trợ và tái định cư cầu Thủ Thiêm 4. Tuyến dài khoảng 2,16km, thiết kế tám làn, nối khu vực Nguyễn Văn Linh–cầu Tân Thuận 2 với Nguyễn Cơ Thạch tại Thủ Thiêm. Nguồn nêu kế hoạch khởi công cuối năm 2026, phấn đấu hoàn thành quý IV/2028. Đây là mốc kế hoạch trong bản tin tháng 11. [1]",
+        "id": "macro-20261226-03"
+      },
+      {
+        "type": "paragraph",
+        "body": "Bản tin Một Thế Giới ngày 12/12 cho biết cầu Thủ Thiêm 4 còn được hoàn tất thủ tục và chưa nằm trong danh mục bảy dự án dự kiến khởi công ngày 31/12 lần đó. Thông tin này có phạm vi là danh mục tại thời điểm công bố; chưa xác lập một ngày khởi công thay thế hoặc kết luận về mọi hoạt động chuẩn bị sau ngày 12/12. [2]",
+        "id": "macro-20261226-04"
+      },
+      {
+        "type": "paragraph",
+        "body": "Đối với người làm việc tại Thủ Thiêm nhưng cân nhắc nơi ở bên phía Phú Thuận, lợi ích của cầu mới nằm ở khả năng thay đổi hướng đi qua sông. Mức cải thiện phụ thuộc cả đoạn từ Đào Trí tới đầu cầu và đoạn từ Nguyễn Cơ Thạch tới tòa nhà làm việc. Vì vậy, khi chưa có dữ liệu vận hành tuyến mới, hành trình đang sử dụng vẫn là cơ sở để lập ngân sách thời gian đi làm.",
+        "id": "macro-20261226-05"
+      },
+      {
+        "type": "heading",
+        "title": "2. Quy hoạch Vlasta Premier và phạm vi phục vụ của một địa chỉ ven sông",
+        "id": "macro-20261226-06"
+      },
+      {
+        "type": "paragraph",
+        "body": "Hồ sơ Vlasta Premier giới thiệu quỹ đất khoảng 9.016,5m²; phối cảnh thể hiện cụm tháp trên khối đế trong bối cảnh ven sông Đào Trí. Bố cục này đặt việc tiếp cận dự án, điểm đón trả và chỗ đỗ xe vào cùng bài toán với đường đi bên ngoài. Đối với nhóm đi làm hằng ngày, khoảng thời gian rời căn hộ tới lúc nhập vào trục chính có thể ảnh hưởng đáng kể tới trải nghiệm sử dụng, dù hai dự án cùng được giới thiệu là gần một cây cầu. [6]",
+        "id": "macro-20261226-07"
+      },
+      {
+        "type": "paragraph",
+        "body": "Một hộ gia đình có thể có hai người làm ở hai khu vực khác nhau. Khi đó, lựa chọn Phú Thuận cần xét tổng số chuyến đi của cả hộ, cùng trường học và dịch vụ thường sử dụng. Kịch bản một người làm tại Thủ Thiêm và một người làm ở khu Nam có tiêu chí khác với hộ cùng làm việc trong lõi Thủ Thiêm. Đánh giá theo hộ giúp chỉ rõ nhóm nào có thể quan tâm tới Vlasta Premier khi mạng giao thông thay đổi.",
+        "id": "macro-20261226-08"
+      },
+      {
+        "type": "paragraph",
+        "body": "Sản phẩm cạnh tranh cũng cần đặt trong cùng điều kiện sử dụng: diện tích phù hợp, số phòng ngủ, nội thất, phí quản lý, đỗ xe và lịch nhận nhà. Vị trí ven sông có thể đáp ứng một sở thích cư trú, trong khi hiệu quả đi làm phụ thuộc mạng đường thực tế. Hai yếu tố này cần được đo riêng trước khi cộng vào tổng chi phí mà người ở chấp nhận.",
+        "id": "macro-20261226-09"
+      },
+      {
+        "type": "heading",
+        "title": "3. Đọc đúng vốn và sản phẩm trong hợp tác Lotte–Phát Đạt",
+        "id": "macro-20261226-10"
+      },
+      {
+        "type": "paragraph",
+        "body": "Theo công bố ngày 23/10/2026 của Phát Đạt, Lotte Eco Smart City Thủ Thiêm đã tổ chức khởi công trên khu đất khoảng 7,45ha, gồm sáu lô tại phân khu 2A. Tổng mức đầu tư giới thiệu khoảng 60.000 tỷ đồng. Tổ hợp dự kiến kết hợp văn phòng hạng A, thương mại, dịch vụ, lưu trú và nhà ở. Lotte tham gia qua các doanh nghiệp của tập đoàn Hàn Quốc. [3]",
+        "id": "macro-20261226-11"
+      },
+      {
+        "type": "paragraph",
+        "body": "Bài công bố ngày 27/11 nêu Phát Đạt sở hữu 35% vốn điều lệ Lotte Properties HCMC. Các khối nhà ở 2-2, 2-4 và 2-6 được hai bên cùng phát triển; Phát Đạt phụ trách hai tháp thương mại, dịch vụ và văn phòng 2-1, 2-3, cùng khối đế bốn tầng và tầng hầm, với tổng diện tích sàn khoảng 219.722m². Đây là phạm vi xây dựng hỗn hợp, chưa phải diện tích văn phòng thuần cho thuê. [4]",
+        "id": "macro-20261226-12"
+      },
+      {
+        "type": "paragraph",
+        "body": "Ba đại lượng vốn và diện tích có phạm vi khác nhau",
+        "id": "macro-20261226-13"
+      },
+      {
+        "type": "paragraph",
+        "body": "Đại lượng: Khoảng 60.000 tỷ đồng · Phạm vi được công bố: Tổng mức đầu tư của cả tổ hợp. [3] · Cách sử dụng trong phân tích: Theo dõi quy mô kế hoạch; chưa thể coi là toàn bộ vốn ngoại đã giải ngân.",
+        "id": "macro-20261226-14"
+      },
+      {
+        "type": "paragraph",
+        "body": "Đại lượng: 35% · Phạm vi được công bố: Tỷ lệ vốn điều lệ của Phát Đạt tại doanh nghiệp dự án. [4] · Cách sử dụng trong phân tích: Mô tả sở hữu; không nhân trực tiếp với tổng mức đầu tư để tính vốn thực góp.",
+        "id": "macro-20261226-15"
+      },
+      {
+        "type": "paragraph",
+        "body": "Đại lượng: Khoảng 219.722m² · Phạm vi được công bố: Sàn của các hạng mục hỗn hợp do Phát Đạt phụ trách. [4] · Cách sử dụng trong phân tích: Cần tách chức năng và diện tích cho thuê trước khi ước lượng lao động văn phòng.",
+        "id": "macro-20261226-16"
+      },
+      {
+        "type": "paragraph",
+        "body": "Tổng mức đầu tư, vốn điều lệ và khoản tiền thực góp phản ánh những lớp thông tin khác nhau. Một dự án có thể sử dụng thêm tín dụng và các nguồn tài trợ theo tiến độ triển khai. Vì thế, phép nhân tỷ lệ sở hữu với tổng mức đầu tư chỉ tạo ra một con số số học, chưa chứng minh quy mô dòng vốn ngoại đã đi vào công trường. Để xác định dòng tiền thực hiện cần hồ sơ góp vốn và tài trợ tương ứng từng kỳ.",
+        "id": "macro-20261226-17"
+      },
+      {
+        "type": "paragraph",
+        "body": "Về điều kiện triển khai, thông tin Phát Đạt công bố ngày 30/11 khẳng định doanh nghiệp dự án đã thanh toán đầy đủ, đúng hạn các nghĩa vụ đất đai theo quyết định và thông báo của cơ quan có thẩm quyền. Cùng văn bản, doanh nghiệp nêu việc xem xét kiến nghị rà soát của Kiểm toán Nhà nước thuộc thẩm quyền thành phố và cơ quan liên quan. Đây là thông tin do doanh nghiệp công bố, cần giữ đúng phạm vi thay vì suy rộng thành kết luận mọi thủ tục đã khép lại. [5]",
+        "id": "macro-20261226-18"
+      },
+      {
+        "type": "heading",
+        "title": "4. Từ diện tích văn phòng tới nhu cầu cư trú ở phía Nam",
+        "id": "macro-20261226-19"
+      },
+      {
+        "type": "paragraph",
+        "body": "Để chuyển quy mô tổ hợp thành nhu cầu ở có thể khảo sát, mắt xích tiếp theo là diện tích được đưa vào sử dụng và doanh nghiệp thuê thực tế. Tổng diện tích sàn gồm tầng hầm, khối đế và nhiều chức năng sẽ khác với diện tích bố trí chỗ làm việc. Ngay cả khi có diện tích văn phòng cho thuê, cần biết mức lấp đầy và cách tổ chức làm việc của khách thuê trước khi ước tính nhân sự hiện diện thường xuyên.",
+        "id": "macro-20261226-20"
+      },
+      {
+        "type": "paragraph",
+        "body": "Nhân sự tại một tổ hợp có vốn Hàn Quốc có thể gồm nhiều quốc tịch và người lao động trong nước. Nhóm cần chuyển chỗ ở còn phụ thuộc nơi cư trú sẵn có, thời hạn công tác, trợ cấp và lựa chọn của gia đình. Với Vlasta Premier, tập khách có thể khảo sát là người thực sự muốn sống ở Phú Thuận và chấp nhận hành trình tới Thủ Thiêm; quốc tịch chủ đầu tư chưa xác định được tập khách đó.",
+        "id": "macro-20261226-21"
+      },
+      {
+        "type": "paragraph",
+        "body": "Tổ hợp Lotte còn phát triển nhà ở và lưu trú ngay trong lõi Thủ Thiêm. Khi khảo sát lựa chọn cư trú, cần đưa cả nguồn cung tại chỗ vào tập so sánh. Một số người ưu tiên đi bộ gần văn phòng; người khác có thể chọn nơi ở phía Nam vì trường học, công việc của thành viên còn lại hoặc ngân sách. Cầu mới, khi được khai thác, có thể mở rộng tập lựa chọn, nhưng cạnh tranh giữa các địa chỉ vẫn phụ thuộc sản phẩm và tổng chi phí.",
+        "id": "macro-20261226-22"
+      },
+      {
+        "type": "paragraph",
+        "body": "Theo dõi hai dự án bằng các mốc có thể kiểm chứng",
+        "id": "macro-20261226-23"
+      },
+      {
+        "type": "paragraph",
+        "body": "Mắt xích: Tuyến qua sông · Dữ liệu tiếp theo: Tiến độ xây lắp, tổ chức giao thông và hướng lên xuống cầu được công bố. · Hàm ý đối với Vlasta Premier: Cập nhật hành trình từ Đào Trí tới đúng tòa nhà làm việc.",
+        "id": "macro-20261226-24"
+      },
+      {
+        "type": "paragraph",
+        "body": "Mắt xích: Hoạt động của tổ hợp · Dữ liệu tiếp theo: Hạng mục hoàn thành, diện tích bàn giao cho khách thuê và thời điểm vận hành. · Hàm ý đối với Vlasta Premier: Xác định thời gian bắt đầu khảo sát nhóm nhân sự có nhu cầu nơi ở.",
+        "id": "macro-20261226-25"
+      },
+      {
+        "type": "paragraph",
+        "body": "Mắt xích: Quyết định của người ở · Dữ liệu tiếp theo: Ngân sách, số người trong hộ, nơi làm việc, trường học và sản phẩm thay thế. · Hàm ý đối với Vlasta Premier: Đánh giá khả năng phù hợp của từng loại căn và chi phí sử dụng thực tế.",
+        "id": "macro-20261226-26"
+      },
+      {
+        "type": "paragraph",
+        "body": "Tại ngày đối chiếu 26/12/2026, các nguồn đã cho thấy cơ cấu hợp tác và phạm vi sản phẩm của một dự án có vốn nước ngoài tại Thủ Thiêm, cùng các bước chuẩn bị cầu nối khu Nam. Phần còn cần chứng cứ là nhịp vận hành của tòa nhà, khả năng sử dụng tuyến mới và lựa chọn của người ở. Theo dõi ba nhóm dữ liệu này sẽ giúp đánh giá Vlasta Premier bằng nhu cầu cụ thể, thay vì phân bổ tổng vốn công bố thành số khách thuê cho một dự án.",
+        "id": "macro-20261226-27"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Tổng mức đầu tư 60.000 tỷ đồng có phải toàn bộ là FDI đã giải ngân không?",
+        "answer": "Đây là quy mô đầu tư được giới thiệu cho cả tổ hợp. Vốn điều lệ, tỷ lệ sở hữu, tài trợ và tiền thực hiện từng kỳ cần được đọc theo hồ sơ riêng."
+      },
+      {
+        "question": "Có thể dùng 219.722m² sàn để tính ngay số lao động văn phòng không?",
+        "answer": "Phạm vi công bố gồm hạng mục thương mại, dịch vụ, văn phòng, khối đế và tầng hầm. Cần tách diện tích sử dụng theo chức năng, mức lấp đầy và tổ chức làm việc."
+      },
+      {
+        "question": "Cầu Thủ Thiêm 4 đã có mốc khởi công chắc chắn trong bài này chưa?",
+        "answer": "Bài giữ lịch dự kiến của nguồn tháng 11 và việc chưa có tên trong danh mục ngày 12/12. Cần cập nhật thông báo triển khai cụ thể trước khi thay đổi giả định hành trình."
+      }
+    ]
+  },
+  {
     "id": "staging-comparison-20261225-palm-river-vlasta-premier",
     "slug": "so-sanh-palm-river-vlasta-premier-loi-suat-thoi-gian-cho-20261225",
     "legacySlugs": [],
