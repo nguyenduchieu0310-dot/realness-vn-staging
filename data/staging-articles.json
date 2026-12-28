@@ -1,5 +1,1030 @@
 [
   {
+    "id": "staging-comparison-20261228-green-skyline-vlasta-premier",
+    "slug": "so-sanh-green-skyline-vlasta-premier-tien-coc-thu-nhap-thue-20261228",
+    "legacySlugs": [],
+    "title": "Green Skyline và Vlasta Premier: tách tiền cọc khỏi thu nhập thuê",
+    "summary": "Hai dự án có giai đoạn bàn giao và gói hoàn thiện khác nhau. Đối chiếu công năng, hồ sơ và tổng vốn trước khi tính hiệu suất; trong mô hình thuê, khoản cọc còn phải hoàn trả được theo dõi riêng để tránh làm cao tỷ suất.",
+    "topic": "project",
+    "contentType": "analysis",
+    "status": "staging",
+    "workflow_status": "staging",
+    "originalUrl": "https://staging.realness.vn/phan-tich/so-sanh-green-skyline-vlasta-premier-tien-coc-thu-nhap-thue-20261228/",
+    "sourceName": "Phương Nghi",
+    "authorName": "Phương Nghi",
+    "authorId": "phuong-nghi",
+    "readingTime": "11 phút đọc",
+    "publishedAt": "28/12/2026",
+    "modifiedAt": "28/12/2026",
+    "sourceRefs": [
+      "https://tbsland.vn/products/green-skyline",
+      "https://green-skyline.net/tin-tuc/",
+      "https://green-skyline.net/mat-bang/",
+      "https://static2.vietstock.vn/vietstock/2026/4/3/1__bc_kqsxkd_nam_2025_va_du_kien_khsxkd_nam_2026.pdf",
+      "https://vanphu.vn/du-an/vlasta-premier-phu-thuan/",
+      "https://vlastapremier.vanphu.vn/phuthuan",
+      "https://vtv.vn/vlasta-premier-phu-thuan-tu-tieu-chuan-ban-giao-cao-cap-den-khong-gian-song-tinh-tuyen-100261111150814006.htm",
+      "https://realness.vn/du-an/green-skyline/",
+      "https://realness.vn/du-an/vlasta-premier/"
+    ],
+    "relatedEntityIds": [
+      "green-skyline",
+      "vlasta-premier"
+    ],
+    "parentProjectSlug": "green-skyline",
+    "parentProjectName": "Green Skyline & Vlasta Premier",
+    "disclosure": "Đối chiếu nguồn công khai và kho tư liệu ngày 28/12/2026; chưa khảo sát hiện trường hoặc thẩm định đủ hồ sơ, phụ lục và mẫu thuê theo mã căn. A/B, tổng vốn, tiền thuê, chi phí và điều kiện hoàn cọc đều là giả định độc lập sau khi tài sản sẵn sàng khai thác, không đại diện giá hoặc chính sách của hai dự án.",
+    "canonical": true,
+    "heroImage": "/assets/green-skyline/phoi-canh-thap-green-skyline.jpg",
+    "heroImageUrl": "https://staging.realness.vn/assets/green-skyline/phoi-canh-thap-green-skyline.jpg",
+    "secondaryImageUrl": "https://staging.realness.vn/assets/vlasta-premier/media/vlasta-media-02-f4972082d3.jpg",
+    "images": [
+      {
+        "src": "/assets/green-skyline/phoi-canh-thap-green-skyline.jpg",
+        "alt": "Hình tổng thể các khối tháp và khối đế có nhận diện Green Skyline",
+        "caption": "Green Skyline: hình tổng thể từ kho tư liệu dự án Realness.vn. Hình dùng để nhận diện kiến trúc, không xác nhận thời điểm hoàn thành, tình trạng bàn giao hay hồ sơ của từng căn.",
+        "url": "https://staging.realness.vn/assets/green-skyline/phoi-canh-thap-green-skyline.jpg",
+        "cleanUrl": "/assets/green-skyline/phoi-canh-thap-green-skyline.jpg",
+        "aspectRatio": "1008:1024"
+      },
+      {
+        "src": "/assets/vlasta-premier/media/vlasta-media-02-f4972082d3.jpg",
+        "alt": "Phối cảnh tổng thể hai tháp và khối đế Vlasta Premier Phú Thuận",
+        "caption": "Vlasta Premier – Phú Thuận: phối cảnh tổng thể được sử dụng trong trang dự án Realness.vn. Cảnh quan và đường sá là nội dung minh họa; hình không phải bằng chứng căn hộ đã bàn giao hoặc hạ tầng đã hoàn thành.",
+        "url": "https://staging.realness.vn/assets/vlasta-premier/media/vlasta-media-02-f4972082d3.jpg",
+        "cleanUrl": "/assets/vlasta-premier/media/vlasta-media-02-f4972082d3.jpg",
+        "aspectRatio": "1379:776"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "heading",
+        "title": "1. Giữ riêng quy mô, cơ cấu và chỉ tiêu mật độ",
+        "id": "comparison-20261228-01"
+      },
+      {
+        "type": "paragraph",
+        "body": "Green Skyline và Vlasta Premier cùng có căn hai phòng ngủ, nhưng không cùng địa điểm, cơ cấu sản phẩm hoặc giai đoạn khai thác. Trước khi so lợi suất, cần đi đến mã căn, tổng vốn để sẵn sàng cho thuê và nghĩa vụ của chủ nhà. Trong bảng thu, khoản tiền cọc khách thuê đang còn phải hoàn trả cần được tách khỏi tiền thuê tạo thu nhập; số tiền giữ trong tài khoản chưa tự cho biết hiệu quả đầu tư.",
+        "id": "comparison-20261228-02"
+      },
+      {
+        "type": "paragraph",
+        "body": "TBS Land giới thiệu Green Skyline có bốn tháp, tổng số 1.296 căn hộ; T1–T2 cao 28 tầng, T3A–T3B cao 40 tầng. Bản lưu Realness.vn mô tả khoảng 1,32 ha, hai hầm và cơ cấu nhiều loại sản phẩm. Bài giữ số liệu theo phạm vi nguồn, không suy mọi sản phẩm có cùng công năng hoặc điều kiện sử dụng chỉ từ con số tổng.",
+        "id": "comparison-20261228-03"
+      },
+      {
+        "type": "source",
+        "title": "TBS Land: quy mô, tháp và vị trí Green Skyline",
+        "url": "https://tbsland.vn/products/green-skyline",
+        "id": "comparison-20261228-04"
+      },
+      {
+        "type": "source",
+        "title": "Realness.vn: tư liệu và hình loại căn Green Skyline",
+        "url": "https://realness.vn/du-an/green-skyline/",
+        "id": "comparison-20261228-05"
+      },
+      {
+        "type": "paragraph",
+        "body": "Báo cáo Văn Phú gửi đại hội năm 2026 nêu Vlasta Premier có đất 9.016,5 m², hai tháp 35 tầng, hai hầm và 738 sản phẩm gồm 602 căn hộ ở, 136 căn thương mại dịch vụ. Trang tổng quan Văn Phú lại ghi 9.065 m²; trang dự án mô tả năm tầng đế và 29 tầng căn hộ, khác cách đếm bốn tầng đế trong báo cáo. Cần hồ sơ thiết kế áp dụng để đối soát, không tự cộng thêm các loại đặc biệt vào tổng.",
+        "id": "comparison-20261228-06"
+      },
+      {
+        "type": "source",
+        "title": "Văn Phú: báo cáo kết quả 2025 và kế hoạch 2026, trang 6–7",
+        "url": "https://static2.vietstock.vn/vietstock/2026/4/3/1__bc_kqsxkd_nam_2025_va_du_kien_khsxkd_nam_2026.pdf",
+        "id": "comparison-20261228-07"
+      },
+      {
+        "type": "source",
+        "title": "Văn Phú: trang tổng quan Vlasta Premier – Phú Thuận",
+        "url": "https://vanphu.vn/du-an/vlasta-premier-phu-thuan/",
+        "id": "comparison-20261228-08"
+      },
+      {
+        "type": "source",
+        "title": "Vlasta Premier: cơ cấu sản phẩm và năm bàn giao dự kiến",
+        "url": "https://vlastapremier.vanphu.vn/phuthuan",
+        "id": "comparison-20261228-09"
+      },
+      {
+        "type": "paragraph",
+        "body": "Tư liệu Green Skyline tại Realness.vn giới thiệu mật độ hơn 36%. Lấy diện tích xây dựng 4.237,4 m² chia đất 9.016,5 m² trong báo cáo Văn Phú cho tỷ số khoảng 47,0% tại Vlasta Premier. Đây là phép chia của tác giả, chưa xác nhận cùng chỉ tiêu quy hoạch với số Green Skyline. Chưa đủ cơ sở dùng hai tỷ lệ để định lượng độ thoáng hoặc chi phí vận hành; còn phải kiểm tra khối đế, khoảng cách tháp và lối đi.",
+        "id": "comparison-20261228-10"
+      },
+      {
+        "type": "source",
+        "title": "Realness.vn: tư liệu và hình loại căn Green Skyline",
+        "url": "https://realness.vn/du-an/green-skyline/",
+        "id": "comparison-20261228-11"
+      },
+      {
+        "type": "source",
+        "title": "Văn Phú: báo cáo kết quả 2025 và kế hoạch 2026, trang 6–7",
+        "url": "https://static2.vietstock.vn/vietstock/2026/4/3/1__bc_kqsxkd_nam_2025_va_du_kien_khsxkd_nam_2026.pdf",
+        "id": "comparison-20261228-12"
+      },
+      {
+        "type": "heading",
+        "title": "2. Vị trí và mặt bằng cần kiểm tra theo người sử dụng",
+        "id": "comparison-20261228-13"
+      },
+      {
+        "type": "image",
+        "src": "/assets/vlasta-premier/media/vlasta-media-02-f4972082d3.jpg",
+        "alt": "Phối cảnh tổng thể hai tháp và khối đế Vlasta Premier Phú Thuận",
+        "caption": "Vlasta Premier – Phú Thuận: phối cảnh tổng thể được sử dụng trong trang dự án Realness.vn. Cảnh quan và đường sá là nội dung minh họa; hình không phải bằng chứng căn hộ đã bàn giao hoặc hạ tầng đã hoàn thành.",
+        "url": "https://staging.realness.vn/assets/vlasta-premier/media/vlasta-media-02-f4972082d3.jpg",
+        "cleanUrl": "/assets/vlasta-premier/media/vlasta-media-02-f4972082d3.jpg",
+        "aspectRatio": "1379:776",
+        "id": "comparison-20261228-14"
+      },
+      {
+        "type": "paragraph",
+        "body": "Green Skyline nằm trên trục QL1K–GS1, khu Đông Hòa. Vlasta Premier trên trục Đào Trí, khu Phú Thuận, tiếp cận Nguyễn Văn Linh. Hai vị trí hướng tới các hành trình làm việc, học tập và sinh hoạt khác nhau. Cần khảo sát cùng giờ, phương tiện và nhóm khách dự kiến; số phút quảng bá hoặc triển vọng hạ tầng chưa xác nhận khách sẽ trả một mức thuê cụ thể.",
+        "id": "comparison-20261228-15"
+      },
+      {
+        "type": "source",
+        "title": "TBS Land: quy mô, tháp và vị trí Green Skyline",
+        "url": "https://tbsland.vn/products/green-skyline",
+        "id": "comparison-20261228-16"
+      },
+      {
+        "type": "source",
+        "title": "Văn Phú: trang tổng quan Vlasta Premier – Phú Thuận",
+        "url": "https://vanphu.vn/du-an/vlasta-premier-phu-thuan/",
+        "id": "comparison-20261228-17"
+      },
+      {
+        "type": "paragraph",
+        "body": "Hình loại A2 Green Skyline trong kho Realness.vn ghi dải 70,67–71,24 m² tim tường và 63,26–63,88 m² sử dụng. Các dải thuộc nhiều căn; không ghép tùy ý hai đầu thành cặp diện tích của một mã căn. Trang mặt bằng công khai Green Skyline được đọc ngày 28/12 còn để trống nhiều trị số trong phần văn bản, nên cần bản vẽ có kích thước và phụ lục theo căn.",
+        "id": "comparison-20261228-18"
+      },
+      {
+        "type": "source",
+        "title": "Realness.vn: tư liệu và hình loại căn Green Skyline",
+        "url": "https://realness.vn/du-an/green-skyline/",
+        "id": "comparison-20261228-19"
+      },
+      {
+        "type": "source",
+        "title": "Green Skyline: trang mặt bằng công khai",
+        "url": "https://green-skyline.net/mat-bang/",
+        "id": "comparison-20261228-20"
+      },
+      {
+        "type": "paragraph",
+        "body": "Hình loại 2PN Vlasta Premier tại Realness.vn ghi 77–80 m², trong khi hình tổng quan dùng 78–80 m²; tư liệu chưa làm rõ cùng chuẩn tim tường hay thông thủy. Bài chưa lấy dải đó đặt cạnh diện tích sử dụng Green Skyline để kết luận rộng hơn hoặc có đơn giá thấp hơn. Cần kiểm tra số phòng vệ sinh, cửa sổ, loggia, chỗ máy giặt, đồ đạc và diện tích nghiệm thu trong đúng giao dịch.",
+        "id": "comparison-20261228-21"
+      },
+      {
+        "type": "source",
+        "title": "Realness.vn: tư liệu và hình loại căn Vlasta Premier",
+        "url": "https://realness.vn/du-an/vlasta-premier/",
+        "id": "comparison-20261228-22"
+      },
+      {
+        "type": "paragraph",
+        "body": "Diện tích và công năng còn ảnh hưởng nhóm khách phù hợp, đồ cần bổ sung và trách nhiệm bảo quản khi cho thuê. Danh mục bàn giao cho khách thuê nên đi đến mã thiết bị, tình trạng và ảnh ghi nhận; đó là căn cứ vận hành và đối soát sau này. Một tên gọi hai phòng ngủ hoặc nhãn nội thất cao cấp chưa thay được danh mục này.",
+        "id": "comparison-20261228-23"
+      },
+      {
+        "type": "heading",
+        "title": "3. Bàn giao, gói hoàn thiện và pháp lý quyết định khi nào có thể cho thuê",
+        "id": "comparison-20261228-24"
+      },
+      {
+        "type": "paragraph",
+        "body": "Tin Green Skyline ngày 25/12/2026 nêu bắt đầu bàn giao từ tháng 10 và hoàn tất những giấy chứng nhận đầu tiên trong tháng 11. Thông tin có phạm vi các đợt, không xác nhận mọi căn đã nhận nhà hoặc có giấy. Nguồn còn giới thiệu bộ sưu tập Skyline Central có gói nội thất đầy đủ. Không áp gói của bộ sưu tập đó cho mọi căn; cần kiểm tra hiện trạng và phụ lục sản phẩm đang xem.",
+        "id": "comparison-20261228-25"
+      },
+      {
+        "type": "source",
+        "title": "Green Skyline, 25/12/2026: thông tin hoàn thiện và các đợt bàn giao",
+        "url": "https://green-skyline.net/tin-tuc/",
+        "id": "comparison-20261228-26"
+      },
+      {
+        "type": "paragraph",
+        "body": "Trang Vlasta Premier nêu năm bàn giao dự kiến 2027. Bài VTV ngày 11/11/2026 ghi kế hoạch quý IV/2027, cùng thông tin tháp A hoàn thành sàn tầng 8 và tháp B sàn tầng 7 trong tháng 11. Đây là trạng thái và lịch tại thời điểm nguồn công bố, chưa xác nhận tiến độ cuối tháng 12 hoặc ngày giao căn. Mô tả vật liệu, điều hòa và bếp cũng cần đi cùng danh mục, số lượng, bảo hành theo hợp đồng.",
+        "id": "comparison-20261228-27"
+      },
+      {
+        "type": "source",
+        "title": "Vlasta Premier: cơ cấu sản phẩm và năm bàn giao dự kiến",
+        "url": "https://vlastapremier.vanphu.vn/phuthuan",
+        "id": "comparison-20261228-28"
+      },
+      {
+        "type": "source",
+        "title": "VTV, 11/11/2026: gói hoàn thiện và kế hoạch thi công Vlasta Premier",
+        "url": "https://vtv.vn/vlasta-premier-phu-thuan-tu-tieu-chuan-ban-giao-cao-cap-den-khong-gian-song-tinh-tuyen-100261111150814006.htm",
+        "id": "comparison-20261228-29"
+      },
+      {
+        "type": "paragraph",
+        "body": "Công bố giấy chứng nhận đầu tiên ở Green Skyline hoặc cơ cấu sản phẩm trong báo cáo Văn Phú chưa thay đối chiếu bộ hồ sơ của từng căn. Cần kiểm tra pháp nhân bán, công năng, hồ sơ đất và xây dựng, tình trạng bảo đảm, nghĩa vụ còn lại và điều kiện giao dịch. Phân biệt căn hộ ở với căn thương mại dịch vụ trước khi lập phương án khai thác; bài chưa thẩm định đủ bộ hồ sơ để xếp hạng pháp lý hai dự án.",
+        "id": "comparison-20261228-30"
+      },
+      {
+        "type": "paragraph",
+        "body": "Ngày nhận chìa khóa còn khác ngày hoàn tất kiểm tra, sửa lỗi, trang bị thêm và bắt đầu thu tiền. Khi so đầu tư từ ngày mua, phải đưa thời gian chờ và lịch chi vào bảng. Mô hình bên dưới chỉ kiểm tra một kỳ sau khi tài sản đã sẵn sàng cho thuê, không chuyển các mốc bàn giao công bố thành cam kết có khách.",
+        "id": "comparison-20261228-31"
+      },
+      {
+        "type": "table",
+        "title": "Bảy tiêu chí trước khi so bảng tiền cho thuê",
+        "rows": [
+          [
+            "Tiêu chí",
+            "Green Skyline",
+            "Vlasta Premier"
+          ],
+          [
+            "Quy mô",
+            "Bốn tháp 28–40 tầng; TBS Land nêu 1.296 căn hộ",
+            "Hai tháp 35 tầng theo báo cáo; tách 602 căn hộ ở và 136 căn TMDV"
+          ],
+          [
+            "Mật độ xây dựng",
+            "Tư liệu Realness.vn giới thiệu hơn 36%",
+            "Tỷ số tác giả tính từ báo cáo khoảng 47%; chưa cùng chuẩn so sánh"
+          ],
+          [
+            "Vị trí",
+            "QL1K–GS1, khu Đông Hòa",
+            "Đào Trí, Phú Thuận; kết nối trục Nguyễn Văn Linh"
+          ],
+          [
+            "Mặt bằng ví dụ",
+            "A2 có dải tim tường và sử dụng riêng; cần cặp theo mã căn",
+            "2PN 77–80 m² trong tư liệu chưa rõ chuẩn diện tích"
+          ],
+          [
+            "Bàn giao",
+            "Nguồn 25/12 nêu có bàn giao từ 10/2026; kiểm tra đợt và gói nội thất",
+            "Nguồn dự kiến 2027/quý IV/2027; kiểm tra hợp đồng và cập nhật theo căn"
+          ],
+          [
+            "Pháp lý",
+            "Thông tin những giấy đầu tiên chưa đại diện mọi căn",
+            "Báo cáo và giới thiệu chưa thay hồ sơ giao dịch, công năng theo căn"
+          ],
+          [
+            "Hiệu suất đầu tư/thuê",
+            "Tách tiền thuê, chi phí và cọc còn phải hoàn trả",
+            "Cùng phương pháp; chưa có dữ liệu đủ để xếp hạng lợi suất"
+          ]
+        ],
+        "id": "comparison-20261228-32"
+      },
+      {
+        "type": "heading",
+        "title": "4. Mô hình độc lập: dòng tiền vào có phần chưa phải thu nhập",
+        "id": "comparison-20261228-33"
+      },
+      {
+        "type": "paragraph",
+        "body": "A/B là hai tài sản giả định, không gán cho Green Skyline hoặc Vlasta Premier. Kỳ tính dài 12 tháng, bắt đầu sau khi tài sản đã sẵn sàng khai thác. A có tổng vốn 4 tỷ đồng, B 5 tỷ; giả định đã gồm phần chi để sẵn sàng cho thuê. Bài chưa tính lịch mua trước bàn giao, tài trợ, thuế hoặc giá trị bán lại. Đây không phải giá vốn hay mức thuê thực tế của hai dự án.",
+        "id": "comparison-20261228-34"
+      },
+      {
+        "type": "paragraph",
+        "body": "Mỗi bên trống hai tháng đầu kỳ, bắt đầu hợp đồng 12 tháng từ tháng 3. Trong kỳ theo dõi tháng 1–12, A thu 10 tháng tiền thuê ở mức 16 triệu/tháng, B ở mức 20 triệu. Chi phí khai thác cả kỳ giả định là 16 và 20 triệu, đều đã thanh toán. Tại cuối tháng 12 hợp đồng vẫn còn hiệu lực; khoản cọc hai tháng thuê, 32 và 40 triệu, đang được giữ và còn phải hoàn đủ theo giả định.",
+        "id": "comparison-20261228-35"
+      },
+      {
+        "type": "paragraph",
+        "body": "Bài chỉ xét tiền cọc thuê của khách sau khi căn sẵn sàng khai thác, khác tiền giữ chỗ khi mua nhà. Mô hình không có khấu trừ cọc, không dùng cọc thay tiền thuê, không phát sinh lãi từ khoản cọc và không tái đầu tư tiền thuê. Các điều kiện này do tác giả đặt để tách rõ tiền đang giữ với thu nhập; hợp đồng thật cần được đọc riêng.",
+        "id": "comparison-20261228-36"
+      },
+      {
+        "type": "table",
+        "title": "Mô hình A/B độc lập tại cuối kỳ tháng 12; tiền tính bằng triệu đồng",
+        "rows": [
+          [
+            "Chỉ tiêu",
+            "A",
+            "B"
+          ],
+          [
+            "Tổng vốn giả định",
+            "4.000",
+            "5.000"
+          ],
+          [
+            "Tiền thuê mỗi tháng thu đủ",
+            "16",
+            "20"
+          ],
+          [
+            "Số tháng thu tiền thuê trong kỳ",
+            "10",
+            "10"
+          ],
+          [
+            "Tiền thuê đã thu",
+            "160",
+            "200"
+          ],
+          [
+            "Tiền cọc đã nhận, còn nghĩa vụ hoàn trả",
+            "32",
+            "40"
+          ],
+          [
+            "Tổng tiền vào từ thuê và cọc",
+            "192",
+            "240"
+          ],
+          [
+            "Chi phí khai thác đã trả trong kỳ",
+            "16",
+            "20"
+          ],
+          [
+            "Tiền còn từ các khoản vào/ra này, gồm cọc đang giữ",
+            "176",
+            "220"
+          ],
+          [
+            "Thu nhập thuê còn lại, không cộng cọc",
+            "144",
+            "180"
+          ],
+          [
+            "Thu nhập thuê/tổng vốn cho kỳ 12 tháng",
+            "3,60%",
+            "3,60%"
+          ],
+          [
+            "Tỷ số sai nếu cộng cọc còn phải hoàn vào thu nhập",
+            "4,40%",
+            "4,40%"
+          ]
+        ],
+        "id": "comparison-20261228-37"
+      },
+      {
+        "type": "paragraph",
+        "body": "A có 160 triệu tiền thuê trừ 16 triệu chi phí, còn 144 triệu thu nhập theo mô hình. B có 200 trừ 20, còn 180 triệu. Tiền cọc làm phần tiền đang giữ cao hơn lần lượt 32 và 40 triệu, nhưng chưa làm tăng thu nhập vì vẫn còn nghĩa vụ hoàn đủ. Nếu lấy 176/4.000 hoặc 220/5.000 để gọi là lợi suất thuê, kết quả bị nâng từ 3,60% lên 4,40%, chênh 0,80 điểm phần trăm.",
+        "id": "comparison-20261228-38"
+      },
+      {
+        "type": "paragraph",
+        "body": "Khi đến mốc hoàn cọc, bút toán riêng trả 32 hoặc 40 triệu làm tiền mặt giảm, đồng thời xóa nghĩa vụ hoàn tương ứng. Nếu chưa từng ghi cọc vào thu nhập, không trừ khoản hoàn như một chi phí khai thác mới lần nữa. Ví dụ chỉ đang tách nghiệp vụ hoàn cọc; muốn tính cả kỳ đến hết hợp đồng ở tháng 14, phải thêm hai tháng thu/chi tiếp theo, không dùng bảng tháng 12 làm kết quả cuối hợp đồng.",
+        "id": "comparison-20261228-39"
+      },
+      {
+        "type": "heading",
+        "title": "5. Ít tháng thu tiền hơn vẫn phải giữ riêng khoản cọc",
+        "id": "comparison-20261228-40"
+      },
+      {
+        "type": "paragraph",
+        "body": "Trong một kịch bản riêng, tài sản trống bốn tháng đầu, hợp đồng 12 tháng bắt đầu từ tháng 5; cuối kỳ theo dõi mới có tám tháng thu tiền. Giữ tiền thuê, chi phí cả kỳ và cọc hai tháng như cũ, A còn 16 × 8 − 16 = 112 triệu, B còn 20 × 8 − 20 = 140 triệu thu nhập, cùng tỷ suất 2,80%. Tiền còn sau chi trong các dòng đang xét là 144 và 180 triệu vì vẫn giữ cọc, nhưng không được lấy các số này để che phần thu nhập đã giảm.",
+        "id": "comparison-20261228-41"
+      },
+      {
+        "type": "paragraph",
+        "body": "Nếu phát sinh khoản được đối soát với cọc, cần xác định bản chất, điều khoản và chứng từ của khoản đó; bài không giả định chủ nhà tự động được giữ cọc. Cũng không mặc định hai tháng cuối được miễn đóng tiền thuê vì đã đặt cọc hai tháng. Một khoản tiền có thể dùng để bảo đảm nghĩa vụ nhưng không vì thế trở thành doanh thu chắc chắn của chủ nhà.",
+        "id": "comparison-20261228-42"
+      },
+      {
+        "type": "paragraph",
+        "body": "Thu tiền thuê trước cho nhiều kỳ lại là một trường hợp khác: tiền nhận một lần có thể gắn với thời gian sử dụng chưa trôi qua. Cần lịch phân bổ và điều khoản hoàn/đối soát, không cộng toàn bộ vào một tháng rồi xem đó là mức thuê đều. Cọc, tiền thuê trả trước và tiền khách hoàn phí cần có các dòng theo dõi riêng để không đếm trùng.",
+        "id": "comparison-20261228-43"
+      },
+      {
+        "type": "heading",
+        "title": "6. Đặt danh mục bàn giao và lịch tiền vào cùng một hồ sơ",
+        "id": "comparison-20261228-44"
+      },
+      {
+        "type": "paragraph",
+        "body": "Với Green Skyline, cần xác nhận gói tiêu chuẩn hay Skyline Central, danh mục đồ thực nhận và thời điểm có thể đưa căn vào sử dụng. Với Vlasta Premier, ưu tiên cập nhật tiến độ, lịch giao căn và phần thiết bị được bao gồm. Cả hai nên có biên bản đầu kỳ thuê ghi tình trạng, mã thiết bị, ảnh và chỉ số đồng hồ; gói bàn giao khác nhau có thể kéo theo phạm vi bảo quản và chi phí khác nhau.",
+        "id": "comparison-20261228-45"
+      },
+      {
+        "type": "paragraph",
+        "body": "Bảng đầu tư cần có tổng vốn theo mã căn, tiền thuê có bằng chứng, chi phí chủ nhà chịu và kỳ phát sinh. Bảng quản lý cọc nên ghi người nộp, ngày nhận, số còn phải hoàn, thời điểm dự kiến và chứng từ đối soát. Giữ đủ tiền đáp ứng nghĩa vụ theo hợp đồng, không coi khoản còn phải hoàn là phần đã có thể phân phối như thu nhập. Khoản chi chưa thanh toán ở mốc chốt cũng cần được tách để số dư tiền không che nghĩa vụ khác.",
+        "id": "comparison-20261228-46"
+      },
+      {
+        "type": "paragraph",
+        "body": "Tỷ suất 3,60% hoặc 2,80% chỉ thuộc kỳ vận hành giả định trước thuế và tài trợ, không phải IRR hay hiệu quả toàn bộ thời gian đầu tư. Nguồn công khai chưa đủ để dự báo tiền thuê hoặc kết luận dự án nào sinh lời hơn. Muốn so từ cùng ngày mua, phải thêm lịch vốn, thời gian chờ, thuế, vay và giá trị tài sản cuối kỳ; cọc còn phải hoàn không thay bằng chứng về bất kỳ khoản thu nhập nào.",
+        "id": "comparison-20261228-47"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Tiền cọc hai tháng và các mức vốn có phải chính sách hai dự án không?",
+        "answer": "Không. Đó là đầu vào A/B độc lập do tác giả đặt cho hợp đồng thuê giả định. Bài không gán cho Green Skyline hoặc Vlasta Premier, cũng không nói về tiền giữ chỗ mua nhà."
+      },
+      {
+        "question": "Vì sao A còn giữ 176 triệu nhưng thu nhập thuê chỉ 144 triệu?",
+        "answer": "Chênh 32 triệu là tiền cọc đang còn nghĩa vụ hoàn đủ trong mô hình. Khoản tiền đang giữ này chưa được coi là thu nhập của chủ nhà."
+      },
+      {
+        "question": "Hoàn cọc có phải trừ vào thu nhập thuê lần nữa không?",
+        "answer": "Trong mô hình, cọc chưa từng được cộng vào thu nhập. Trả lại cọc là giảm tiền mặt và giảm nghĩa vụ hoàn tương ứng; không ghi thêm như một khoản chi phí khai thác mới."
+      },
+      {
+        "question": "Bảng tháng 12 có phải kết quả của toàn hợp đồng không?",
+        "answer": "Không. Hợp đồng cơ sở bắt đầu tháng 3 và kéo dài 12 tháng, nên còn đến tháng 14. Muốn tính hết hợp đồng phải thêm thu/chi sau mốc theo dõi; bảng cũng chưa tính thuế, tài trợ và biến động giá tài sản."
+      }
+    ]
+  },
+  {
+    "id": "staging-finance-20261228-phan-bo-tra-truoc",
+    "slug": "phan-bo-300-trieu-tra-truoc-hai-phan-du-no-the-prive-palm-river-20261228",
+    "legacySlugs": [],
+    "title": "Trả trước 300 triệu tại The Privé, Palm River: chọn phần dư nợ nào?",
+    "summary": "Cùng ngân sách 300 triệu đồng gồm cả phí, trả vào phần vay lãi 12% chưa chắc có lợi hơn phần lãi 8% trong thời gian ngắn. Mô hình hai phần dư nợ cho thấy thứ tự đổi sau khoảng 188 ngày; phải so cả tiền lãi, phí và số gốc còn lại.",
+    "topic": "finance",
+    "contentType": "analysis",
+    "status": "staging",
+    "workflow_status": "staging",
+    "originalUrl": "https://staging.realness.vn/phan-tich/phan-bo-300-trieu-tra-truoc-hai-phan-du-no-the-prive-palm-river-20261228/",
+    "sourceName": "Mai Phương",
+    "authorName": "Mai Phương",
+    "authorId": "mai-phuong",
+    "readingTime": "9 phút",
+    "sourceRefs": [
+      "https://realness.vn/du-an/the-prive/",
+      "https://realness.vn/du-an/palm-river/",
+      "https://techcombank.com/khach-hang-ca-nhan/vay/vay-mua-nha/vay-mua-nha-du-an-truc-tiep-tu-chu-dau-tu"
+    ],
+    "publishedAt": "28/12/2026",
+    "modifiedAt": "28/12/2026",
+    "relatedEntityIds": [
+      "the-prive",
+      "palm-river"
+    ],
+    "parentProjectSlug": "the-prive",
+    "parentProjectName": "The Privé & Palm River",
+    "disclosure": "Hai phần dư nợ, lãi 8% và 12%, phí 1% và 3%, ngân sách cùng thời gian tính đều là giả định. Bài dùng ảnh chính sách lưu trữ để đặt bài toán sau hỗ trợ lãi; không xác nhận đây là cấu trúc vay, biểu phí hoặc ưu đãi hiện hành tại The Privé hay Palm River.",
+    "canonical": true,
+    "heroImage": "/assets/the-prive/gia-ban-chinh-sach.jpg",
+    "heroImageUrl": "https://staging.realness.vn/assets/the-prive/gia-ban-chinh-sach.jpg",
+    "secondaryImageUrl": "https://staging.realness.vn/assets/palm-river/uploads/2026/10/palm-river-gia-ban-chinh-sach.png",
+    "images": [
+      {
+        "src": "/assets/the-prive/gia-ban-chinh-sach.jpg",
+        "alt": "Tư liệu chính sách The Privé có hỗ trợ vay 70 phần trăm, ưu đãi lãi 0 phần trăm 24 tháng và ân hạn gốc 5 năm",
+        "caption": "Ảnh chính sách The Privé trong kho hồ sơ nêu ưu đãi lãi 24 tháng và ân hạn gốc 5 năm. Hai mốc này dẫn tới việc cần kiểm tra lãi phải tự trả trong thời gian còn ân hạn. Ảnh không cung cấp mức lãi hoặc phí của hai phần dư nợ trong mô hình và chưa được xác minh hiệu lực hiện tại.",
+        "url": "https://staging.realness.vn/assets/the-prive/gia-ban-chinh-sach.jpg",
+        "cleanUrl": "/assets/the-prive/gia-ban-chinh-sach.jpg",
+        "aspectRatio": "2:3"
+      },
+      {
+        "src": "/assets/palm-river/uploads/2026/10/palm-river-gia-ban-chinh-sach.png",
+        "alt": "Tư liệu chính sách Palm River có hỗ trợ vay 75 phần trăm, ưu đãi lãi 0 phần trăm 24 tháng và ân hạn gốc 5 năm",
+        "caption": "Ảnh Palm River nêu hỗ trợ vay, ưu đãi lãi và ân hạn gốc. Khi kiểm tra phương án trả trước sau hỗ trợ, cần lấy lãi, phí và quyền chọn phần dư nợ từ đúng hồ sơ tín dụng. Bài không suy các mức 8%, 12%, 1% hoặc 3% từ ảnh này.",
+        "url": "https://staging.realness.vn/assets/palm-river/uploads/2026/10/palm-river-gia-ban-chinh-sach.png",
+        "cleanUrl": "/assets/palm-river/uploads/2026/10/palm-river-gia-ban-chinh-sach.png",
+        "aspectRatio": "2:3"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "heading",
+        "id": "finance-20261228-01",
+        "title": "1. Sau hỗ trợ lãi, cần đọc riêng từng phần dư nợ"
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261228-02",
+        "body": "Ảnh chính sách The Privé và Palm River trong kho hồ sơ cùng nêu ưu đãi lãi 24 tháng và ân hạn gốc 5 năm. Thời gian được hỗ trợ lãi và thời gian chưa phải trả gốc là hai điều kiện riêng. Nếu hồ sơ thực tế có giai đoạn tự chịu lãi nhưng vẫn ân hạn gốc, tiền tích lũy thêm có thể được dùng để giảm dư nợ; lựa chọn phần nào để trả trước cần dựa trên cả lãi suất và phí của chính phần đó."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261228-03",
+        "body": "Bài đặt một tình huống cho người mua tại một trong hai dự án: sau khi hỗ trợ lãi đã kết thúc, người vay có hai phần dư nợ A và B với điều kiện khác nhau. Mỗi giao dịch mua nhà là một trường hợp riêng. Hai phần vay chỉ là cấu trúc giả định để tính toán; ảnh giới thiệu không chứng minh một ngân hàng chấp thuận cấu trúc này hoặc cho phép người vay tự chọn phần dư nợ để trả."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261228-04",
+        "body": "Ngân sách dùng ngay là 300 triệu đồng, bao gồm cả tiền gốc và phí trả trước. Câu hỏi cần giải là dùng toàn bộ ngân sách cho A, cho B hay chia hai phần. Bảng không tối ưu toàn bộ tài sản của gia đình: khoản dự phòng sinh hoạt, tiền đến hạn theo HĐMB và các nghĩa vụ khác đã được bố trí riêng trong giả định."
+      },
+      {
+        "type": "heading",
+        "id": "finance-20261228-05",
+        "title": "2. Giữ cùng tổng tiền chi, thay vì giữ cùng số gốc trả"
+      },
+      {
+        "type": "table",
+        "id": "finance-20261228-06",
+        "caption": "Đầu vào giả định; số tiền theo triệu đồng",
+        "headers": [
+          "Thông số",
+          "Phần dư nợ A",
+          "Phần dư nợ B"
+        ],
+        "rows": [
+          [
+            "Dư nợ trước khi trả",
+            "2.000",
+            "1.000"
+          ],
+          [
+            "Lãi suất tự chịu, giữ cố định trong cửa sổ",
+            "8%/năm",
+            "12%/năm"
+          ],
+          [
+            "Phí một lần, tính trên số gốc thực trả trước",
+            "1%",
+            "3%"
+          ],
+          [
+            "Gốc theo lịch trong 365 ngày đang xét",
+            "Giả định vẫn được ân hạn",
+            "Giả định vẫn được ân hạn"
+          ],
+          [
+            "Quyền chọn nơi phân bổ tiền",
+            "Giả định được ngân hàng chấp thuận",
+            "Giả định được ngân hàng chấp thuận"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261228-07",
+        "body": "Cả hai phần đã giải ngân, chưa đến hạn cuối và còn thời gian vay ít nhất 365 ngày. Tiền trả trước được ghi giảm gốc ngay tại mốc bắt đầu. Mô hình giữ nguyên phần gốc còn lại trong cửa sổ, tính lãi đơn theo ngày thực tế/365 và trả lãi định kỳ; không có lãi nhập gốc. Hỗ trợ lãi đã hết ở cả hai phần. Lãi đến mốc trả trước và chi phí khác được bố trí riêng, không lấy từ 300 triệu đồng đang phân bổ."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261228-08",
+        "body": "Với phí f tính trên gốc trả, số gốc được giảm là G = 300 / (1 + f); phí = G × f. Nếu yêu cầu giảm đủ 300 triệu đồng gốc, tiền phải chi lần lượt là 303 triệu ở A và 309 triệu ở B, vượt ngân sách đang đặt ra. Vì vậy không thể dùng cùng mức giảm gốc 300 triệu để so hai phương án này."
+      },
+      {
+        "type": "table",
+        "id": "finance-20261228-09",
+        "caption": "Dùng trọn 300 triệu đồng gồm gốc và phí; triệu đồng, làm tròn ba chữ số",
+        "headers": [
+          "Khoản mục",
+          "Trả toàn bộ vào A",
+          "Trả toàn bộ vào B"
+        ],
+        "rows": [
+          [
+            "Gốc thực giảm",
+            "297,030",
+            "291,262"
+          ],
+          [
+            "Phí trả ngay",
+            "2,970",
+            "8,738"
+          ],
+          [
+            "Tổng chi ngay",
+            "300,000",
+            "300,000"
+          ],
+          [
+            "Dư nợ A còn lại",
+            "1.702,970",
+            "2.000,000"
+          ],
+          [
+            "Dư nợ B còn lại",
+            "1.000,000",
+            "708,738"
+          ],
+          [
+            "Tổng dư nợ còn lại",
+            "2.702,970",
+            "2.708,738"
+          ],
+          [
+            "Lãi giảm được sau 365 ngày",
+            "23,762",
+            "34,951"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261228-10",
+        "body": "Phương án A giảm được 297,030 triệu đồng gốc; phương án B giảm 291,262 triệu đồng. Phí cao hơn làm B giảm ít gốc hơn 5,768 triệu đồng dù cùng chi 300 triệu đồng. Bù lại, mỗi đồng gốc giảm ở B tránh được lãi cao hơn. Cần đủ thời gian để phần tiết kiệm lãi tăng thêm bù phần phí tăng thêm."
+      },
+      {
+        "type": "heading",
+        "id": "finance-20261228-11",
+        "title": "3. Lợi ích sau 90 ngày khác kết quả sau một năm"
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261228-12",
+        "body": "Lãi tránh được trong d ngày là I = G × r × d / 365. Bài định nghĩa lợi ích ròng danh nghĩa L = I − phí. Mốc đối chiếu là chưa trả trước và giữ nguyên 300 triệu đồng ở mức sinh lời 0%; tiền lãi tránh được cũng giữ bằng tiền mặt, không tái đầu tư. Chỉ tiêu này tính phí trả ban đầu một lần, không trừ phí thêm ở từng kỳ và không phải giá trị hiện tại hay tỷ suất sinh lời hằng năm."
+      },
+      {
+        "type": "table",
+        "id": "finance-20261228-13",
+        "caption": "Lãi tránh được và lợi ích ròng so với chưa trả trước; triệu đồng",
+        "headers": [
+          "Số ngày",
+          "Lãi tránh được A",
+          "Lãi tránh được B",
+          "Lợi ích A sau phí",
+          "Lợi ích B sau phí"
+        ],
+        "rows": [
+          [
+            "90",
+            "5,859",
+            "8,618",
+            "2,889",
+            "-0,120"
+          ],
+          [
+            "180",
+            "11,718",
+            "17,236",
+            "8,748",
+            "8,498"
+          ],
+          [
+            "188",
+            "12,239",
+            "18,002",
+            "9,269",
+            "9,265"
+          ],
+          [
+            "189",
+            "12,304",
+            "18,098",
+            "9,334",
+            "9,360"
+          ],
+          [
+            "365",
+            "23,762",
+            "34,951",
+            "20,792",
+            "26,214"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261228-14",
+        "body": "Sau 90 ngày, A có lợi ích ròng 2,889 triệu đồng, còn B là âm 0,120 triệu đồng vì tiền lãi tránh được chưa bù phí. Sau 180 ngày, cả hai đã có lợi ích dương so với mốc giữ tiền lãi 0%, nhưng A vẫn cao hơn: 8,748 triệu so với 8,498 triệu đồng, chênh khoảng 250 nghìn đồng. Mức lãi 12% tự nó chưa đủ để quyết định phân bổ."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261228-15",
+        "body": "Sau 365 ngày, B có lợi ích ròng 26,214 triệu đồng, cao hơn 20,792 triệu đồng của A khoảng 5,422 triệu đồng. Các kết quả chỉ phản ánh cửa sổ đo lường đang chọn. Ngày 90 hoặc ngày 365 không mặc nhiên là ngày bán nhà, tất toán khoản vay hay tái cấp vốn; mô hình chưa thu thêm phí tất toán dư nợ ở cuối cửa sổ."
+      },
+      {
+        "type": "heading",
+        "id": "finance-20261228-16",
+        "title": "4. Khoảng 188 ngày là mốc giao nhau của hai lựa chọn"
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261228-17",
+        "body": "Phí tăng thêm khi chọn B là 8,737864 − 2,970297 = 5,767567 triệu đồng. Tiết kiệm lãi tăng thêm mỗi năm là 34,951456 − 23,762376 = 11,189080 triệu đồng. Do đó số ngày để hai lợi ích bằng nhau là d* = 365 × 5,767567 / 11,189080 = 188,144 ngày, tính bằng số chưa làm tròn."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261228-18",
+        "body": "Theo mốc ngày nguyên, A còn nhỉnh hơn ở ngày 188, còn B bắt đầu nhỉnh hơn ở ngày 189. Chênh rất nhỏ quanh điểm này: khoảng 4 nghìn đồng ở ngày 188 và 26 nghìn đồng ở ngày 189. Phí phát sinh ngoài mô hình, ngày thực ghi giảm gốc hoặc cách làm tròn của ngân hàng đều có thể làm đổi thứ tự ở sát ngưỡng. Mốc 188,144 ngày là kết quả toán học của bộ giả định, không phải ngày được ngân hàng bảo đảm hòa vốn."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261228-19",
+        "body": "Có thể kiểm tra trực tiếp bằng công thức L = 300 × (r × d/365 − f) / (1 + f) cho mỗi phần dư nợ. Nếu lãi đổi giữa kỳ, cần cộng số lãi tránh được của từng đoạn thay vì dùng một mức r xuyên suốt. Nếu phí thay đổi sau một mốc tuổi vay, phải tính lại thời điểm trả thực tế; bảng này so hai nơi phân bổ tiền khi cùng trả ngay, không giải bài toán đợi một ngày khác mới trả."
+      },
+      {
+        "type": "heading",
+        "id": "finance-20261228-20",
+        "title": "5. Phải đối chiếu cả dư nợ còn lại"
+      },
+      {
+        "type": "table",
+        "id": "finance-20261228-21",
+        "caption": "Đối chiếu B so với A tại ngày 365; triệu đồng",
+        "headers": [
+          "Khoản chênh khi chọn B",
+          "Giá trị"
+        ],
+        "rows": [
+          [
+            "Tiền lãi tránh được nhiều hơn",
+            "11,189"
+          ],
+          [
+            "Tổng dư nợ vẫn cao hơn",
+            "5,768"
+          ],
+          [
+            "Lợi ích tài sản ròng cao hơn",
+            "5,422"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261228-22",
+        "body": "Hai phương án đều dùng hết 300 triệu đồng tại mốc đầu. Đến ngày 365, chọn B giúp giữ thêm 11,189 triệu đồng tiền mặt nhờ trả lãi ít hơn A, nhưng dư nợ còn lại cũng cao hơn 5,768 triệu đồng. Lấy phần tiền mặt tăng thêm trừ phần nghĩa vụ gốc tăng thêm cho kết quả 5,422 triệu đồng. Phép đối chiếu này giải thích vì sao không thể gọi toàn bộ chênh lệch lãi 11,189 triệu đồng là lợi ích ròng của B."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261228-23",
+        "body": "Khi so với phương án chưa trả trước, giá trị gốc giảm làm tăng tài sản ròng, còn việc dùng 300 triệu đồng làm giảm tiền mặt. Hai khoản này chênh đúng số phí. Cộng phần lãi tránh được trong thời gian xét sẽ ra I − phí như định nghĩa. Giữ cùng tổng chi và cùng mốc đối chiếu giúp tránh tính tiền gốc vừa như chi phí mất đi, vừa như một khoản tiết kiệm cộng lần nữa."
+      },
+      {
+        "type": "heading",
+        "id": "finance-20261228-24",
+        "title": "6. Chia ngân sách 150–150 có làm tốt hơn cả hai đầu?"
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261228-25",
+        "body": "Nếu chia tổng ngân sách thành 150 triệu đồng cho mỗi phần, từng nửa vẫn bao gồm gốc và phí. Với lãi cùng phí tuyến tính trong mô hình, lợi ích khi chia đôi bằng trung bình lợi ích của hai phương án dùng đủ 300 triệu. Không có phí cố định, hạn mức miễn phí hoặc giới hạn số gốc trả thêm trong phép thử này."
+      },
+      {
+        "type": "table",
+        "id": "finance-20261228-26",
+        "caption": "Lợi ích ròng theo cách phân bổ ngân sách; triệu đồng",
+        "headers": [
+          "Cửa sổ tính",
+          "300 vào A",
+          "150 vào A + 150 vào B",
+          "300 vào B"
+        ],
+        "rows": [
+          [
+            "180 ngày",
+            "8,748",
+            "8,623",
+            "8,498"
+          ],
+          [
+            "365 ngày",
+            "20,792",
+            "23,503",
+            "26,214"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261228-27",
+        "body": "Ở ngày 180, chia đôi cho lợi ích 8,623 triệu đồng, thấp hơn dồn vào A. Ở ngày 365, chia đôi cho 23,503 triệu đồng, thấp hơn dồn vào B. Chia đôi không tạo thêm lợi ích toán học khi mọi đầu vào đều tuyến tính và đã biết. Nếu hợp đồng có mức trả tối đa, phí tối thiểu hoặc phần được miễn phí, cần áp dụng các điều kiện đó trước; kết quả có thể thay đổi."
+      },
+      {
+        "type": "heading",
+        "id": "finance-20261228-28",
+        "title": "7. Áp dụng vào hồ sơ The Privé và Palm River"
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261228-29",
+        "body": "Ảnh chính sách giúp nhận diện câu hỏi về giai đoạn sau hỗ trợ lãi. Để điền bảng cho một căn cụ thể, cần có dư nợ thực của từng khế ước, lãi đang tự chịu, ngày điều chỉnh kế tiếp, số gốc đến hạn và báo số tiền phải chi cho giao dịch trả trước. Phí cần ghi rõ tỷ lệ, cơ sở tính, ngày áp dụng và các khoản thu thêm. Quyền chọn phần dư nợ phải được ngân hàng xác nhận; việc tồn tại nhiều lần giải ngân chưa đủ để suy ra có thể tùy ý phân bổ tiền."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261228-30",
+        "body": "FAQ vay nhà dự án của Techcombank, đọc ngày 28/12/2026, cho biết trả trước một phần hoặc toàn bộ và phí liên quan theo hợp đồng tín dụng; công thức lãi dùng dư nợ thực tế, số ngày trong kỳ và cơ sở 365. Đây là nguồn về thủ tục và phương pháp, không xác nhận ngân hàng này tài trợ hai dự án hoặc áp dụng bộ lãi, phí trong bài."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261228-31",
+        "body": "Bước quyết định là lấy lịch sau trả trước cho từng phần dư nợ rồi thay vào phép so cùng ngân sách. Nếu còn được hỗ trợ lãi, nghĩa vụ tự trả ở một phần có thể khác lãi danh nghĩa; nếu đã bắt đầu trả gốc, dư nợ không còn cố định như bảng. Với hồ sơ đúng các giả định đang xét, A đứng trên ở 180 ngày và B đứng trên ở 365 ngày. Kết luận chỉ có ý nghĩa cùng thời gian dự kiến giữ phần dư nợ và cùng quyền phân bổ đã được xác nhận."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "300 triệu đồng trong bảng có bao gồm phí trả trước không?",
+        "answer": "Có. Tổng tiền chi ngay là 300 triệu đồng. Với phí 1% tính trên gốc thực trả, giảm được 297,030 triệu đồng gốc; với phí 3%, giảm 291,262 triệu đồng. Các số là giả định, không phải báo phí ngân hàng."
+      },
+      {
+        "question": "Vì sao phần vay lãi 12% chưa chắc nên được trả trước?",
+        "answer": "Phần lãi 12% trong mô hình có phí 3%, cao hơn phần lãi 8% có phí 1%. Với cùng ngân sách gồm phí, ở 180 ngày lợi ích ròng của phần 8% là 8,748 triệu đồng, cao hơn 8,498 triệu của phần 12%. Từ ngày nguyên 189, thứ tự đổi trong bộ giả định này."
+      },
+      {
+        "question": "Có thể tự chọn khế ước để phân bổ tiền trả trước không?",
+        "answer": "Bài chỉ giả định đã có chấp thuận cho lựa chọn đó. Cần xác nhận với ngân hàng và đối chiếu lịch sau trả trước. Hai ảnh chính sách dự án không chứng minh quyền chọn phần dư nợ hoặc biểu phí đang áp dụng."
+      }
+    ]
+  },
+  {
+    "id": "staging-macro-20261228-green-skyline-metro-pg",
+    "slug": "green-skyline-lich-metro-2027-von-nang-cap-nha-may-pg-20261228",
+    "legacySlugs": [],
+    "title": "Green Skyline: lịch metro 2027 và vốn nâng cấp nhà máy P&G",
+    "summary": "Các bản tin ngày 26/12 nêu những mốc chuẩn bị, lễ khởi công và triển khai thi công metro khác nhau trong năm 2027. Với Green Skyline tại QL1K–GS1, cần đọc kết nối tương lai cùng mục đích sử dụng vốn của doanh nghiệp đang hoạt động, như khoản nâng cấp nhà máy P&G Bình Dương.",
+    "topic": "macro",
+    "contentType": "analysis",
+    "status": "staging",
+    "workflow_status": "staging",
+    "originalUrl": "https://staging.realness.vn/phan-tich/green-skyline-lich-metro-2027-von-nang-cap-nha-may-pg-20261228/",
+    "sourceName": "Quang Vinh",
+    "authorName": "Quang Vinh",
+    "authorId": "quang-vinh",
+    "readingTime": "8 phút đọc",
+    "sourceRefs": [
+      "https://thanhnien.vn/tphcm-du-kien-khoi-cong-cung-luc-3-tuyen-metro-vao-ngay-412027-185261225170317939.htm",
+      "https://dantri.com.vn/thoi-su/tphcm-lui-moc-khoi-cong-loat-du-an-metro-sang-2027-20261226080226684.htm",
+      "https://htv.vn/pg-day-manh-san-xuat-xanh-voi-lo-hoi-sinh-khoi-moi-222261207104942095.htm",
+      "https://bizhub.vietnamnews.vn/pampg-highlights-continued-investment-in-viet-nam-with-new-biomass-boiler-project-post420805.html",
+      "https://realness.vn/du-an/green-skyline/"
+    ],
+    "publishedAt": "28/12/2026",
+    "modifiedAt": "28/12/2026",
+    "relatedEntityIds": [
+      "green-skyline"
+    ],
+    "parentProjectSlug": "green-skyline",
+    "parentProjectName": "Green Skyline",
+    "disclosure": "",
+    "canonical": true,
+    "heroImage": "/assets/green-skyline/vi-tri-thuc-te-green-skyline-ql1k-gs1.jpg",
+    "heroImageUrl": "https://staging.realness.vn/assets/green-skyline/vi-tri-thuc-te-green-skyline-ql1k-gs1.jpg",
+    "secondaryImageUrl": "https://staging.realness.vn/assets/green-skyline/green-skyline-tbs-land.webp",
+    "images": [
+      {
+        "src": "/assets/green-skyline/vi-tri-thuc-te-green-skyline-ql1k-gs1.jpg",
+        "alt": "Vị trí Green Skyline tại giao lộ Quốc lộ 1K–GS1, cạnh GO! Dĩ An và Bệnh viện Hoàn Mỹ",
+        "caption": "Vị trí Green Skyline tại góc Quốc lộ 1K–GS1 trong tư liệu dự án. Ảnh có nhãn GO! Dĩ An và Bệnh viện Hoàn Mỹ, chưa xác định ngày chụp; không dùng để xác nhận tiến độ xây dựng ngày 28/12/2026.",
+        "url": "https://staging.realness.vn/assets/green-skyline/vi-tri-thuc-te-green-skyline-ql1k-gs1.jpg",
+        "cleanUrl": "/assets/green-skyline/vi-tri-thuc-te-green-skyline-ql1k-gs1.jpg",
+        "aspectRatio": "16:9"
+      },
+      {
+        "src": "/assets/green-skyline/green-skyline-tbs-land.webp",
+        "alt": "Phối cảnh tổng thể các tháp Green Skyline của TBS Land, khối đế và các tuyến đường bao quanh",
+        "caption": "Phối cảnh tổng thể Green Skyline với cụm tháp và khối đế trên khu đất dự án. Hình minh họa kiến trúc và cảnh quan, không phải ảnh hiện trạng hoặc phối cảnh toàn bộ khu đô thị Green Square 39ha.",
+        "url": "https://staging.realness.vn/assets/green-skyline/green-skyline-tbs-land.webp",
+        "cleanUrl": "/assets/green-skyline/green-skyline-tbs-land.webp",
+        "aspectRatio": "16:9"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "heading",
+        "title": "1. Lịch metro mới cần được đọc theo từng bước triển khai",
+        "id": "macro-20261228-01"
+      },
+      {
+        "type": "paragraph",
+        "body": "Green Skyline được giới thiệu tại giao lộ Quốc lộ 1K–GS1, phường Đông Hòa, TP.HCM. Ảnh vị trí cho thấy dự án trong mạng đường đô thị đang sử dụng, cạnh các công trình thương mại và y tế. Để đánh giá kết nối với các cơ sở sản xuất ở vùng Bình Dương trước đây, cần xác định cổng nơi làm việc và hành trình thực tế từ địa chỉ này. [5]",
+        "id": "macro-20261228-02"
+      },
+      {
+        "type": "paragraph",
+        "body": "Thanh Niên ngày 26/12/2026 dẫn Ban Quản lý đường sắt đô thị về dự kiến tổ chức lễ khởi công ngày 4/1/2027 cho ba tuyến: Thành phố mới Bình Dương–Suối Tiên, Thủ Dầu Một–TP.HCM và Tân Sơn Nhất–Phú Hữu. Cùng bản tin, mục tiêu triển khai thi công cả ba dự án được nêu là quý III/2027, sau khi đáp ứng điều kiện. Ngày lễ và thời điểm thi công vì thế cần được giữ thành hai mốc. [1]",
+        "id": "macro-20261228-03"
+      },
+      {
+        "type": "paragraph",
+        "body": "Dân trí cùng ngày dẫn báo cáo Sở Xây dựng, nêu hai tuyến nối khu vực Bình Dương dự kiến được phê duyệt và khởi công trong tháng 1/2027; tuyến Tân Sơn Nhất–Phú Hữu dự kiến khởi công chậm nhất quý II/2027. Hai nguồn dẫn các văn bản và mốc chuẩn bị khác nhau. Bài giữ nguyên phạm vi từng nguồn, chưa chọn một ngày làm tiến độ thực hiện đã xác nhận. [2]",
+        "id": "macro-20261228-04"
+      },
+      {
+        "type": "paragraph",
+        "body": "Các mốc được hai bản tin ngày 26/12 nêu",
+        "id": "macro-20261228-05"
+      },
+      {
+        "type": "paragraph",
+        "body": "Nguồn: Thanh Niên · Mốc kế hoạch: Lễ ngày 4/1; triển khai thi công quý III/2027. [1] · Phạm vi cần giữ: Ba dự án được bản tin liệt kê; còn điều kiện chuẩn bị.",
+        "id": "macro-20261228-06"
+      },
+      {
+        "type": "paragraph",
+        "body": "Nguồn: Dân trí · Mốc kế hoạch: Tháng 1/2027 cho hai tuyến Bình Dương; quý II/2027 cho tuyến số 6. [2] · Phạm vi cần giữ: Các mốc trong báo cáo Sở Xây dựng được nguồn dẫn.",
+        "id": "macro-20261228-07"
+      },
+      {
+        "type": "paragraph",
+        "body": "Những mốc này chưa cung cấp một lịch vận hành để tính chuyến đi làm bằng tuyến mới. Với Green Skyline, đánh giá hiện tại vẫn cần dựa trên đường đang khai thác và phương tiện có thể sử dụng. Khi hồ sơ tuyến, vị trí ga và tổ chức trung chuyển được cập nhật, mới có thể tính thêm chặng tới ga, thời gian chờ, đổi tuyến và đoạn cuối tới cổng doanh nghiệp.",
+        "id": "macro-20261228-08"
+      },
+      {
+        "type": "paragraph",
+        "body": "Khoảng cách tới một trục đường hoặc tuyến quy hoạch chưa đủ để xác nhận khả năng đi bộ tới ga. Việc nhận diện đúng tuyến cũng cần được thực hiện theo từng dự án: số hiệu tuyến trong các chương trình đầu tư khác nhau có thể đi kèm tên đầu cuối khác nhau. Trong bài này, tên đầu cuối được giữ để người đọc tránh ghép nhầm tuyến mới với một dịch vụ tàu đã vận hành.",
+        "id": "macro-20261228-09"
+      },
+      {
+        "type": "heading",
+        "title": "2. Quy hoạch Green Skyline và điều kiện cư trú cần đối chiếu",
+        "id": "macro-20261228-10"
+      },
+      {
+        "type": "paragraph",
+        "body": "Hồ sơ Green Skyline giới thiệu khu đất khoảng 1,32ha, bốn tháp cao 28–40 tầng và hai tầng hầm, với khoảng 1.296 sản phẩm. Bảng tổng quan dùng cách gọi số sản phẩm bên cạnh các loại hình căn hộ, duplex, penthouse và shophouse; khi so sánh nguồn cung cần tiếp tục đối chiếu cơ cấu chi tiết. Diện tích khu đất này cũng cần giữ riêng với quy mô 39ha của Green Square được nhắc trong tư liệu khu vực. [5]",
+        "id": "macro-20261228-11"
+      },
+      {
+        "type": "paragraph",
+        "body": "Một người đi làm theo ca có thể ưu tiên đường tới nhà máy và khả năng đón xe đưa rước. Một hộ có con đi học còn phải cân nhắc lịch sinh hoạt của các thành viên. Đặc điểm vị trí tại QL1K–GS1 chỉ trở thành lợi thế có thể đo khi được đặt cạnh các nhu cầu đó, cùng điều kiện ra vào, đỗ xe và tổng chi phí sử dụng căn nhà.",
+        "id": "macro-20261228-12"
+      },
+      {
+        "type": "paragraph",
+        "body": "Đối với lựa chọn cư trú dài hạn, nên so sánh sản phẩm theo cùng thời điểm có thể sử dụng và cùng mức hoàn thiện nội thất. Đối với người công tác ngắn hạn, điều khoản thuê và dịch vụ có thể quan trọng hơn diện tích lớn. Phân biệt các nhóm này giúp tránh dùng một giả định khách thuê duy nhất cho cả đội kỹ thuật, quản lý nhà máy và gia đình người lao động.",
+        "id": "macro-20261228-13"
+      },
+      {
+        "type": "heading",
+        "title": "3. P&G cho thấy một hướng sử dụng vốn trong nhà máy hiện hữu",
+        "id": "macro-20261228-14"
+      },
+      {
+        "type": "paragraph",
+        "body": "HTV ngày 7/12/2026 dẫn thông tin P&G về mức đầu tư trung bình khoảng 5 triệu USD mỗi năm trong hai năm qua tại Nhà máy Bình Dương, cho hoạt động đổi mới sản xuất nhóm chăm sóc vải vóc và nhà cửa. Nội dung tập trung vào hiện đại hóa hạ tầng, số hóa vận hành, năng suất, chất lượng và an toàn lao động. Đây là mức chi bình quân cho nhiều hoạt động; nguồn không tách thành giá trị riêng của lò hơi mới. [3]",
+        "id": "macro-20261228-15"
+      },
+      {
+        "type": "paragraph",
+        "body": "Việt Nam News/BizHub ngày 10/12 cho biết lò hơi sinh khối được xây lắp trong khuôn viên hiện hữu của nhà máy, dùng vỏ trấu để tạo hơi và dự kiến vận hành năm 2027. Thông tin mô tả một hạng mục chuyển đổi năng lượng tại cơ sở đang hoạt động, với mục tiêu giảm phụ thuộc diesel và phát thải liên quan đến tạo hơi. [4]",
+        "id": "macro-20261228-16"
+      },
+      {
+        "type": "paragraph",
+        "body": "Trường hợp này bổ sung góc nhìn về đầu tư của doanh nghiệp nước ngoài: vốn có thể đi vào nâng cấp một cơ sở đã có, bên cạnh việc xây dựng nhà máy mới. Giá trị kinh tế của khoản chi có thể nằm ở hiệu suất, chất lượng hoặc độ ổn định vận hành. Để phân tích lao động và nhà ở, cần xác định khoản chi thay đổi công việc, kỹ năng và tổ chức nhân sự như thế nào.",
+        "id": "macro-20261228-17"
+      },
+      {
+        "type": "paragraph",
+        "body": "Mức chi bình quân được dẫn không phải số liệu đăng ký FDI mới riêng năm 2026, cũng chưa chứng minh toàn bộ khoản tiền đã được chuyển từ nước ngoài trong kỳ. Khi phân tích dòng vốn, cần tách mục đích đầu tư, nguồn tài trợ và thời điểm thực hiện. Khi phân tích thị trường thuê, cần thêm số vị trí tuyển dụng hoặc nhân sự điều chuyển có nhu cầu đổi nơi ở.",
+        "id": "macro-20261228-18"
+      },
+      {
+        "type": "paragraph",
+        "body": "Bài dùng P&G Bình Dương như một trường hợp sản xuất trong vùng để phân tích cơ chế tác động. Các nguồn được dẫn chưa chứng minh người làm tại nhà máy sẽ sử dụng một tuyến metro mới cụ thể hoặc lựa chọn Green Skyline. Mối liên hệ đó cần được kiểm tra bằng địa chỉ làm việc, lịch ca, phương tiện và ngân sách cư trú thực tế.",
+        "id": "macro-20261228-19"
+      },
+      {
+        "type": "heading",
+        "title": "4. Theo dõi nhu cầu nhân sự qua từng giai đoạn nâng cấp",
+        "id": "macro-20261228-20"
+      },
+      {
+        "type": "paragraph",
+        "body": "Trong một dự án nâng cấp thiết bị, nhóm lắp đặt, tích hợp điều khiển hoặc chạy thử có thể làm việc theo gói và theo đợt. Khi hệ thống đi vào sử dụng, công việc chuyển sang vận hành, bảo trì và quản lý nhiên liệu. Quy mô và thời hạn của hai nhóm có thể khác nhau; chỉ một kế hoạch đầu tư chưa cho biết có bao nhiêu người cần chuyển tới địa phương và trong bao lâu.",
+        "id": "macro-20261228-21"
+      },
+      {
+        "type": "paragraph",
+        "body": "Nhóm dữ liệu cần khảo sát trước khi dự báo nhu cầu thuê",
+        "id": "macro-20261228-22"
+      },
+      {
+        "type": "paragraph",
+        "body": "Giai đoạn cần khảo sát: Lắp đặt và chạy thử · Thông tin ở phía doanh nghiệp: Đội thực hiện, lịch có mặt, thời hạn công tác và đơn vị chi trả. · Thông tin ở phía nơi ở: Căn có thể sử dụng đúng thời điểm, nội thất và thời hạn thuê phù hợp.",
+        "id": "macro-20261228-23"
+      },
+      {
+        "type": "paragraph",
+        "body": "Giai đoạn cần khảo sát: Vận hành ổn định · Thông tin ở phía doanh nghiệp: Nhân sự hiện hữu, tuyển bổ sung, lịch ca và xe đưa rước. · Thông tin ở phía nơi ở: Hành trình tới cổng làm việc, điểm đón xe và chi phí ở thường xuyên.",
+        "id": "macro-20261228-24"
+      },
+      {
+        "type": "paragraph",
+        "body": "Giai đoạn cần khảo sát: Chuyển đổi phương tiện trong tương lai · Thông tin ở phía doanh nghiệp: Lịch làm việc và khả năng đổi tuyến đi lại. · Thông tin ở phía nơi ở: Chặng nối tới ga, giờ dịch vụ, thời gian chuyển tuyến và đoạn cuối.",
+        "id": "macro-20261228-25"
+      },
+      {
+        "type": "paragraph",
+        "body": "Một phần lao động có thể đã ở trong vùng và tiếp tục sử dụng nơi ở hiện tại sau khi nhà máy nâng cấp. Phần khác có thể chỉ cần lưu trú ngắn hạn trong giai đoạn thi công. Đối với Green Skyline, đây là hai tập khảo sát khác nhau: giữ ổn định nhu cầu cư trú sẵn có và hình thành nhu cầu bổ sung. Không nên gộp cả hai thành số khách thuê mới.",
+        "id": "macro-20261228-26"
+      },
+      {
+        "type": "paragraph",
+        "body": "Về giao thông, lộ trình metro mới có thể mở thêm phương án đi lại sau khi đủ điều kiện khai thác. Trong giai đoạn trước đó, hiệu quả kết nối vẫn phụ thuộc mạng đường và dịch vụ hiện hành. Nếu hệ thống nhà máy dự kiến vận hành năm 2027 còn đường sắt chưa khai thác, quyết định cư trú của đội ngũ làm việc năm đó phải được đánh giá theo điều kiện sử dụng tại thời điểm cần nhà.",
+        "id": "macro-20261228-27"
+      },
+      {
+        "type": "paragraph",
+        "body": "Tại ngày đối chiếu 28/12/2026, cập nhật metro giúp định vị các bước chuẩn bị đầu tư, còn thông tin P&G giúp nhận diện một mục đích sử dụng vốn tại nhà máy hiện hữu. Với Green Skyline, cơ sở để lượng hóa triển vọng thuê sẽ là nhu cầu nhân sự và hành trình cụ thể. Bài chưa có dữ liệu giao dịch hoặc khảo sát tuyển dụng để công bố lượng khách thuê tăng thêm hay mức tăng giá thuê từ hai diễn biến này.",
+        "id": "macro-20261228-28"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Lễ khởi công dự kiến ngày 4/1/2027 có phải ngày metro bắt đầu phục vụ người đi làm không?",
+        "answer": "Mốc lễ, triển khai thi công và vận hành là các bước khác nhau. Các bản tin được dẫn chưa cung cấp lịch khai thác để tính chuyến đi bằng những tuyến mới."
+      },
+      {
+        "question": "Khoảng 5 triệu USD mỗi năm có phải chi phí riêng của lò hơi P&G không?",
+        "answer": "Nguồn HTV nêu mức chi bình quân cho nhiều hoạt động đổi mới tại nhà máy. Giá trị riêng của lò hơi cần căn cứ công bố hoặc hồ sơ tương ứng."
+      },
+      {
+        "question": "Diện tích 39ha có phải quy mô Green Skyline không?",
+        "answer": "Hồ sơ giới thiệu khu đất Green Skyline khoảng 1,32ha. Quy mô 39ha thuộc Green Square trong tư liệu khu vực, cần được giữ riêng khi so sánh."
+      }
+    ]
+  },
+  {
     "id": "staging-comparison-20261227-happy-one-elite-palm-river",
     "slug": "so-sanh-happy-one-elite-palm-river-tien-ban-lai-loi-nhuan-20261227",
     "legacySlugs": [],
