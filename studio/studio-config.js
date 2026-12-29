@@ -1,3 +1,3 @@
 window.REALNESS_STUDIO_API = "https://realness-studio-api-staging.khaiphong-academy.workers.dev";
 window.REALNESS_STUDIO_SITE = "staging.realness.vn";
-window.REALNESS_STUDIO_RELEASE = {"version":"2.6.2","build":"e703d4c-20261228023525","builtAt":"2026-12-28T02:35:25.321Z","environment":"STAGING"};
+window.REALNESS_STUDIO_RELEASE = {"version":"2.6.2","build":"e703d4c-20261229023918","builtAt":"2026-12-29T02:39:18.343Z","environment":"STAGING"};

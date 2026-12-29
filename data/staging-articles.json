@@ -1,5 +1,1046 @@
 [
   {
+    "id": "staging-comparison-20261229-happy-one-elite-tt-genesis",
+    "slug": "so-sanh-happy-one-elite-tt-genesis-thoi-diem-thu-tien-thue-20261229",
+    "legacySlugs": [],
+    "title": "Happy One Elite và TT Genesis: định giá hai cách thu tiền thuê",
+    "summary": "Đối chiếu quy mô, diện tích sử dụng, lịch bàn giao và hồ sơ của hai dự án trước khi lập phương án khai thác. Ví dụ thu tiền cuối tháng và thu trước cả năm cho thấy tổng tiền danh nghĩa chưa phản ánh đầy đủ giá trị dòng thu.",
+    "topic": "project",
+    "contentType": "analysis",
+    "status": "staging",
+    "workflow_status": "staging",
+    "originalUrl": "https://staging.realness.vn/phan-tich/so-sanh-happy-one-elite-tt-genesis-thoi-diem-thu-tien-thue-20261229/",
+    "sourceName": "Trung Dũng",
+    "authorName": "Trung Dũng",
+    "authorId": "trung-dung",
+    "readingTime": "11 phút đọc",
+    "publishedAt": "29/12/2026",
+    "modifiedAt": "29/12/2026",
+    "sourceRefs": [
+      "https://happy-one.vn/",
+      "https://happyoneelite.com.vn/mat-bang-happy-one-elite/",
+      "https://happyoneelite.com.vn/phap-ly-happy-one-elite/",
+      "https://happyoneelite.com.vn/",
+      "https://ttgenesis.vn/",
+      "https://ttgenesis.vn/mat-bang-tang/",
+      "https://www.daiwahouse.co.jp/about/release/group/pdf/g_release_20261029.pdf",
+      "https://realness.vn/du-an/happy-one-elite/",
+      "https://realness.vn/du-an/ttgenesis2/"
+    ],
+    "relatedEntityIds": [
+      "happy-one-elite",
+      "tt-genesis"
+    ],
+    "parentProjectSlug": "happy-one-elite",
+    "parentProjectName": "Happy One Elite & TT Genesis",
+    "disclosure": "Đối chiếu nguồn công khai và kho tư liệu ngày 29/12/2026; chưa khảo sát hiện trường hoặc thẩm định đủ hồ sơ, phụ lục và hợp đồng thuê theo căn. Tài sản giả định, mức thuê, giảm giá, thời điểm nhận và tỷ lệ quy đổi là đầu vào độc lập sau khi sẵn sàng khai thác. Mô hình PV chỉ xét tiền thuê gộp, không đại diện báo giá, chính sách, lãi suất thị trường, lợi suất ròng hoặc IRR của hai dự án.",
+    "canonical": true,
+    "heroImage": "/assets/happy-one-elite/Phoi-canh-du-an-happy-one-elite-tam-binh.jpg",
+    "heroImageUrl": "https://staging.realness.vn/assets/happy-one-elite/Phoi-canh-du-an-happy-one-elite-tam-binh.jpg",
+    "secondaryImageUrl": "https://staging.realness.vn/du-an/ttgenesis2/wp-content/uploads/2026/07/Thiet-ke-chua-co-ten-16.png",
+    "images": [
+      {
+        "src": "/assets/happy-one-elite/Phoi-canh-du-an-happy-one-elite-tam-binh.jpg",
+        "alt": "Phối cảnh tổng thể hai khối tháp và khối đế Happy One Elite tại Tam Bình",
+        "caption": "Happy One Elite: phối cảnh tổng thể từ trang dự án Realness.vn, dùng để nhận diện công trình và khối đế. Hình minh họa kiến trúc, không xác nhận hiện trạng xây dựng, bàn giao hoặc pháp lý của từng căn.",
+        "url": "https://staging.realness.vn/assets/happy-one-elite/Phoi-canh-du-an-happy-one-elite-tam-binh.jpg",
+        "cleanUrl": "/assets/happy-one-elite/Phoi-canh-du-an-happy-one-elite-tam-binh.jpg",
+        "aspectRatio": "1672:941"
+      },
+      {
+        "src": "/du-an/ttgenesis2/wp-content/uploads/2026/07/Thiet-ke-chua-co-ten-16.png",
+        "alt": "Phối cảnh tổng thể các khối tháp đôi và khối đế TT Genesis tại Nhà Bè",
+        "caption": "TT Genesis: phối cảnh các khối tháp và khối đế được sử dụng trong trang dự án Realness.vn. Cảnh quan trong hình là minh họa; đây không phải ảnh nghiệm thu hoặc bằng chứng đã có căn hộ cho thuê.",
+        "url": "https://staging.realness.vn/du-an/ttgenesis2/wp-content/uploads/2026/07/Thiet-ke-chua-co-ten-16.png",
+        "cleanUrl": "/du-an/ttgenesis2/wp-content/uploads/2026/07/Thiet-ke-chua-co-ten-16.png",
+        "aspectRatio": "2400:1350"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "heading",
+        "title": "1. Quy mô phải đi cùng cơ cấu sản phẩm và phạm vi mật độ",
+        "id": "comparison-20261229-01"
+      },
+      {
+        "type": "paragraph",
+        "body": "Happy One Elite ở Tam Bình và TT Genesis ở Nhà Bè có quy mô, cơ cấu và hành trình cư trú khác nhau. So sánh hiệu suất thuê cần bắt đầu từ một căn có thể sử dụng hợp pháp, ngày sẵn sàng khai thác và tổng vốn thực bỏ ra. Sau đó mới xét số tiền, lịch nhận và nghĩa vụ đi kèm. Thu sớm hơn có giá trị thời gian, nhưng mức giảm tiền thuê để đổi lấy điều đó cũng cần được tính. ",
+        "id": "comparison-20261229-02"
+      },
+      {
+        "type": "paragraph",
+        "body": "Website Happy One giới thiệu đất 8.760,7 m², hai tháp 25 tầng cùng hai tầng hầm, mật độ xây dựng 39,87%. Tổng 784 sản phẩm được chia thành 556 căn hộ, 159 officetel và 69 căn thương mại dịch vụ. Cơ cấu này cần được giữ nguyên khi đọc quy mô; chưa thể xem cả 784 sản phẩm đều là căn hộ ở hoặc có cùng điều kiện cho thuê.",
+        "id": "comparison-20261229-03"
+      },
+      {
+        "type": "source",
+        "title": "Happy One: tổng quan Happy One Elite và lịch dự kiến trên website",
+        "url": "https://happy-one.vn/",
+        "id": "comparison-20261229-04"
+      },
+      {
+        "type": "paragraph",
+        "body": "Website TT Genesis nêu 1,9 ha, hai tháp đôi 30 tầng, hai hầm và 1.438 căn hộ. Bản Realness.vn mang tên ttgenesis2 lại ghi 1.363 căn hộ, 9 penthouse và 42 duplex. Chưa rõ các nhóm đặc biệt có nằm trong tổng hay không; bài không cộng chúng thành một tổng mới. Cần hồ sơ thiết kế và danh mục áp dụng để giải thích khác biệt, thay vì lựa số lớn hơn làm quy mô chuẩn.",
+        "id": "comparison-20261229-05"
+      },
+      {
+        "type": "source",
+        "title": "TT Genesis: giới thiệu quy mô trên website dự án",
+        "url": "https://ttgenesis.vn/",
+        "id": "comparison-20261229-06"
+      },
+      {
+        "type": "source",
+        "title": "Realness.vn: trang và tư liệu hình TT Genesis",
+        "url": "https://realness.vn/du-an/ttgenesis2/",
+        "id": "comparison-20261229-07"
+      },
+      {
+        "type": "paragraph",
+        "body": "Chưa có tỷ lệ mật độ TT Genesis được xác minh cùng cơ sở đo với chỉ tiêu Happy One Elite. Chia số căn cho diện tích đất chỉ cho một chỉ số cường độ sản phẩm, không tạo ra mật độ xây dựng. Vì vậy chưa đủ cơ sở xếp hạng độ thoáng từ hai con số; cần xem diện tích chiếm đất, khối đế, khoảng cách tháp, sân và lưu thông trong cùng hồ sơ.",
+        "id": "comparison-20261229-08"
+      },
+      {
+        "type": "heading",
+        "title": "2. Vị trí và diện tích lọt lòng cần đối chiếu theo đúng căn",
+        "id": "comparison-20261229-09"
+      },
+      {
+        "type": "image",
+        "src": "/du-an/ttgenesis2/wp-content/uploads/2026/07/Thiet-ke-chua-co-ten-16.png",
+        "alt": "Phối cảnh tổng thể các khối tháp đôi và khối đế TT Genesis tại Nhà Bè",
+        "caption": "TT Genesis: phối cảnh các khối tháp và khối đế được sử dụng trong trang dự án Realness.vn. Cảnh quan trong hình là minh họa; đây không phải ảnh nghiệm thu hoặc bằng chứng đã có căn hộ cho thuê.",
+        "url": "https://staging.realness.vn/du-an/ttgenesis2/wp-content/uploads/2026/07/Thiet-ke-chua-co-ten-16.png",
+        "cleanUrl": "/du-an/ttgenesis2/wp-content/uploads/2026/07/Thiet-ke-chua-co-ten-16.png",
+        "aspectRatio": "2400:1350",
+        "id": "comparison-20261229-10"
+      },
+      {
+        "type": "paragraph",
+        "body": "Website Happy One ghi 218 Tam Bình, trong khi bản lưu Realness.vn dùng 191/2 Tam Bình. Đây là khác biệt cần đối chiếu với ranh đất và hồ sơ giao dịch, chưa phải căn cứ tự chọn một địa chỉ pháp lý. TT Genesis được giới thiệu trên đường Đào Sư Tích, xã Nhà Bè. Cần khảo sát hành trình đi làm, trường học và dịch vụ theo giờ sử dụng thực tế, không chuyển khoảng cách vùng thành số phút bảo đảm.",
+        "id": "comparison-20261229-11"
+      },
+      {
+        "type": "source",
+        "title": "Happy One: tổng quan Happy One Elite và lịch dự kiến trên website",
+        "url": "https://happy-one.vn/",
+        "id": "comparison-20261229-12"
+      },
+      {
+        "type": "source",
+        "title": "Realness.vn: trang và tư liệu hình Happy One Elite",
+        "url": "https://realness.vn/du-an/happy-one-elite/",
+        "id": "comparison-20261229-13"
+      },
+      {
+        "type": "source",
+        "title": "Realness.vn: trang và tư liệu hình TT Genesis",
+        "url": "https://realness.vn/du-an/ttgenesis2/",
+        "id": "comparison-20261229-14"
+      },
+      {
+        "type": "paragraph",
+        "body": "Trang mặt bằng của Vạn Xuân Service cho Happy One Elite liệt kê ví dụ 2PN tại tầng 8–21 có 70,82 m² tim tường và 63,15 m² sử dụng. Trang TT Genesis có mẫu Lucis B2-3.12, 2BR Basic ở tầng 3, ghi 69,00 m² tim tường và 63,42 m² lọt lòng. Đây là hai mẫu cụ thể; chưa phải diện tích nghiệm thu hoặc danh sách căn đang còn giao dịch.",
+        "id": "comparison-20261229-15"
+      },
+      {
+        "type": "source",
+        "title": "Vạn Xuân Service: mặt bằng và cặp diện tích theo loại căn Happy One Elite",
+        "url": "https://happyoneelite.com.vn/mat-bang-happy-one-elite/",
+        "id": "comparison-20261229-16"
+      },
+      {
+        "type": "source",
+        "title": "TT Genesis: loại căn và diện tích tim tường, lọt lòng",
+        "url": "https://ttgenesis.vn/mat-bang-tang/",
+        "id": "comparison-20261229-17"
+      },
+      {
+        "type": "table",
+        "title": "Hai ví dụ mặt bằng, giữ riêng chuẩn diện tích",
+        "rows": [
+          [
+            "Thông tin",
+            "Happy One Elite",
+            "TT Genesis"
+          ],
+          [
+            "Mẫu được nguồn công bố",
+            "2PN trong nhóm tầng 8–21",
+            "Lucis B2-3.12, 2BR Basic, tầng 3"
+          ],
+          [
+            "Diện tích tim tường",
+            "70,82 m²",
+            "69,00 m²"
+          ],
+          [
+            "Diện tích sử dụng/lọt lòng theo nguồn",
+            "63,15 m²",
+            "63,42 m²"
+          ],
+          [
+            "Cần kiểm tra thêm",
+            "Bản vẽ, kích thước và phụ lục của căn chọn mua",
+            "Bản vẽ, kích thước và phụ lục của căn chọn mua"
+          ]
+        ],
+        "id": "comparison-20261229-18"
+      },
+      {
+        "type": "paragraph",
+        "body": "Diện tích sử dụng gần nhau chưa có nghĩa cùng công năng hoặc cùng giá thuê. Cần đặt đồ theo kích thước thật, kiểm tra cửa sổ từng phòng, loggia, chỗ máy giặt, hành lang vào căn và tiếng ồn. Tầng, hướng nhìn, ánh nắng và vị trí thiết bị có thể làm thay đổi trải nghiệm; tên loại hai phòng ngủ chưa đủ để coi hai tài sản là tương đương.",
+        "id": "comparison-20261229-19"
+      },
+      {
+        "type": "heading",
+        "title": "3. Lịch bàn giao và hồ sơ giới hạn thời điểm bắt đầu dòng thu",
+        "id": "comparison-20261229-20"
+      },
+      {
+        "type": "paragraph",
+        "body": "Trang hồ sơ của Vạn Xuân Service nêu Happy One Elite dự kiến bàn giao quý III–IV/2029. Thông cáo Cosmos Initia ngày 29/10/2026 ghi TT Genesis dự kiến bắt đầu bàn giao khoảng quý III/2029; kế hoạch tại thời điểm 24/10 có thể thay đổi. Bản Realness.vn ttgenesis2 dùng quý IV/2029. Bài giữ riêng các mốc và thời điểm nguồn; ngày giao căn có ràng buộc phải được đọc trong hợp đồng áp dụng.",
+        "id": "comparison-20261229-21"
+      },
+      {
+        "type": "source",
+        "title": "Vạn Xuân Service: trang tổng hợp hồ sơ và lịch dự kiến Happy One Elite",
+        "url": "https://happyoneelite.com.vn/phap-ly-happy-one-elite/",
+        "id": "comparison-20261229-22"
+      },
+      {
+        "type": "source",
+        "title": "Cosmos Initia, 29/10/2026: thông cáo dự án; bảng kế hoạch tại trang 2",
+        "url": "https://www.daiwahouse.co.jp/about/release/group/pdf/g_release_20261029.pdf",
+        "id": "comparison-20261229-23"
+      },
+      {
+        "type": "source",
+        "title": "Realness.vn: trang và tư liệu hình TT Genesis",
+        "url": "https://realness.vn/du-an/ttgenesis2/",
+        "id": "comparison-20261229-24"
+      },
+      {
+        "type": "paragraph",
+        "body": "Happy One Elite được giới thiệu nội thất châu Âu; trang phân phối còn có điều kiện tặng máy lạnh theo phòng ngủ. TT Genesis trong bản Realness.vn quảng bá nhận nhà có thể ở hoặc cho thuê mà không thêm hoàn thiện. Các mô tả này chưa thay phụ lục vật liệu, số lượng thiết bị và phạm vi quà của đúng giao dịch. Cần xác định cả đồ rời, rèm, đèn, lắp đặt và công sửa lỗi trước khi đặt ngày bắt đầu thu tiền.",
+        "id": "comparison-20261229-25"
+      },
+      {
+        "type": "source",
+        "title": "Vạn Xuân Service: thông tin sản phẩm và điều kiện quà bàn giao",
+        "url": "https://happyoneelite.com.vn/",
+        "id": "comparison-20261229-26"
+      },
+      {
+        "type": "source",
+        "title": "Realness.vn: trang và tư liệu hình Happy One Elite",
+        "url": "https://realness.vn/du-an/happy-one-elite/",
+        "id": "comparison-20261229-27"
+      },
+      {
+        "type": "source",
+        "title": "Realness.vn: trang và tư liệu hình TT Genesis",
+        "url": "https://realness.vn/du-an/ttgenesis2/",
+        "id": "comparison-20261229-28"
+      },
+      {
+        "type": "paragraph",
+        "body": "Trang hồ sơ Happy One Elite được đọc ngày 29/12 còn ghi sẽ cập nhật giấy phép xây dựng và thông báo đủ điều kiện bán khi công bố, khác lời giới thiệu đầy đủ pháp lý trong bản Realness.vn. Điều đó cho thấy giới hạn thông tin công khai, không tự chứng minh dự án vi phạm hoặc mọi căn đã đủ điều kiện giao dịch. Với TT Genesis, tuyên bố có giấy phép trong bản lưu cũng cần được đối chiếu văn bản gốc và phạm vi hiệu lực.",
+        "id": "comparison-20261229-29"
+      },
+      {
+        "type": "source",
+        "title": "Vạn Xuân Service: trang tổng hợp hồ sơ và lịch dự kiến Happy One Elite",
+        "url": "https://happyoneelite.com.vn/phap-ly-happy-one-elite/",
+        "id": "comparison-20261229-30"
+      },
+      {
+        "type": "source",
+        "title": "Realness.vn: trang và tư liệu hình TT Genesis",
+        "url": "https://realness.vn/du-an/ttgenesis2/",
+        "id": "comparison-20261229-31"
+      },
+      {
+        "type": "paragraph",
+        "body": "Hồ sơ cần đi đến pháp nhân ký, công năng, quyền sử dụng đất, giấy phép, điều kiện bán của sản phẩm, tình trạng bảo đảm và nghĩa vụ còn lại. Sự tham gia của đối tác quốc tế, tên thương mại hay phối cảnh chưa xác nhận quyền sở hữu từng căn. Bài chưa thẩm định đủ bộ hồ sơ để kết luận dự án nào có pháp lý tốt hơn. Ngày nhận nhà cũng cần cộng thời gian kiểm tra, sửa lỗi, trang bị và tìm khách trước ngày có khoản thu đầu tiên.",
+        "id": "comparison-20261229-32"
+      },
+      {
+        "type": "table",
+        "title": "Bảy tiêu chí đặt trước phép tính tiền thuê",
+        "rows": [
+          [
+            "Tiêu chí",
+            "Happy One Elite",
+            "TT Genesis"
+          ],
+          [
+            "Quy mô",
+            "Hai tháp; cơ cấu căn hộ, officetel và thương mại dịch vụ cần tách",
+            "Hai tháp đôi; tổng trong hai trang còn khác nhau"
+          ],
+          [
+            "Mật độ",
+            "Website nêu 39,87%; kiểm tra hồ sơ quy hoạch áp dụng",
+            "Chưa có tỷ lệ cùng cơ sở đo để so trực tiếp"
+          ],
+          [
+            "Vị trí",
+            "Tam Bình; hai địa chỉ trong các nguồn cần đối soát",
+            "Đào Sư Tích, Nhà Bè; khảo sát hành trình theo khách dự kiến"
+          ],
+          [
+            "Mặt bằng",
+            "Giữ cặp tim tường/sử dụng của đúng mẫu",
+            "Giữ cặp tim tường/lọt lòng của đúng mã căn"
+          ],
+          [
+            "Bàn giao",
+            "Lịch dự kiến 2029 và quà có điều kiện; đọc phụ lục",
+            "Các nguồn dự kiến quý III hoặc IV/2029; đọc hợp đồng"
+          ],
+          [
+            "Pháp lý",
+            "Thông tin trang giới thiệu chưa thay hồ sơ gốc theo căn",
+            "Thông tin giấy phép và đối tác chưa thay hồ sơ giao dịch"
+          ],
+          [
+            "Hiệu suất đầu tư/thuê",
+            "Cần giá vốn, tiền thuê có bằng chứng và lịch thu/chi",
+            "Cùng phương pháp; chưa đủ dữ liệu xếp hạng lợi suất"
+          ]
+        ],
+        "id": "comparison-20261229-33"
+      },
+      {
+        "type": "heading",
+        "title": "4. Mô hình độc lập: 204 triệu cuối tháng hay 193,8 triệu nhận ngay?",
+        "id": "comparison-20261229-34"
+      },
+      {
+        "type": "paragraph",
+        "body": "Ví dụ dưới đây chỉ xét một tài sản giả định đã sẵn sàng cho thuê, không gán cho Happy One Elite hoặc TT Genesis. Kỳ thuê đủ 12 tháng; phương án M nhận 17 triệu đồng vào cuối mỗi tháng, từ tháng 1 đến tháng 12. Phương án N nhận trước toàn bộ tiền thuê năm tại tháng 0, giảm 5% so với tổng danh nghĩa 204 triệu, nên nhận 193,8 triệu đồng. Đây là đầu vào tác giả đặt, không phải báo giá hay chính sách của hai dự án.",
+        "id": "comparison-20261229-35"
+      },
+      {
+        "type": "paragraph",
+        "body": "Hai phương án cùng kỳ sử dụng và giả định thu đủ, đúng hạn. Mô hình chỉ so giá trị hiện tại của tiền thuê gộp. Chưa tính thuế, chi phí vận hành, cọc, rủi ro không trả tiền, chấm dứt sớm, nghĩa vụ hoàn tiền, vay hoặc giá bán lại. Vì chưa có giá vốn và các dòng chi, kết quả không phải lợi suất ròng, IRR hoặc hiệu quả đầu tư toàn kỳ.",
+        "id": "comparison-20261229-36"
+      },
+      {
+        "type": "paragraph",
+        "body": "Gọi d là tỷ lệ quy đổi hiệu dụng một năm, do tác giả giả định để kiểm tra độ nhạy. Tỷ lệ hiệu dụng tháng tương ứng là r = (1 + d)^(1/12) − 1. Giá trị tại tháng 0 của phương án M bằng tổng 17/(1 + r)^m với m từ 1 đến 12, đơn vị triệu đồng. Phương án N đã nhận tại tháng 0 nên có giá trị hiện tại 193,8 triệu. Không chia thẳng d cho 12 khi d đang được định nghĩa là tỷ lệ hiệu dụng năm.",
+        "id": "comparison-20261229-37"
+      },
+      {
+        "type": "table",
+        "title": "Giá trị tại tháng 0 của cùng kỳ thuê; tiền tính bằng triệu đồng",
+        "rows": [
+          [
+            "Tỷ lệ quy đổi hiệu dụng năm giả định",
+            "PV thu cuối từng tháng M",
+            "PV nhận trước N",
+            "N trừ M",
+            "Mức giảm tương đương về PV"
+          ],
+          [
+            "0%",
+            "204,000",
+            "193,800",
+            "−10,200",
+            "0,00%"
+          ],
+          [
+            "8%",
+            "195,719",
+            "193,800",
+            "−1,919",
+            "4,06%"
+          ],
+          [
+            "12%",
+            "191,956",
+            "193,800",
+            "+1,844",
+            "5,90%"
+          ]
+        ],
+        "id": "comparison-20261229-38"
+      },
+      {
+        "type": "paragraph",
+        "body": "Ở giả định 8%/năm, mức tháng tương ứng khoảng 0,643403%; chuỗi nhận cuối tháng có PV khoảng 195,719 triệu, cao hơn khoản nhận trước 193,8 triệu khoảng 1,919 triệu. Mức giảm tiền thuê tương đương về PV là 1 − 195,718583/204, khoảng 4,06%. Giảm 5% trong ví dụ vượt mức tương đương này; chỉ xét thời điểm thu, phần giảm chưa được bù hết.",
+        "id": "comparison-20261229-39"
+      },
+      {
+        "type": "paragraph",
+        "body": "Khi thay tỷ lệ giả định thành 12%/năm, PV chuỗi cuối tháng còn khoảng 191,956 triệu; nhận trước 193,8 triệu cao hơn khoảng 1,844 triệu. Mức giảm tương đương tăng lên khoảng 5,90%. Kết luận đổi vì đầu vào quy đổi đổi, không vì tài sản bỗng cho thuê tốt hơn. Các mức 8% và 12% không phải lãi tiền gửi, lãi vay hiện hành hoặc suất sinh lời yêu cầu đã xác lập cho bất kỳ dự án nào.",
+        "id": "comparison-20261229-40"
+      },
+      {
+        "type": "heading",
+        "title": "5. Tiền nhận sớm còn gắn với thời gian sử dụng và nghĩa vụ",
+        "id": "comparison-20261229-41"
+      },
+      {
+        "type": "paragraph",
+        "body": "PV đang trả lời câu hỏi về thời điểm nhận tiền. Việc nhận 193,8 triệu tại tháng 0 chưa đồng nghĩa toàn bộ là thu nhập đã thực hiện ngay trong tháng đó: khoản thu gắn với 12 tháng cho thuê và điều khoản hoàn, đối soát khi hợp đồng thay đổi. Cần theo dõi thời gian được hưởng, nghĩa vụ còn lại và số tiền có thể phải hoàn; không dùng số dư tài khoản thay kết quả khai thác từng tháng.",
+        "id": "comparison-20261229-42"
+      },
+      {
+        "type": "paragraph",
+        "body": "Nếu hợp đồng thực tế thu đầu tháng, chuỗi tiền phải chuyển sang tháng 0–11; khi các giả định khác giữ nguyên, PV của chuỗi này bằng PV cuối tháng nhân (1 + r). Nếu nhận trước vào một ngày muộn hơn hoặc chia thành hai đợt, phải dịch đúng từng khoản. Không áp nguyên bảng cuối tháng cho lịch thanh toán khác, dù tổng tiền danh nghĩa giống nhau.",
+        "id": "comparison-20261229-43"
+      },
+      {
+        "type": "paragraph",
+        "body": "Khoản nhận trước có thể giúp giảm thiếu hụt thanh khoản, nhưng còn phải xem tiền sẽ được dùng khi nào, chi phí nào chủ nhà chịu và khả năng thực hiện nghĩa vụ hợp đồng. Nếu thêm rủi ro khách không trả đủ, lịch hoàn tiền, sửa chữa hay tái đầu tư, phải thêm các dòng và giả định riêng. Không lấy chênh lệch PV đơn giản làm giá trị chắc chắn của việc giảm rủi ro hoặc cam kết có thể tái đầu tư ở một mức lợi nhuận cụ thể.",
+        "id": "comparison-20261229-44"
+      },
+      {
+        "type": "heading",
+        "title": "6. Lập cùng ngày định giá trước khi so hai dự án",
+        "id": "comparison-20261229-45"
+      },
+      {
+        "type": "paragraph",
+        "body": "Với Happy One Elite, cần khóa mã căn và công năng, giải quyết khác biệt địa chỉ, kiểm tra hồ sơ, gói thiết bị và lịch giao. Với TT Genesis, cần đối soát cơ cấu sản phẩm, mốc bàn giao giữa các nguồn và phạm vi hoàn thiện. Cả hai đều cần một ngày dự kiến sẵn sàng sử dụng dựa trên hợp đồng và kiểm tra thực tế; lịch quảng bá chưa phải ngày bắt đầu thu tiền bảo đảm.",
+        "id": "comparison-20261229-46"
+      },
+      {
+        "type": "paragraph",
+        "body": "Khi so từ ngày mua, đưa lịch thanh toán mua nhà, tiền hoàn thiện, phí, thuế, vay và thời gian chờ vào cùng mốc. Tiền thuê phải có bằng chứng của căn tương đồng, kèm thời điểm, đồ đạc, điều kiện hợp đồng và tỷ lệ trống. Sau đó mới tính dòng ròng và giá trị tài sản cuối kỳ. Bảng giả định sau khi sẵn sàng cho thuê không thể bỏ qua vài năm chờ để kết luận hiệu quả đầu tư hiện tại.",
+        "id": "comparison-20261229-47"
+      },
+      {
+        "type": "paragraph",
+        "body": "Tổng tiền năm lớn hơn chưa luôn có PV lớn hơn; nhận trước nhiều hơn cũng chưa chứng minh lợi suất ròng cao hơn. Với hai dự án đang so, chưa có bộ giá vốn, mẫu thuê thực nhận và chi phí theo căn đủ để xếp hạng. Giá trị của phép tính là làm rõ mức giảm tiền thuê, lịch nhận và tỷ lệ quy đổi đang tạo ra chênh lệch nào, rồi kiểm tra chúng bằng hồ sơ của đúng giao dịch.",
+        "id": "comparison-20261229-48"
+      }
+    ],
+    "faq": [
+      {
+        "question": "17 triệu/tháng và giảm 5% có phải mức thuê của hai dự án không?",
+        "answer": "Không. Đây là ví dụ độc lập về một tài sản giả định đã sẵn sàng cho thuê. Bài không gán đầu vào này cho Happy One Elite hoặc TT Genesis và không dự báo tiền thuê của hai dự án."
+      },
+      {
+        "question": "Vì sao nhận trước ít tiền hơn vẫn có thể có PV cao hơn?",
+        "answer": "Khoản nhận trước đến sớm hơn. Trong ví dụ, ở tỷ lệ quy đổi giả định 12%/năm, 193,8 triệu nhận tại tháng 0 cao hơn PV khoảng 191,956 triệu của chuỗi cuối tháng. Kết quả phụ thuộc lịch thu và tỷ lệ quy đổi."
+      },
+      {
+        "question": "Tỷ lệ 8% và 12% có phải lãi suất thị trường không?",
+        "answer": "Không. Chúng chỉ là đầu vào kiểm tra độ nhạy do tác giả đặt. Không thể xem là lãi vay, lãi tiền gửi hiện hành hoặc suất sinh lời được bảo đảm."
+      },
+      {
+        "question": "Bảng có thể dùng cho hợp đồng thu đầu tháng không?",
+        "answer": "Cần tính lại với tháng 0–11 thay cho tháng 1–12. Bảng hiện tại chỉ so tiền thuê gộp cuối tháng với khoản nhận trước tại tháng 0; chưa tính chi phí, thuế, cọc, tài trợ, rủi ro hoặc giá bán lại."
+      }
+    ]
+  },
+  {
+    "id": "staging-finance-20261229-lai-suat-san",
+    "slug": "lai-suat-san-sau-uu-dai-green-skyline-vlasta-premier-20261229",
+    "legacySlugs": [],
+    "title": "Green Skyline, Vlasta Premier: đọc lãi sau ưu đãi khi có sàn",
+    "summary": "Nếu khoản vay có sàn 8,5%/năm và biên độ 3 điểm phần trăm, tham chiếu giảm từ 6% xuống 5% chỉ làm lãi áp dụng giảm từ 9% xuống 8,5%. Bảng giả định dư nợ 3 tỷ đồng cho thấy cần tính từng kỳ, thay vì đưa toàn bộ mức giảm tham chiếu vào ngân sách.",
+    "topic": "finance",
+    "contentType": "analysis",
+    "status": "staging",
+    "workflow_status": "staging",
+    "originalUrl": "https://staging.realness.vn/phan-tich/lai-suat-san-sau-uu-dai-green-skyline-vlasta-premier-20261229/",
+    "sourceName": "Ngân Khánh",
+    "authorName": "Ngân Khánh",
+    "authorId": "ngan-khanh",
+    "readingTime": "9 phút",
+    "sourceRefs": [
+      "https://realness.vn/du-an/green-skyline/",
+      "https://realness.vn/du-an/vlasta-premier/",
+      "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/86-vbhn-nhnn.pdf",
+      "https://techcombank.com/khach-hang-ca-nhan/vay/vay-mua-nha/vay-mua-nha-du-an-truc-tiep-tu-chu-dau-tu"
+    ],
+    "publishedAt": "29/12/2026",
+    "modifiedAt": "29/12/2026",
+    "relatedEntityIds": [
+      "green-skyline",
+      "vlasta-premier"
+    ],
+    "parentProjectSlug": "green-skyline",
+    "parentProjectName": "Green Skyline & Vlasta Premier",
+    "disclosure": "Sàn 8,5%, biên độ 3 điểm phần trăm, đường tham chiếu và dư nợ 3 tỷ đồng đều là giả định. Bài không xác nhận Green Skyline hoặc Vlasta Premier có điều khoản sàn này, không xác nhận hiệu lực ảnh chính sách hiện tại và không dự báo lãi suất năm 2029.",
+    "canonical": true,
+    "heroImage": "/assets/green-skyline/bang-gia-va-chinh-sach-ban-hang-green-skyline.webp",
+    "heroImageUrl": "https://staging.realness.vn/assets/green-skyline/bang-gia-va-chinh-sach-ban-hang-green-skyline.webp",
+    "secondaryImageUrl": "https://staging.realness.vn/assets/vlasta-premier/media/vlasta-5-chinh-sach-ban-hang.jpg",
+    "images": [
+      {
+        "src": "/assets/green-skyline/bang-gia-va-chinh-sach-ban-hang-green-skyline.webp",
+        "alt": "Tư liệu bảng giá và chính sách Green Skyline nêu hỗ trợ vay 50 đến 70 phần trăm và ưu đãi lãi 18 đến 24 tháng",
+        "caption": "Ảnh chính sách Green Skyline trong kho hồ sơ nêu ưu đãi lãi trong 18–24 tháng. Khi tính giai đoạn sau ưu đãi, cần xem công thức lãi trong hồ sơ tín dụng. Ảnh không nêu sàn 8,5% hoặc biên độ 3 điểm phần trăm của mô hình; hiệu lực hiện tại chưa được xác minh.",
+        "url": "https://staging.realness.vn/assets/green-skyline/bang-gia-va-chinh-sach-ban-hang-green-skyline.webp",
+        "cleanUrl": "/assets/green-skyline/bang-gia-va-chinh-sach-ban-hang-green-skyline.webp",
+        "aspectRatio": "2:3"
+      },
+      {
+        "src": "/assets/vlasta-premier/media/vlasta-5-chinh-sach-ban-hang.jpg",
+        "alt": "Tư liệu chính sách Vlasta Premier nêu hỗ trợ vay 65 phần trăm, ưu đãi lãi đến 31 tháng 12 năm 2028 và ân hạn gốc 3 đến 5 năm",
+        "caption": "Ảnh Vlasta Premier ghi ưu đãi lãi đến 31/12/2028 và ân hạn gốc 3–5 năm. Bài chọn năm 2029 làm cửa sổ mô phỏng sau mốc trên ảnh, với giả định riêng về ân hạn; ảnh không xác nhận công thức lãi sau hỗ trợ hoặc lịch trả nợ của một căn cụ thể.",
+        "url": "https://staging.realness.vn/assets/vlasta-premier/media/vlasta-5-chinh-sach-ban-hang.jpg",
+        "cleanUrl": "/assets/vlasta-premier/media/vlasta-5-chinh-sach-ban-hang.jpg",
+        "aspectRatio": "2:3"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "heading",
+        "id": "finance-20261229-01",
+        "title": "1. Ảnh ưu đãi chưa cho biết toàn bộ lãi sau hỗ trợ"
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261229-02",
+        "body": "Tư liệu Green Skyline nêu ưu đãi lãi 18–24 tháng; tư liệu Vlasta Premier ghi ưu đãi lãi đến 31/12/2028, kèm ân hạn gốc 3–5 năm. Đây là thông tin trên hai ảnh lưu trữ, chưa được xác minh hiệu lực hiện tại. Khi lập ngân sách sau hỗ trợ, người mua cần một công thức lãi và lịch trả nợ của đúng hồ sơ, thay vì kéo dài mức giới thiệu sang các năm tiếp theo."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261229-03",
+        "body": "Một biến số cần kiểm tra là mức lãi tối thiểu, nếu có. Bài giả định cơ chế lấy mức lớn hơn giữa lãi tham chiếu cộng biên độ và một sàn đã xác định. Cơ chế này giúp tính thử tình huống lãi tham chiếu giảm nhưng số lãi tự chịu giảm ít hơn. Nó không chứng minh các khoản vay tại hai dự án có sàn, cũng không thay thế việc đọc đầy đủ thỏa thuận tín dụng."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261229-04",
+        "body": "Cửa sổ mô phỏng là 01/01/2029 đến trước 01/01/2030. Mốc này nằm sau ngày kết thúc ưu đãi ghi trên ảnh Vlasta Premier. Với Green Skyline, ngày hết ưu đãi thực tế cần xác định riêng; bài chỉ giả định đã hết trước khi bắt đầu cửa sổ. Không lấy mốc trên ảnh của dự án này gán cho dự án kia."
+      },
+      {
+        "type": "heading",
+        "id": "finance-20261229-05",
+        "title": "2. Tách tham chiếu, biên độ và sàn thành ba ô dữ liệu"
+      },
+      {
+        "type": "table",
+        "id": "finance-20261229-06",
+        "caption": "Đầu vào của mô hình, không phải báo giá tín dụng",
+        "headers": [
+          "Thông số",
+          "Giả định dùng trong bảng"
+        ],
+        "rows": [
+          [
+            "Dư nợ đã giải ngân",
+            "3.000 triệu đồng, không đổi trong cả năm"
+          ],
+          [
+            "Trả gốc",
+            "Giả định còn ân hạn đến hết 31/12/2029; không có khoản gốc đến hạn trong cửa sổ"
+          ],
+          [
+            "Biên độ",
+            "Cộng 3 điểm phần trăm vào tham chiếu"
+          ],
+          [
+            "Sàn lãi suất áp dụng",
+            "8,5%/năm, giữ nguyên trong cửa sổ"
+          ],
+          [
+            "Tham chiếu tại bốn lần điều chỉnh",
+            "Quý I: 6%; quý II: 5,5%; quý III: 5%; quý IV: 4%"
+          ],
+          [
+            "Ngày điều chỉnh giả định",
+            "01/01, 01/04, 01/07 và 01/10/2029; mức mới có hiệu lực ngay"
+          ],
+          [
+            "Cách tính lãi",
+            "Lãi đơn trên dư nợ thực tế × số ngày/365; trả lãi định kỳ, không vốn hóa"
+          ],
+          [
+            "Khoản ngoài bảng",
+            "Phí, bảo hiểm, nghĩa vụ HĐMB, sinh hoạt và các khoản thu khác được bố trí riêng"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261229-07",
+        "body": "Gọi B là lãi tham chiếu và r là lãi áp dụng: r = max(B + 3 điểm phần trăm; 8,5%). Tham chiếu ở đây là đúng chỉ số giả định được đưa vào phép tính. Khi đọc hợp đồng thật, cần xác định tên chỉ số, kỳ hạn, nguồn công bố và ngày lấy số liệu; một tin giảm lãi tiền gửi không đủ để thay cho chỉ số đó."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261229-08",
+        "body": "Biên độ 3 điểm phần trăm có nghĩa 6% + 3% = 9%/năm; không phải lấy 6% nhân 1,03. Sàn 8,5% là giới hạn dưới trong công thức giả định. Bài không đặt một giới hạn trên: khi tổng tham chiếu và biên độ vượt 8,5%, lãi áp dụng vẫn tăng theo tổng đó."
+      },
+      {
+        "type": "heading",
+        "id": "finance-20261229-09",
+        "title": "3. Ngưỡng tham chiếu 5,5% quyết định mức giảm truyền sang người vay"
+      },
+      {
+        "type": "table",
+        "id": "finance-20261229-10",
+        "caption": "Giữ cùng dư nợ 3.000 triệu đồng và cùng 30 ngày để so tác động lãi suất",
+        "headers": [
+          "Tham chiếu",
+          "Tham chiếu + 3 điểm",
+          "Lãi áp dụng có sàn",
+          "Lãi cho 30 ngày, triệu đồng"
+        ],
+        "rows": [
+          [
+            "4%",
+            "7%",
+            "8,5%",
+            "20,959"
+          ],
+          [
+            "5%",
+            "8%",
+            "8,5%",
+            "20,959"
+          ],
+          [
+            "5,5%",
+            "8,5%",
+            "8,5%",
+            "20,959"
+          ],
+          [
+            "6%",
+            "9%",
+            "9%",
+            "22,192"
+          ],
+          [
+            "7%",
+            "10%",
+            "10%",
+            "24,658"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261229-11",
+        "body": "Điểm chạm sàn là 8,5% − 3 điểm phần trăm = 5,5%. Khi tham chiếu từ 6% xuống 5%, phần cộng biên độ đi từ 9% xuống 8%. Nhưng công thức có sàn chỉ cho lãi áp dụng đi từ 9% xuống 8,5%. Tham chiếu giảm 1 điểm phần trăm, còn lãi tự chịu giảm 0,5 điểm trong ví dụ này."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261229-12",
+        "body": "Khi tham chiếu đã ở 5%, giảm tiếp xuống 4% không làm lãi áp dụng giảm thêm: cả hai vẫn cho 8,5%. Ngược lại, tham chiếu tăng lên 7% sẽ đưa lãi áp dụng lên 10%. Sàn hạn chế phần giảm dưới ngưỡng; nó không giữ khoản vay ở mức 8,5% khi tham chiếu tăng."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261229-13",
+        "body": "Bảng dùng 30 ngày như một thước đo chung, không coi mọi tháng đều có 30 ngày. Với dư nợ 3 tỷ đồng, lãi 8,5% cho khoảng 20,959 triệu đồng trong 30 ngày. Số tiền phải trích ở một kỳ thực tế còn phụ thuộc số ngày giữ từng mức dư nợ và thời điểm thu lãi trong hồ sơ."
+      },
+      {
+        "type": "heading",
+        "id": "finance-20261229-14",
+        "title": "4. Đếm ngày từng quý rồi mới cộng tiền lãi cả năm"
+      },
+      {
+        "type": "table",
+        "id": "finance-20261229-15",
+        "caption": "Mô hình điều chỉnh đầu quý năm 2029; tiền theo triệu đồng",
+        "headers": [
+          "Quý / khoảng tính",
+          "Ngày",
+          "Tham chiếu",
+          "Lãi áp dụng",
+          "Lãi có sàn"
+        ],
+        "rows": [
+          [
+            "I: 01/01–trước 01/04",
+            "90",
+            "6%",
+            "9%",
+            "66,575"
+          ],
+          [
+            "II: 01/04–trước 01/07",
+            "91",
+            "5,5%",
+            "8,5%",
+            "63,575"
+          ],
+          [
+            "III: 01/07–trước 01/10",
+            "92",
+            "5%",
+            "8,5%",
+            "64,274"
+          ],
+          [
+            "IV: 01/10–trước 01/01/2030",
+            "92",
+            "4%",
+            "8,5%",
+            "64,274"
+          ],
+          [
+            "Cả năm",
+            "365",
+            "—",
+            "Thay đổi theo quý",
+            "258,699"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261229-16",
+        "body": "Tiền lãi của mỗi khoảng là I = 3.000 × r × số ngày / 365, đơn vị triệu đồng. Quý I có 90 ngày nên lãi 9% tạo 66,575 triệu đồng. Quý II có 91 ngày ở lãi 8,5%, tạo 63,575 triệu đồng. Quý III và IV cùng 92 ngày ở 8,5%, mỗi quý tạo 64,274 triệu đồng. Tổng không làm tròn trung gian là 258,698630 triệu đồng."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261229-17",
+        "body": "Quý III có lãi phát sinh cao hơn quý II khoảng 0,699 triệu đồng dù cùng mức 8,5%. Chênh lệch đến từ một ngày tính lãi nhiều hơn, không phải ngân hàng tăng lãi suất trong mô hình. Dùng mức lãi chia bốn cho mọi quý sẽ bỏ qua khác biệt 90, 91 và 92 ngày."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261229-18",
+        "body": "Đây là bảng tổng lãi phát sinh theo quý để kiểm tra phép tính. Mô hình giả định vẫn trả lãi định kỳ, không dồn ba tháng lãi thành một nghĩa vụ duy nhất cuối quý. Lịch trích tiền cụ thể cần lấy từ ngân hàng; các ngày giả định chưa được điều chỉnh theo ngày nghỉ, ngày lễ hoặc quy tắc ngày làm việc của một hợp đồng thật."
+      },
+      {
+        "type": "heading",
+        "id": "finance-20261229-19",
+        "title": "5. Cùng đường tham chiếu, sàn làm chênh bao nhiêu?"
+      },
+      {
+        "type": "table",
+        "id": "finance-20261229-20",
+        "caption": "Giữ mọi đầu vào khác, chỉ bỏ sàn ở phương án đối chiếu; triệu đồng",
+        "headers": [
+          "Quý",
+          "Lãi suất nếu không sàn",
+          "Lãi nếu không sàn",
+          "Lãi có sàn",
+          "Chênh do sàn"
+        ],
+        "rows": [
+          [
+            "1",
+            "9%",
+            "66,575",
+            "66,575",
+            "0,000"
+          ],
+          [
+            "2",
+            "8,5%",
+            "63,575",
+            "63,575",
+            "0,000"
+          ],
+          [
+            "3",
+            "8%",
+            "60,493",
+            "64,274",
+            "3,781"
+          ],
+          [
+            "4",
+            "7%",
+            "52,932",
+            "64,274",
+            "11,342"
+          ],
+          [
+            "Cả năm",
+            "Thay đổi theo quý",
+            "243,575",
+            "258,699",
+            "15,123"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261229-21",
+        "body": "Nếu bỏ sàn và giữ cùng tham chiếu, biên độ, ngày điều chỉnh, dư nợ, lãi hai quý cuối lần lượt là 8% và 7%. Tổng lãi năm khi đó là 243,575 triệu đồng. Cơ chế sàn trong phép thử làm tổng lãi cao hơn 15,123 triệu đồng, tập trung ở quý III và IV khi tổng tham chiếu cộng biên độ đã nằm dưới 8,5%."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261229-22",
+        "body": "Khoản 15,123 triệu đồng là chênh tiền lãi giữa hai công thức giả định, không phải một loại phí thu thêm hoặc số tiền người mua mặc nhiên được hoàn. Phương án không sàn là phép đối chiếu để đo tác động riêng của sàn; bài không xác nhận có một sản phẩm cùng mọi điều kiện khác nhưng bỏ sàn đang được chào bán."
+      },
+      {
+        "type": "table",
+        "id": "finance-20261229-23",
+        "caption": "So với giả định giữ lãi 9% suốt 365 ngày; triệu đồng",
+        "headers": [
+          "Cách tính",
+          "Tổng lãi năm",
+          "Lãi giảm so với 9% cả năm"
+        ],
+        "rows": [
+          [
+            "Giữ 9% cả năm",
+            "270,000",
+            "0,000"
+          ],
+          [
+            "Điều chỉnh theo quý, có sàn 8,5%",
+            "258,699",
+            "11,301"
+          ],
+          [
+            "Cùng đường tham chiếu, không sàn",
+            "243,575",
+            "26,425"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261229-24",
+        "body": "Giữ 9% cả năm tạo 270 triệu đồng tiền lãi. Khi có sàn, đường tham chiếu giảm trong ví dụ chỉ giúp giảm 11,301 triệu đồng so với mức đó; khi không sàn, mức giảm là 26,425 triệu đồng. Không thể lấy lãi quý IV nhân cả năm, vì ba quý trước đã có số ngày và lãi suất riêng."
+      },
+      {
+        "type": "heading",
+        "id": "finance-20261229-25",
+        "title": "6. Tổng tiền lãi chưa phải toàn bộ ngân sách vay mua nhà"
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261229-26",
+        "body": "Sau năm 2029 của mô hình, dư nợ vẫn là 3 tỷ đồng do giả định chưa trả gốc. Tổng 258,699 triệu đồng chỉ là tiền lãi phát sinh trong cửa sổ, không phải tiền tất toán, tổng chi phí mua căn hộ hoặc chi phí của toàn thời hạn vay. Lãi đã trả không làm giảm gốc; giả định không vốn hóa cũng không làm dư nợ tăng do cộng thêm khoản lãi này."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261229-27",
+        "body": "Nếu bắt đầu trả gốc giữa năm, phải thay dư nợ của từng đoạn vào bảng. Khi số dư giảm, tiền lãi có thể giảm dù lãi suất không đổi; không nên quy toàn bộ mức giảm tiền trích cho việc hạ tham chiếu. Nếu một phần lãi vẫn được hỗ trợ, cần tách lãi phát sinh với phần người vay tự chi, theo đúng số tiền và thời điểm được hỗ trợ."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261229-28",
+        "body": "Người mua tại Green Skyline hoặc Vlasta Premier có thể dùng cấu trúc bảng này cho một hồ sơ riêng: nhập số dư thực, công thức lãi sau ưu đãi và ngày điều chỉnh, rồi tách ngày thu nợ với ngày đến hạn các khoản HĐMB. Các điều khoản còn thiếu cần được làm rõ trước khi dùng tiền tiết kiệm lãi dự kiến để tài trợ một nghĩa vụ khác."
+      },
+      {
+        "type": "heading",
+        "id": "finance-20261229-29",
+        "title": "7. Bốn nội dung cần đối chiếu trong thỏa thuận lãi"
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261229-30",
+        "body": "Thứ nhất là tham chiếu nào được dùng và nguồn lấy số. Thứ hai là biên độ có cố định hay thay đổi theo điều kiện nào. Thứ ba là có mức tối thiểu, tối đa hoặc quy tắc khác, và cách phối hợp chúng. Thứ tư là ngày xác định, ngày hiệu lực mức mới và cách xử lý kỳ đi qua mốc thay đổi. Mỗi nội dung cần gắn với đúng thỏa thuận, không suy từ một ảnh ưu đãi."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261229-31",
+        "body": "Khoản 5 Điều 13 trong Văn bản hợp nhất 86/VBHN-NHNN yêu cầu thỏa thuận nguyên tắc, yếu tố xác định và thời điểm điều chỉnh lãi. Điều khoản cũng quy định dùng mức thấp nhất nếu các yếu tố xác định dẫn đến nhiều mức khác nhau. Nguồn này là căn cứ đọc thỏa thuận; bài không dùng nó để xác nhận một điều khoản sàn cụ thể có hiệu lực hoặc tự bổ sung sàn vào hợp đồng."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261229-32",
+        "body": "FAQ vay nhà dự án của Techcombank trình bày lãi theo dư nợ thực tế, số ngày trong kỳ và cơ sở 365; phương thức trả phụ thuộc hồ sơ đã ký. Bài chỉ dùng nguồn cho phương pháp. Nó không xác nhận ngân hàng này tài trợ hai dự án hoặc áp dụng công thức sàn đang mô phỏng. Hai nguồn được đọc ngày 29/12/2026."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261229-33",
+        "body": "Trong bộ giả định đã nêu, ngưỡng tham chiếu 5,5% là nơi mức giảm bắt đầu bị giới hạn bởi sàn. Ngân sách sau ưu đãi vì thế cần chạy bằng công thức hoàn chỉnh ở từng ngày điều chỉnh. Dùng một mức tham chiếu cuối kỳ hoặc chỉ đọc biên độ sẽ cho số tiền khác với phép tính có sàn và đủ ngày."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Bài có xác nhận khoản vay Green Skyline hoặc Vlasta Premier có sàn 8,5% không?",
+        "answer": "Không. Sàn 8,5%, biên độ 3 điểm phần trăm và đường tham chiếu là giả định tính toán. Hai ảnh chính sách không nêu công thức này; cần kiểm tra thỏa thuận của đúng khoản vay."
+      },
+      {
+        "question": "Vì sao tham chiếu từ 6% xuống 5% nhưng lãi chỉ giảm 0,5 điểm phần trăm?",
+        "answer": "Theo công thức giả định lấy mức lớn hơn giữa tham chiếu cộng 3 điểm và sàn 8,5%, lãi áp dụng từ 9% chỉ xuống 8,5%. Khi tham chiếu giảm tiếp dưới 5,5%, lãi áp dụng vẫn giữ ở sàn nếu các đầu vào khác không đổi."
+      },
+      {
+        "question": "258,699 triệu đồng có phải tổng tiền trả để hết khoản vay?",
+        "answer": "Không. Đây là lãi của năm 2029 trong mô hình dư nợ 3 tỷ đồng giữ nguyên. Cuối năm vẫn còn 3 tỷ đồng gốc; bảng không tính phí, các nghĩa vụ mua nhà khác hoặc tiền tất toán."
+      }
+    ]
+  },
+  {
+    "id": "staging-macro-20261229-the-prive-logistics",
+    "slug": "the-prive-an-phu-ke-hoach-logistics-65-trieu-usd-long-thanh-20261229",
+    "legacySlugs": [],
+    "title": "The Privé: kết nối An Phú và kế hoạch logistics 65 triệu USD",
+    "summary": "Kế hoạch mở rộng logistics tại Long Thành bổ sung một hướng theo dõi dòng vốn trên hành lang phía Đông. Với The Privé tại Nam Rạch Chiếc, tác động tới nhu cầu cư trú cần được đọc theo tiến độ từng nhánh An Phú, từng giai đoạn đầu tư và nơi làm việc thực tế của người thuê.",
+    "topic": "macro",
+    "contentType": "analysis",
+    "status": "staging",
+    "workflow_status": "staging",
+    "originalUrl": "https://staging.realness.vn/phan-tich/the-prive-an-phu-ke-hoach-logistics-65-trieu-usd-long-thanh-20261229/",
+    "sourceName": "Quốc Công",
+    "authorName": "Quốc Công",
+    "authorId": "quoc-cong",
+    "readingTime": "8 phút đọc",
+    "sourceRefs": [
+      "https://nhandan.vn/thanh-pho-ho-chi-minh-tang-toc-thi-cong-hai-sieu-nut-giao-an-phu-va-my-thuy-tai-cua-ngo-phia-dong-post1008556.html",
+      "https://amatavn.com/news-event/business-news/celebrating-a-new-milestone-for-jeil-logistics-2-at-amata-city-long-thanh/",
+      "https://baophapluat.vn/dong-nai-trao-quyet-dinh-cho-18-du-an-cam-ket-dong-hanh-cung-nha-dau-tu.html",
+      "https://realness.vn/du-an/the-prive/"
+    ],
+    "publishedAt": "29/12/2026",
+    "modifiedAt": "29/12/2026",
+    "relatedEntityIds": [
+      "the-prive"
+    ],
+    "parentProjectSlug": "the-prive",
+    "parentProjectName": "The Privé",
+    "disclosure": "",
+    "canonical": true,
+    "heroImage": "/assets/the-prive/vi-tri-main.svg",
+    "heroImageUrl": "https://staging.realness.vn/assets/the-prive/vi-tri-main.svg",
+    "secondaryImageUrl": "https://staging.realness.vn/assets/the-prive/ban-dao-thinh-vuong.jpg",
+    "images": [
+      {
+        "src": "/assets/the-prive/vi-tri-main.svg",
+        "alt": "Sơ đồ The Privé tại Nam Rạch Chiếc, nút giao An Phú, Mai Chí Thọ và cao tốc TP.HCM–Long Thành–Dầu Giây",
+        "caption": "Sơ đồ vị trí The Privé và các trục kết nối khu Đông trong tư liệu dự án. Các tuyến đường sắt trên hình mang tính giới thiệu, không xác nhận tình trạng phê duyệt, thi công hoặc khai thác của từng tuyến.",
+        "url": "https://staging.realness.vn/assets/the-prive/vi-tri-main.svg",
+        "cleanUrl": "/assets/the-prive/vi-tri-main.svg",
+        "aspectRatio": "16:9"
+      },
+      {
+        "src": "/assets/the-prive/ban-dao-thinh-vuong.jpg",
+        "alt": "Phối cảnh tổng thể cụm tháp The Privé trên khu đất ven sông, với ga và đoàn tàu minh họa ở bên trái",
+        "caption": "Phối cảnh tổng thể The Privé trong tư liệu dự án. Ga Bình Trưng và đoàn tàu trên hình là minh họa định hướng kết nối, không xác nhận tuyến hoặc ga đã đưa vào khai thác.",
+        "url": "https://staging.realness.vn/assets/the-prive/ban-dao-thinh-vuong.jpg",
+        "cleanUrl": "/assets/the-prive/ban-dao-thinh-vuong.jpg",
+        "aspectRatio": "16:9"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "heading",
+        "title": "1. An Phú: giá trị kết nối phụ thuộc từng hướng lưu thông",
+        "id": "macro-20261229-01"
+      },
+      {
+        "type": "paragraph",
+        "body": "Sơ đồ dự án đặt The Privé tại Nam Rạch Chiếc, gần đầu mối An Phú và hành lang cao tốc TP.HCM–Long Thành–Dầu Giây. Đây là cơ sở để xem xét liên hệ giữa khu ở với các hoạt động công nghiệp, logistics phía Đông. Sơ đồ cho biết tương quan vị trí; hành trình tới một cơ sở cụ thể còn phụ thuộc đường ra vào dự án, nhánh nút giao và cổng nơi làm việc. [4]",
+        "id": "macro-20261229-02"
+      },
+      {
+        "type": "paragraph",
+        "body": "Nhân Dân ngày 8/12/2026 cho biết nút giao An Phú quy mô ba tầng, tổng mức đầu tư khoảng 3.408 tỷ đồng, đã khai thác một số hạng mục; nhánh N4 thông xe tháng 8/2026. Kế hoạch được dẫn đặt N1.1 và N1.3 trước Tết Nguyên đán 2027, N1.2 cùng phần đường khu vực nút giao vào 30/4/2027, toàn công trình trong quý III/2027. Đây là các mốc dự kiến trong bản tin, chưa phải xác nhận hoàn thành tại ngày 29/12. [1]",
+        "id": "macro-20261229-03"
+      },
+      {
+        "type": "paragraph",
+        "body": "Một nhánh mở thêm có thể giảm xung đột ở hướng đi tương ứng, trong khi hướng khác vẫn chịu phân luồng. Vì vậy, so sánh khả năng đi làm từ The Privé cần ghi cả chiều đi và chiều về, giờ xuất phát, điểm lên cao tốc và đoạn cuối tới doanh nghiệp. Thời gian trung bình chưa phản ánh hết rủi ro trễ giờ; độ dao động giữa các ngày cũng ảnh hưởng lựa chọn cư trú.",
+        "id": "macro-20261229-04"
+      },
+      {
+        "type": "paragraph",
+        "body": "Đối với hộ phải tới Long Thành thường xuyên, nên đối chiếu tổng chi phí hành trình gồm phí đường, nhiên liệu, đỗ xe và thời gian. Người chỉ đi công tác vài ngày mỗi tháng có thể đánh giá cùng tuyến đường khác với nhân sự làm ca hằng ngày. Chưa có đo đạc hành trình mới trong bài để gắn cho The Privé một số phút tiếp cận cố định.",
+        "id": "macro-20261229-05"
+      },
+      {
+        "type": "heading",
+        "title": "2. Quy hoạch The Privé và sự phù hợp với từng nhóm cư trú",
+        "id": "macro-20261229-06"
+      },
+      {
+        "type": "paragraph",
+        "body": "Bảng tổng quan trong hồ sơ dự án giới thiệu 12 tháp với 3.175 căn hộ. Quy mô này mô tả nguồn cung của The Privé, chưa cho biết bao nhiêu căn sẽ được đưa ra thị trường thuê, vào thời điểm nào và ở mức hoàn thiện nào. Các biến đó cần được đối chiếu riêng khi đánh giá khả năng phục vụ nhân sự doanh nghiệp trong vùng. [4]",
+        "id": "macro-20261229-07"
+      },
+      {
+        "type": "paragraph",
+        "body": "Một gia đình có thể cân nhắc đồng thời nơi làm việc của hai người, trường học và dịch vụ sinh hoạt. Nhân sự quản lý nhiều cơ sở có thể cần một vị trí thuận tiện cho cả văn phòng thành phố và các chuyến đi vùng. Ngược lại, người cần trực kho vào đầu ca thường đặt trọng số lớn hơn cho khoảng cách tới kho. Đây là các tình huống phân tích, chưa phải cơ cấu khách thuê đã được khảo sát tại dự án.",
+        "id": "macro-20261229-08"
+      },
+      {
+        "type": "paragraph",
+        "body": "Khi đối chiếu sản phẩm, cần giữ cùng tiêu chuẩn bàn giao, số phòng, chi phí vận hành và thời điểm có thể ở. Đặc điểm cảnh quan trên phối cảnh giúp hiểu ý đồ quy hoạch, còn khả năng sử dụng thực tế phải căn cứ hồ sơ và điều kiện bàn giao tương ứng. Hình ga hoặc đoàn tàu trên tư liệu quảng bá cũng chưa cung cấp một dịch vụ giao thông để đưa vào lịch đi làm.",
+        "id": "macro-20261229-09"
+      },
+      {
+        "type": "heading",
+        "title": "3. Kế hoạch logistics và vốn FDI cần được đặt đúng giai đoạn",
+        "id": "macro-20261229-10"
+      },
+      {
+        "type": "paragraph",
+        "body": "Amata công bố ngày 9/12/2026: biên bản ghi nhớ với JEIL Logistics 2 ngày 4/12 đề cập giai đoạn 2, vốn dự kiến 65 triệu USD trên khoảng 56.881m²; thủ tục đăng ký, cấp phép dự kiến năm 2027 và khởi công mục tiêu đầu 2028. Giai đoạn 1 đang xây dựng trên khoảng 40.956m², dự kiến vận hành tháng 3/2027. [2]",
+        "id": "macro-20261229-11"
+      },
+      {
+        "type": "paragraph",
+        "body": "Pháp Luật Việt Nam ngày 5/12 dẫn hội nghị tại Đồng Nai: 18 dự án của 17 nhà đầu tư được trao các quyết định, giấy chứng nhận; trong đó tám dự án FDI khoảng 388 triệu USD và mười dự án trong nước khoảng 13,6 nghìn tỷ đồng. Số vốn được nêu là đăng ký mới và tăng thêm. Bản tin đồng thời ghi nhận biên bản ghi nhớ giữa Amata Long Thành và Jeil Logistics 2. [3]",
+        "id": "macro-20261229-12"
+      },
+      {
+        "type": "paragraph",
+        "body": "Hai nhóm thông tin cho thấy những bước tiến khác nhau của dòng vốn. Giá trị trong biên bản ghi nhớ thể hiện kế hoạch; vốn đăng ký phản ánh bước thủ tục, còn giải ngân và hoạt động kinh doanh cần bằng chứng tiếp theo. Bài không cộng khoản mở rộng logistics vào tổng FDI tại hội nghị khi chưa có hồ sơ xác định phạm vi thống kê. Công bố Amata được dẫn cũng chưa cung cấp cơ cấu phần vốn nước ngoài trong khoản mở rộng.",
+        "id": "macro-20261229-13"
+      },
+      {
+        "type": "paragraph",
+        "body": "Các mốc cần theo dõi trên cùng hành lang",
+        "id": "macro-20261229-14"
+      },
+      {
+        "type": "paragraph",
+        "body": "Hạng mục: An Phú · Mốc nguồn công bố: Toàn công trình: quý III/2027, theo kế hoạch. [1] · Ý nghĩa đối với nghiên cứu cư trú: Kiểm tra riêng hướng đi làm đang sử dụng.",
+        "id": "macro-20261229-15"
+      },
+      {
+        "type": "paragraph",
+        "body": "Hạng mục: JEIL Logistics 2 — giai đoạn 1 · Mốc nguồn công bố: Dự kiến hoạt động tháng 3/2027. [2] · Ý nghĩa đối với nghiên cứu cư trú: Theo dõi vận hành, tuyển dụng và địa điểm nhân sự cần có mặt.",
+        "id": "macro-20261229-16"
+      },
+      {
+        "type": "paragraph",
+        "body": "Hạng mục: JEIL Logistics 2 — giai đoạn 2 · Mốc nguồn công bố: Thủ tục 2027; mục tiêu khởi công đầu 2028. [2] · Ý nghĩa đối với nghiên cứu cư trú: Chưa có mốc vận hành trong công bố được dẫn.",
+        "id": "macro-20261229-17"
+      },
+      {
+        "type": "paragraph",
+        "body": "Diện tích hai giai đoạn được công bố không phải dữ liệu về số lao động, diện tích kho cho thuê hay tỷ lệ lấp đầy. Mô hình kho, mức tự động hóa, khách hàng và cách tổ chức ca làm có thể tạo ra nhu cầu nhân sự rất khác nhau. Muốn ước tính nhà ở cần thêm số vị trí làm việc, hình thức lưu trú, ngân sách và chính sách đưa rước; chuyển trực tiếp mét vuông dự án thành số khách thuê sẽ làm sai quy mô thị trường.",
+        "id": "macro-20261229-18"
+      },
+      {
+        "type": "heading",
+        "title": "4. Từ đầu tư logistics tới nhu cầu ở: cần đo chuỗi tác động",
+        "id": "macro-20261229-19"
+      },
+      {
+        "type": "paragraph",
+        "body": "Tác động có thể đi qua ba bước: cơ sở mở hoạt động, doanh nghiệp bố trí nhân sự, rồi các hộ lựa chọn nơi ở. Mỗi bước có độ trễ và điều kiện riêng. Một dự án logistics tạo thêm công suất phục vụ hàng hóa chưa đồng nghĩa phát sinh cùng tỷ lệ nhu cầu căn hộ ở khu Đông TP.HCM. Hiệu quả vận tải có thể xuất hiện trước khi thị trường ghi nhận hợp đồng thuê nhà liên quan.",
+        "id": "macro-20261229-20"
+      },
+      {
+        "type": "paragraph",
+        "body": "Bước kiểm tra đầu tiên cho The Privé là nhận diện doanh nghiệp và nhóm nhân sự có khả năng cần kết nối cả thành phố lẫn Long Thành. Tiếp theo, so sánh hành trình từ dự án với phương án ở gần nơi làm việc trên cùng lịch ca. Cuối cùng, đối chiếu căn hộ có thể sử dụng với tổng ngân sách cư trú và đi lại. Cách đọc này giúp tách lợi thế vị trí có thể đo khỏi kỳ vọng chung về một hành lang thu hút đầu tư.",
+        "id": "macro-20261229-21"
+      },
+      {
+        "type": "paragraph",
+        "body": "Trong các kế hoạch đang được dẫn, giai đoạn logistics đầu có thể bước vào hoạt động trước khi toàn nút giao hoàn tất, còn giai đoạn mở rộng đi sau. Vì vậy, một giả định tất cả hạ tầng và cơ sở kinh doanh cùng sẵn sàng sẽ đẩy sớm tác động trong mô hình nhu cầu. Phân kỳ theo từng cơ sở và từng hướng đường sẽ phù hợp hơn khi cập nhật kịch bản cư trú.",
+        "id": "macro-20261229-22"
+      },
+      {
+        "type": "paragraph",
+        "body": "Dữ liệu hữu ích tiếp theo gồm thông báo vận hành, nhu cầu tuyển dụng theo địa điểm, chính sách thuê nhà của doanh nghiệp và hợp đồng thuê thực tế quanh dự án. Khi chưa có các quan sát đó, kết luận có thể giữ ở mức The Privé nằm trong mạng kết nối cần theo dõi; chưa đủ căn cứ định lượng khách thuê tăng thêm, tỷ lệ lấp đầy hay mức tăng giá do riêng kế hoạch logistics này.",
+        "id": "macro-20261229-23"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Khoản 65 triệu USD đã được giải ngân chưa?",
+        "answer": "Nguồn Amata được dẫn công bố kế hoạch giai đoạn mở rộng kèm các bước thủ tục tương lai; không cung cấp số vốn đã giải ngân."
+      },
+      {
+        "question": "Các nhánh An Phú có cùng một ngày hoàn thành không?",
+        "answer": "Bản tin Nhân Dân nêu kế hoạch theo từng hạng mục. Đánh giá hành trình cần kiểm tra nhánh và hướng lưu thông thực tế."
+      },
+      {
+        "question": "Có thể suy ra số khách thuê The Privé từ diện tích logistics không?",
+        "answer": "Chưa thể. Cần thêm dữ liệu nhân sự, lịch làm việc, ngân sách, chính sách lưu trú và lựa chọn nơi ở của các hộ."
+      }
+    ]
+  },
+  {
     "id": "staging-comparison-20261228-green-skyline-vlasta-premier",
     "slug": "so-sanh-green-skyline-vlasta-premier-tien-coc-thu-nhap-thue-20261228",
     "legacySlugs": [],
