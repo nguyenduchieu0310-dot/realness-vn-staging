@@ -1,5 +1,1080 @@
 [
   {
+    "id": "staging-comparison-20261230-the-prive-green-skyline",
+    "slug": "so-sanh-the-prive-green-skyline-tien-thue-hieu-dung-20261230",
+    "legacySlugs": [],
+    "title": "The Privé và Green Skyline: quy đổi về tiền thuê hiệu dụng",
+    "summary": "Quy mô, diện tích sử dụng, gói bàn giao và thời điểm khai thác cần được đối chiếu theo căn. Khi so tiền thuê, phải tách tháng miễn tiền, phí môi giới và chi phí chủ nhà chịu; mức chào cao hơn chưa chắc cho khoản thu còn lại lớn hơn.",
+    "topic": "project",
+    "contentType": "analysis",
+    "status": "staging",
+    "workflow_status": "staging",
+    "originalUrl": "https://staging.realness.vn/phan-tich/so-sanh-the-prive-green-skyline-tien-thue-hieu-dung-20261230/",
+    "sourceName": "Thùy Lâm",
+    "authorName": "Thùy Lâm",
+    "authorId": "thuy-lam",
+    "readingTime": "11 phút đọc",
+    "publishedAt": "30/12/2026",
+    "modifiedAt": "30/12/2026",
+    "sourceRefs": [
+      "https://theprive.vn/",
+      "https://theprive.vn/vi-tri/",
+      "https://theprive.vn/thap/thap-8/",
+      "https://theprive.vn/the-prive-chuan-muc-ban-giao-dinh-hinh-trai-nghiem-song-tinh-te/",
+      "https://theprive.vn/phap-ly-du-an/",
+      "https://tbsland.vn/products/green-skyline",
+      "https://green-skyline.net/mat-bang/",
+      "https://green-skyline.net/tin-tuc/",
+      "https://realness.vn/du-an/the-prive/",
+      "https://realness.vn/du-an/green-skyline/"
+    ],
+    "relatedEntityIds": [
+      "the-prive",
+      "green-skyline"
+    ],
+    "parentProjectSlug": "the-prive",
+    "parentProjectName": "The Privé & Green Skyline",
+    "disclosure": "Đối chiếu nguồn công khai và kho tư liệu ngày 30/12/2026; chưa khảo sát hiện trường hoặc thẩm định đủ hồ sơ, phụ lục và hợp đồng thuê theo căn. A/B, tiền thuê, tháng miễn, phí môi giới, chi phí và vốn là đầu vào độc lập sau khi sẵn sàng khai thác, không đại diện giá hoặc chính sách của hai dự án. Các khoản danh nghĩa chưa tính thuế, tài trợ, thời gian chờ và giá bán lại; không phải dự báo lợi suất hoặc IRR.",
+    "canonical": true,
+    "heroImage": "/du-an/the-prive/wp/wp-content/uploads/2025/05/tong-quan.jpg",
+    "heroImageUrl": "https://staging.realness.vn/du-an/the-prive/wp/wp-content/uploads/2025/05/tong-quan.jpg",
+    "secondaryImageUrl": "https://staging.realness.vn/assets/green-skyline/phoi-canh-thap-green-skyline.jpg",
+    "images": [
+      {
+        "src": "/du-an/the-prive/wp/wp-content/uploads/2025/05/tong-quan.jpg",
+        "alt": "Phối cảnh quy hoạch tổng thể các tháp The Privé và cảnh quan ven sông",
+        "caption": "The Privé: phối cảnh quy hoạch tổng thể từ trang dự án trong kho Realness.vn. Hình phục vụ nhận diện tổ chức tháp và cảnh quan, không xác nhận hiện trạng xây dựng, ngày bàn giao hoặc tầm nhìn của từng căn.",
+        "url": "https://staging.realness.vn/du-an/the-prive/wp/wp-content/uploads/2025/05/tong-quan.jpg",
+        "cleanUrl": "/du-an/the-prive/wp/wp-content/uploads/2025/05/tong-quan.jpg",
+        "aspectRatio": "1920:980"
+      },
+      {
+        "src": "/assets/green-skyline/phoi-canh-thap-green-skyline.jpg",
+        "alt": "Hình tổng thể các khối tháp và khối đế có nhận diện Green Skyline",
+        "caption": "Green Skyline: hình tổng thể các khối tháp từ kho tư liệu dự án Realness.vn. Hình dùng để nhận diện kiến trúc; không thay biên bản kiểm tra hiện trạng, nghiệm thu hoặc hồ sơ của một căn đã bàn giao.",
+        "url": "https://staging.realness.vn/assets/green-skyline/phoi-canh-thap-green-skyline.jpg",
+        "cleanUrl": "/assets/green-skyline/phoi-canh-thap-green-skyline.jpg",
+        "aspectRatio": "1008:1024"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "heading",
+        "title": "1. Quy mô và mật độ chưa trực tiếp tạo ra tiền thuê",
+        "id": "comparison-20261230-01"
+      },
+      {
+        "type": "paragraph",
+        "body": "The Privé và Green Skyline nằm trên các hành lang di chuyển khác nhau, có quy mô và nhịp bàn giao riêng. Với nhà đầu tư cho thuê, cần xác định đúng căn, công năng và số vốn để đưa vào sử dụng trước khi so thu nhập. Mức thuê ghi đầu hợp đồng chỉ là một đầu vào: tháng được miễn tiền và khoản trả cho người tìm khách có thể làm thay đổi kết quả của cả kỳ.",
+        "id": "comparison-20261230-02"
+      },
+      {
+        "type": "paragraph",
+        "body": "Website The Privé công bố 6,7 ha, 12 tháp, 3.175 căn hộ, mật độ xây dựng 25%. TBS Land giới thiệu Green Skyline có bốn tháp và 1.296 căn hộ; T1–T2 cao 28 tầng, T3A–T3B cao 40 tầng. Tổng số căn chưa phải nguồn cung cho thuê cạnh tranh cùng lúc. Cần tách loại căn, gói hoàn thiện và đợt có thể đưa ra thị trường, thay vì dùng tổng toàn dự án làm số căn đang chào thuê.",
+        "id": "comparison-20261230-03"
+      },
+      {
+        "type": "source",
+        "title": "The Privé: quy mô và mật độ giới thiệu trên website dự án",
+        "url": "https://theprive.vn/",
+        "id": "comparison-20261230-04"
+      },
+      {
+        "type": "source",
+        "title": "TBS Land: cơ cấu tháp, số căn và vị trí Green Skyline",
+        "url": "https://tbsland.vn/products/green-skyline",
+        "id": "comparison-20261230-05"
+      },
+      {
+        "type": "paragraph",
+        "body": "Tư liệu Realness.vn mô tả Green Skyline khoảng 1,32 ha và mật độ hơn 36%. Bài chưa đối soát tỷ lệ này và mức The Privé trên cùng ranh đất, cách tính hoặc bộ quy hoạch áp dụng. Không dùng chúng để tính độ thoáng chênh lệch hoặc quy đổi thành phần tiền thuê tăng thêm. Khoảng cách tháp, vị trí cửa sổ, khối đế và lối đi cần được đọc trên bản vẽ cùng căn được chọn.",
+        "id": "comparison-20261230-06"
+      },
+      {
+        "type": "source",
+        "title": "Realness.vn: mật độ giới thiệu và hình loại căn Green Skyline",
+        "url": "https://realness.vn/du-an/green-skyline/",
+        "id": "comparison-20261230-07"
+      },
+      {
+        "type": "paragraph",
+        "body": "Một tổng thể nhiều tháp có thể cung cấp nhiều lựa chọn căn, nhưng còn tạo khác biệt về quãng đi từ sảnh đến xe, điểm giao hàng và tiện ích. Những yếu tố này phải được kiểm tra theo tòa, tầng và giờ sử dụng. Phối cảnh chỉ cho biết ý đồ tổ chức không gian, chưa xác nhận tiện ích đã hoạt động hoặc người thuê sẽ trả thêm bao nhiêu.",
+        "id": "comparison-20261230-08"
+      },
+      {
+        "type": "heading",
+        "title": "2. Vị trí và diện tích: giữ cùng cơ sở khi đối chiếu",
+        "id": "comparison-20261230-09"
+      },
+      {
+        "type": "image",
+        "src": "/assets/green-skyline/phoi-canh-thap-green-skyline.jpg",
+        "alt": "Hình tổng thể các khối tháp và khối đế có nhận diện Green Skyline",
+        "caption": "Green Skyline: hình tổng thể các khối tháp từ kho tư liệu dự án Realness.vn. Hình dùng để nhận diện kiến trúc; không thay biên bản kiểm tra hiện trạng, nghiệm thu hoặc hồ sơ của một căn đã bàn giao.",
+        "url": "https://staging.realness.vn/assets/green-skyline/phoi-canh-thap-green-skyline.jpg",
+        "cleanUrl": "/assets/green-skyline/phoi-canh-thap-green-skyline.jpg",
+        "aspectRatio": "1008:1024",
+        "id": "comparison-20261230-10"
+      },
+      {
+        "type": "paragraph",
+        "body": "Trang vị trí The Privé ghi đường Song Hành, phường Bình Trưng. TBS Land mô tả Green Skyline trên trục QL1K và GS1. Hai vị trí cần khảo sát theo nơi làm việc, trường học và phương tiện của nhóm khách dự kiến. Các số phút quảng bá trên sơ đồ The Privé chưa được bài đo kiểm; hình hoặc tên một công trình giao thông chưa xác nhận công trình đó đã khai thác.",
+        "id": "comparison-20261230-11"
+      },
+      {
+        "type": "source",
+        "title": "The Privé: địa chỉ dự án và sơ đồ liên kết vùng",
+        "url": "https://theprive.vn/vi-tri/",
+        "id": "comparison-20261230-12"
+      },
+      {
+        "type": "source",
+        "title": "TBS Land: cơ cấu tháp, số căn và vị trí Green Skyline",
+        "url": "https://tbsland.vn/products/green-skyline",
+        "id": "comparison-20261230-13"
+      },
+      {
+        "type": "paragraph",
+        "body": "Trong nhóm tầng 4–19 và 22–30 tại tháp 8 The Privé, căn 01 B3-2 được giới thiệu có hai phòng ngủ, hai phòng tắm, 71,50 m² tim tường và 64,90 m² thông thủy. Đây là ví dụ của loại căn trong nhóm tầng được nguồn nêu, không xác nhận hàng đang bán hoặc diện tích nghiệm thu cuối cùng.",
+        "id": "comparison-20261230-14"
+      },
+      {
+        "type": "source",
+        "title": "The Privé: mặt bằng tháp 8, nhóm tầng 4–19 và 22–30",
+        "url": "https://theprive.vn/thap/thap-8/",
+        "id": "comparison-20261230-15"
+      },
+      {
+        "type": "paragraph",
+        "body": "Hình A2 Green Skyline lưu tại Realness.vn ghi dải 70,67–71,24 m² tim tường và 63,26–63,88 m² sử dụng. Dải này gồm nhiều vị trí; không ghép hai đầu tùy ý thành cặp diện tích của một căn. Trang mặt bằng công khai Green Skyline khi đọc ngày 30/12 vẫn để trống nhiều trị số trong phần văn bản, nên cần bản vẽ và phụ lục có mã căn để chốt cơ sở tính.",
+        "id": "comparison-20261230-16"
+      },
+      {
+        "type": "source",
+        "title": "Realness.vn: mật độ giới thiệu và hình loại căn Green Skyline",
+        "url": "https://realness.vn/du-an/green-skyline/",
+        "id": "comparison-20261230-17"
+      },
+      {
+        "type": "source",
+        "title": "Green Skyline: trang mặt bằng công khai",
+        "url": "https://green-skyline.net/mat-bang/",
+        "id": "comparison-20261230-18"
+      },
+      {
+        "type": "table",
+        "title": "Ví dụ hai phòng ngủ; chưa dùng thay diện tích của căn giao dịch",
+        "rows": [
+          [
+            "Thông tin",
+            "The Privé",
+            "Green Skyline"
+          ],
+          [
+            "Nguồn nhận diện",
+            "B3-2, căn 01 tháp 8; nhóm tầng 4–19, 22–30",
+            "Hình loại A2 trong tư liệu Realness.vn"
+          ],
+          [
+            "Tim tường",
+            "71,50 m²",
+            "Dải 70,67–71,24 m²"
+          ],
+          [
+            "Thông thủy/sử dụng theo nguồn",
+            "64,90 m²",
+            "Dải 63,26–63,88 m²"
+          ],
+          [
+            "Giới hạn",
+            "Một mẫu, cần xác nhận mã căn và diện tích nghiệm thu",
+            "Nhiều vị trí, cần cặp diện tích đúng mã căn"
+          ]
+        ],
+        "id": "comparison-20261230-19"
+      },
+      {
+        "type": "paragraph",
+        "body": "Diện tích gần nhau chưa tạo ra công năng giống nhau. Cần đặt giường, tủ, bàn ăn và góc làm việc lên bản vẽ có kích thước; kiểm tra cửa phòng, vị trí máy giặt, loggia và ánh sáng. Khi khảo sát tiền thuê, căn so sánh còn phải tương đồng về đồ đạc, tầng, hướng nhìn và thời điểm ký. Giá chào của một căn nhiều đồ chưa thể dùng trực tiếp cho căn bàn giao tiêu chuẩn.",
+        "id": "comparison-20261230-20"
+      },
+      {
+        "type": "heading",
+        "title": "3. Bàn giao và pháp lý quyết định phạm vi có thể khai thác",
+        "id": "comparison-20261230-21"
+      },
+      {
+        "type": "paragraph",
+        "body": "Bài giới thiệu The Privé ngày 09/09/2026 nêu mục tiêu những căn đầu tiên khoảng tháng 6/2027 và hoàn thiện toàn dự án trong năm 2028. Bài còn mô tả gạch porcelain, đá nung kết và hệ tủ. Đây là nội dung và kế hoạch tại ngày công bố, chưa xác nhận tiến độ cuối tháng 12 hoặc ngày nhận từng căn. Danh mục trong phụ lục ký mới là cơ sở đối chiếu những gì thuộc gói bàn giao.",
+        "id": "comparison-20261230-22"
+      },
+      {
+        "type": "source",
+        "title": "The Privé, 09/09/2026: tiêu chuẩn hoàn thiện và mục tiêu bàn giao",
+        "url": "https://theprive.vn/the-prive-chuan-muc-ban-giao-dinh-hinh-trai-nghiem-song-tinh-te/",
+        "id": "comparison-20261230-23"
+      },
+      {
+        "type": "paragraph",
+        "body": "Tin Green Skyline đề ngày 25/12/2026 nêu bắt đầu bàn giao từ tháng 10, hoàn tất những giấy chứng nhận đầu tiên trong tháng 11. Tin cũng giới thiệu bộ sưu tập Skyline Central có gói nội thất đầy đủ. Phạm vi các đợt và bộ sưu tập phải giữ riêng: chưa thể coi mọi căn đã nhận nhà, có giấy hoặc cùng gói thiết bị. Cần kiểm tra hiện trạng, danh mục thực nhận và chi phí trang bị thêm của đúng căn.",
+        "id": "comparison-20261230-24"
+      },
+      {
+        "type": "source",
+        "title": "Green Skyline, tin đề ngày 25/12/2026: bàn giao và gói Skyline Central",
+        "url": "https://green-skyline.net/tin-tuc/",
+        "id": "comparison-20261230-25"
+      },
+      {
+        "type": "paragraph",
+        "body": "Danh mục pháp lý trên website The Privé liệt kê văn bản đủ điều kiện bán 2.093 căn tại tháp 5–12, cùng giấy phép, hồ sơ đất và mẫu hợp đồng. Con số theo phạm vi văn bản khác tổng căn toàn dự án; không tự mở rộng thành xác nhận cho mọi sản phẩm. Bài mới đối chiếu danh mục công bố, chưa xác thực đầy đủ hiệu lực và tình trạng riêng của căn được chọn. Tin về giấy đầu tiên Green Skyline cũng chưa thay hồ sơ giao dịch theo căn.",
+        "id": "comparison-20261230-26"
+      },
+      {
+        "type": "source",
+        "title": "The Privé: danh mục pháp lý và mẫu hợp đồng công bố",
+        "url": "https://theprive.vn/phap-ly-du-an/",
+        "id": "comparison-20261230-27"
+      },
+      {
+        "type": "paragraph",
+        "body": "Trước khi lập phương án cho thuê, cần đối chiếu pháp nhân ký, công năng, quyền sở hữu, nghĩa vụ tài chính còn lại, tình trạng bảo đảm và điều kiện sử dụng của sản phẩm. Với căn đã nhận nhà, kiểm tra cả lỗi cần sửa và khả năng đưa vào sử dụng; với căn chờ giao, phải giữ riêng thời gian chờ khỏi năm vận hành. Bài chưa đủ bằng chứng để chấm điểm pháp lý hoặc dự báo ngày có khách cho hai dự án.",
+        "id": "comparison-20261230-28"
+      },
+      {
+        "type": "table",
+        "title": "Bảy tiêu chí trước khi đọc mức thuê đầu hợp đồng",
+        "rows": [
+          [
+            "Tiêu chí",
+            "The Privé",
+            "Green Skyline"
+          ],
+          [
+            "Quy mô",
+            "6,7 ha; 12 tháp; 3.175 căn theo website",
+            "Bốn tháp; 1.296 căn theo TBS Land"
+          ],
+          [
+            "Mật độ xây dựng",
+            "Website giới thiệu 25%",
+            "Tư liệu giới thiệu hơn 36%; chưa cùng cơ sở đối soát"
+          ],
+          [
+            "Vị trí",
+            "Song Hành, Bình Trưng; đo hành trình theo khách dự kiến",
+            "QL1K–GS1; đo hành trình theo khách dự kiến"
+          ],
+          [
+            "Mặt bằng",
+            "B3-2 có cặp tim tường/thông thủy theo nhóm tầng",
+            "A2 có dải diện tích; cần bản vẽ đúng mã căn"
+          ],
+          [
+            "Bàn giao",
+            "Mục tiêu theo nguồn tháng 9/2026; kiểm tra phụ lục ký",
+            "Nguồn nêu có bàn giao; tách gói Skyline Central và gói khác"
+          ],
+          [
+            "Pháp lý",
+            "Danh mục công bố có phạm vi; chưa thẩm định căn riêng",
+            "Tin về giấy đầu tiên chưa xác nhận cho toàn bộ sản phẩm"
+          ],
+          [
+            "Hiệu suất đầu tư/thuê",
+            "Cần tổng vốn, lịch thu, miễn tiền thuê và chi phí",
+            "Cùng phương pháp; chưa có dữ liệu đủ để xếp hạng"
+          ]
+        ],
+        "id": "comparison-20261230-29"
+      },
+      {
+        "type": "heading",
+        "title": "4. Mô hình độc lập: thuê cao hơn nhưng còn lại ít hơn",
+        "id": "comparison-20261230-30"
+      },
+      {
+        "type": "paragraph",
+        "body": "A/B dưới đây là hai phương án cho một tài sản giả định đã sẵn sàng cho thuê, không gán cho The Privé hoặc Green Skyline. Cùng xét trọn hợp đồng 12 tháng và có khách sử dụng đủ 12 tháng. A ghi 20 triệu đồng/tháng, miễn tiền thuê tháng đầu, thu đủ 11 tháng còn lại. B ghi 19 triệu đồng/tháng, không miễn tháng nào và thu đủ 12 tháng. Các con số do tác giả đặt, không phải chính sách hoặc tiền thuê đã quan sát ở hai dự án.",
+        "id": "comparison-20261230-31"
+      },
+      {
+        "type": "paragraph",
+        "body": "Mỗi phương án trả một lần phí môi giới bằng một tháng tiền thuê ghi trong hợp đồng: A trả 20 triệu, B trả 19 triệu. Chi phí vận hành chủ nhà chịu cả kỳ giả định cùng 24 triệu, không bao gồm khoản môi giới này. Giữ chi phí cả 12 tháng, kể cả tháng miễn tiền thuê. Bài chưa tính thuế, lãi vay, tiền cọc, chờ bàn giao, hoàn thiện, thay thiết bị, tái đầu tư, rủi ro trả thiếu hoặc giá bán lại.",
+        "id": "comparison-20261230-32"
+      },
+      {
+        "type": "table",
+        "title": "Cùng hợp đồng 12 tháng; tiền tính bằng triệu đồng",
+        "rows": [
+          [
+            "Chỉ tiêu",
+            "A: 20 triệu, miễn tháng đầu",
+            "B: 19 triệu, không miễn"
+          ],
+          [
+            "Tháng khách sử dụng",
+            "12",
+            "12"
+          ],
+          [
+            "Tháng được miễn tiền thuê",
+            "1",
+            "0"
+          ],
+          [
+            "Tháng trả đủ tiền thuê",
+            "11",
+            "12"
+          ],
+          [
+            "Tổng tiền thuê thu đủ sau miễn",
+            "220",
+            "228"
+          ],
+          [
+            "Bình quân sau miễn, trước mọi chi phí",
+            "18,333/tháng",
+            "19,000/tháng"
+          ],
+          [
+            "Phí môi giới trả một lần",
+            "20",
+            "19"
+          ],
+          [
+            "Bình quân sau miễn và môi giới",
+            "16,667/tháng",
+            "17,417/tháng"
+          ],
+          [
+            "Chi phí vận hành chủ nhà chịu cả kỳ",
+            "24",
+            "24"
+          ],
+          [
+            "Khoản còn lại trước thuế và tài trợ",
+            "176",
+            "185"
+          ],
+          [
+            "Bình quân khoản còn lại trên 12 tháng",
+            "14,667/tháng",
+            "15,417/tháng"
+          ]
+        ],
+        "id": "comparison-20261230-33"
+      },
+      {
+        "type": "paragraph",
+        "body": "A có 20 × 11 = 220 triệu tiền thuê, trừ 20 triệu môi giới và 24 triệu vận hành còn 176 triệu. B có 19 × 12 = 228 triệu, trừ 19 và 24 còn 185 triệu. Vì vậy mức thuê ghi thấp hơn 1 triệu/tháng ở B vẫn tạo khoản còn lại cao hơn 9 triệu trong cùng kỳ. Phần chênh gồm 8 triệu tổng tiền thuê và 1 triệu phí môi giới, không chỉ do khác một tháng miễn.",
+        "id": "comparison-20261230-34"
+      },
+      {
+        "type": "paragraph",
+        "body": "Cần đặt tên rõ từng lớp số. Bình quân tiền thuê sau miễn chưa trừ môi giới hoặc vận hành; bình quân sau môi giới vẫn chưa trừ vận hành. Các số 14,667 và 15,417 triệu là khoản còn lại bình quân sau các chi phí đã nêu, trước thuế và tài trợ. Chúng không phải giá thuê thị trường, khoản thu đều hàng tháng hoặc kết quả kế toán đã xác lập. Bảng chỉ cộng các khoản danh nghĩa, chưa quy đổi giá trị thời gian của tiền.",
+        "id": "comparison-20261230-35"
+      },
+      {
+        "type": "heading",
+        "title": "5. Mức thuê nào bù được một hoặc hai tháng miễn?",
+        "id": "comparison-20261230-36"
+      },
+      {
+        "type": "paragraph",
+        "body": "Giữ B làm mốc 185 triệu còn lại. Nếu A vẫn miễn một tháng, phí môi giới bằng một tháng thuê R và chi phí cả kỳ 24 triệu, phương trình là (12 − 1) × R − R − 24 = 185. Suy ra R = 20,9 triệu/tháng. Đây là mức cân bằng số học của ví dụ, không phải mức nên chào thuê cho căn nào; cần bằng chứng khách thực sự chấp nhận và hợp đồng thực hiện được.",
+        "id": "comparison-20261230-37"
+      },
+      {
+        "type": "paragraph",
+        "body": "Nếu A miễn hai tháng trong cùng hợp đồng 12 tháng, vẫn có khách đủ kỳ và giữ phí môi giới bằng một tháng thuê, khoản còn lại ở mức 20 triệu chỉ còn 20 × 10 − 20 − 24 = 156 triệu. Để đạt 185 triệu, R cần là (185 + 24)/(12 − 2 − 1), khoảng 23,222 triệu/tháng. Phí môi giới cũng tăng theo R trong giả định; không được giữ nguyên 20 triệu khi giải phương trình mới.",
+        "id": "comparison-20261230-38"
+      },
+      {
+        "type": "table",
+        "title": "Độ nhạy của A; B giữ mốc 185 triệu còn lại",
+        "rows": [
+          [
+            "Điều kiện A",
+            "Miễn một tháng",
+            "Miễn hai tháng"
+          ],
+          [
+            "Số tháng trả đủ trong hợp đồng",
+            "11",
+            "10"
+          ],
+          [
+            "Khoản còn lại nếu R = 20 triệu/tháng",
+            "176 triệu",
+            "156 triệu"
+          ],
+          [
+            "Hệ số R sau khi trừ một tháng phí môi giới",
+            "10 × R",
+            "9 × R"
+          ],
+          [
+            "R để cân bằng 185 triệu trước thuế và tài trợ",
+            "20,900 triệu/tháng",
+            "23,222 triệu/tháng"
+          ]
+        ],
+        "id": "comparison-20261230-39"
+      },
+      {
+        "type": "paragraph",
+        "body": "Miễn tiền thuê và căn trống là hai trạng thái khác nhau. Trong mô hình, khách vẫn sử dụng căn trong tháng miễn; thời gian tìm khách trước khi bắt đầu hợp đồng chưa được tính. Nếu so một năm lịch từ ngày căn sẵn sàng, phải thêm cả tháng trống và phần hợp đồng nằm ngoài năm đó. Cũng cần ghi rõ miễn chỉ tiền thuê hay còn miễn những phí nào; chi phí bên nào chịu phải được đưa vào đúng dòng.",
+        "id": "comparison-20261230-40"
+      },
+      {
+        "type": "heading",
+        "title": "6. So hiệu suất đầu tư cần thêm mẫu số vốn và toàn bộ lịch tiền",
+        "id": "comparison-20261230-41"
+      },
+      {
+        "type": "paragraph",
+        "body": "Nếu đặt tổng vốn độc lập bằng nhau ở mức 4.800 triệu cho mỗi phương án, 176/4.800 tương đương khoảng 3,67%, còn 185/4.800 khoảng 3,85% cho kỳ 12 tháng đang xét. Chênh khoảng 0,19 điểm phần trăm. Vốn này chỉ là đầu vào bổ sung của tác giả, không đại diện giá mua hai dự án. Khi tổng vốn khác, thứ tự tỷ suất có thể khác thứ tự tiền còn lại; phải tính lại cả hai mẫu số.",
+        "id": "comparison-20261230-42"
+      },
+      {
+        "type": "paragraph",
+        "body": "Với The Privé, cần kiểm tra lịch giao của đúng tháp, phần đồ thuộc gói và chi phí chờ đưa vào khai thác. Với Green Skyline, cần xác định căn đã nhận thực tế, gói tiêu chuẩn hay Skyline Central, đồ còn thiếu và phạm vi hồ sơ sở hữu. Hai căn chỉ nên được đặt cạnh nhau sau khi có tổng vốn đủ để sẵn sàng sử dụng và cùng cách xác định thời điểm bắt đầu đo.",
+        "id": "comparison-20261230-43"
+      },
+      {
+        "type": "paragraph",
+        "body": "Mẫu thuê so sánh nên ghi mức thuê, thời hạn, tháng miễn, phí tìm khách, đồ bàn giao, trách nhiệm sửa chữa và chứng từ thu thực nhận. Tách tiền cọc còn phải hoàn khỏi thu nhập; một hợp đồng ghi mức cao nhưng nhiều ưu đãi chưa chứng minh hiệu quả tốt hơn. Khi tính toàn kỳ từ ngày mua, cần thêm thuế, tài trợ, thời gian chờ, dòng chi và giá trị tài sản cuối kỳ. Bài chưa có bộ dữ liệu đó để xếp hạng lợi suất thực của hai dự án; các tỷ số mô hình cũng không phải IRR.",
+        "id": "comparison-20261230-44"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Miễn một tháng và phí môi giới một tháng có phải chính sách hai dự án không?",
+        "answer": "Không. Đó là giả định cho hai phương án A/B độc lập sau khi tài sản đã sẵn sàng cho thuê. Bài không gán mức thuê, ưu đãi hoặc phí này cho The Privé hoặc Green Skyline."
+      },
+      {
+        "question": "Có khách đủ 12 tháng vì sao A chỉ thu 11 tháng?",
+        "answer": "Trong ví dụ, hợp đồng cho khách sử dụng cả 12 tháng nhưng miễn tiền thuê tháng đầu. Đây không phải một tháng trống; phí chủ nhà chịu cả kỳ vẫn được tính riêng."
+      },
+      {
+        "question": "Tiền thuê hiệu dụng trong bảng đã trừ những gì?",
+        "answer": "Bảng tách ba lớp: bình quân sau tháng miễn; sau thêm phí môi giới; và khoản còn lại sau thêm chi phí vận hành giả định. Tất cả chưa tính thuế, tài trợ và các khoản loại trừ đã nêu, cũng chưa chiết khấu thời điểm thu tiền."
+      },
+      {
+        "question": "Mức 20,9 triệu có phải giá nên chào thuê không?",
+        "answer": "Không. Đó là nghiệm cân bằng 185 triệu trong mô hình miễn một tháng, môi giới bằng một tháng tiền thuê và chi phí vận hành 24 triệu. Khả năng đạt mức thuê thực tế cần được kiểm chứng bằng mẫu hợp đồng tương đồng."
+      }
+    ]
+  },
+  {
+    "id": "staging-finance-20261230-tien-rut-ve",
+    "slug": "gia-ban-tien-rut-ve-loi-nhuan-can-2pn-happy-one-elite-20261230",
+    "legacySlugs": [],
+    "title": "Bán 6 tỷ, rút về bao nhiêu? Bài toán căn 2PN Happy One Elite",
+    "summary": "Trong kịch bản giả định mua 5 tỷ, bán 6 tỷ sau 24 kỳ trả nợ, tiền rút về là 3,066 tỷ đồng nhưng lợi nhuận vốn tự có chỉ còn 148,430 triệu đồng. Cần trừ đủ lãi vay và chi phí, đồng thời tránh tính tiền gốc hai lần.",
+    "topic": "finance",
+    "contentType": "analysis",
+    "status": "staging",
+    "workflow_status": "staging",
+    "originalUrl": "https://staging.realness.vn/phan-tich/gia-ban-tien-rut-ve-loi-nhuan-can-2pn-happy-one-elite-20261230/",
+    "sourceName": "Thanh Trúc",
+    "authorName": "Thanh Trúc",
+    "authorId": "thanh-truc",
+    "readingTime": "10 phút",
+    "sourceRefs": [
+      "https://realness.vn/du-an/happy-one-elite/",
+      "https://techcombank.com/khach-hang-ca-nhan/vay/vay-mua-nha/vay-mua-nha-du-an-truc-tiep-tu-chu-dau-tu"
+    ],
+    "publishedAt": "30/12/2026",
+    "modifiedAt": "30/12/2026",
+    "relatedEntityIds": [
+      "happy-one-elite",
+      "green-skyline"
+    ],
+    "parentProjectSlug": "happy-one-elite",
+    "parentProjectName": "Happy One Elite",
+    "disclosure": "Giá mua, giá bán, lịch giao dịch, lãi suất và mọi chi phí trong bài đều là giả định. Mô hình xét một căn đã có giấy chứng nhận, đủ điều kiện bán và có phương án thanh toán, giải chấp được ngân hàng đồng ý; không xác nhận giá hoặc tình trạng pháp lý của một căn Happy One Elite thực tế.",
+    "canonical": true,
+    "heroImage": "/assets/happy-one-elite/Layout-can-2PN-basic-happy-one-elite.jpg",
+    "heroImageUrl": "https://staging.realness.vn/assets/happy-one-elite/Layout-can-2PN-basic-happy-one-elite.jpg",
+    "secondaryImageUrl": "https://staging.realness.vn/assets/happy-one-elite/Layout-can-2PN-corner-happy-one-elite.jpg",
+    "images": [
+      {
+        "src": "/assets/happy-one-elite/Layout-can-2PN-basic-happy-one-elite.jpg",
+        "alt": "Mặt bằng Basic 2 phòng ngủ 2 phòng vệ sinh Happy One Elite ghi diện tích tim tường 70,01 mét vuông",
+        "caption": "Mặt bằng Basic 2PN, 2WC trong kho hồ sơ Happy One Elite ghi 70,01 m² tim tường. Ảnh dùng để nhận diện loại căn của bài toán; giá mua 5 tỷ đồng và giá bán 6 tỷ đồng được đặt riêng, không suy từ mặt bằng hoặc xác nhận bằng giao dịch thực.",
+        "url": "https://staging.realness.vn/assets/happy-one-elite/Layout-can-2PN-basic-happy-one-elite.jpg",
+        "cleanUrl": "/assets/happy-one-elite/Layout-can-2PN-basic-happy-one-elite.jpg",
+        "aspectRatio": "1500:844"
+      },
+      {
+        "src": "/assets/happy-one-elite/Layout-can-2PN-corner-happy-one-elite.jpg",
+        "alt": "Mặt bằng Corner 2 phòng ngủ 2 phòng vệ sinh Happy One Elite ghi diện tích tim tường 70,01 mét vuông",
+        "caption": "Mặt bằng Corner 2PN, 2WC cũng ghi 70,01 m² tim tường. Khi áp phép tính vào Basic hoặc Corner, cần điền giá, khoản vay và chi phí của từng căn. Mô hình chỉ xét một căn, không định giá hai loại căn bằng nhau.",
+        "url": "https://staging.realness.vn/assets/happy-one-elite/Layout-can-2PN-corner-happy-one-elite.jpg",
+        "cleanUrl": "/assets/happy-one-elite/Layout-can-2PN-corner-happy-one-elite.jpg",
+        "aspectRatio": "1500:844"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "heading",
+        "id": "finance-20261230-01",
+        "title": "1. Giá bán, tiền rút về và lợi nhuận trả lời ba câu hỏi riêng"
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261230-02",
+        "body": "Một căn được mua 5 tỷ đồng và bán 6 tỷ đồng có chênh giá 1 tỷ đồng, tương đương 20% giá mua. Đó mới là biến động giá tài sản. Nếu căn hộ còn dư nợ, một phần tiền bán cần thanh toán cho ngân hàng; nếu đã trả lãi và bỏ thêm vốn trong thời gian nắm giữ, số tiền rút về sau bán cũng chưa phải toàn bộ lợi nhuận."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261230-03",
+        "body": "Bài lấy loại căn 2PN Happy One Elite làm hồ sơ sản phẩm để tính một tình huống riêng. Hai mặt bằng Basic và Corner trong kho cùng ghi 2PN, 2WC, diện tích 70,01 m² tim tường. Phép tính không dùng diện tích này để suy đơn giá, không quy đổi sang diện tích sử dụng và không xác nhận giá giao dịch của hai loại căn."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261230-04",
+        "body": "Giả định nhà đã có giấy chứng nhận, đủ điều kiện giao dịch và việc bán cùng phương án thanh toán, giải chấp đã được ngân hàng đồng ý. Bài tính dòng tiền sau bán trong điều kiện đó, không mô tả thủ tục chuyển nhượng HĐMB hoặc xác nhận một căn hiện có có thể bán ngay. Các ngày năm 2027–2029 được đặt để đo dòng tiền, không phải dự báo thời điểm pháp lý hay tiến độ dự án."
+      },
+      {
+        "type": "heading",
+        "id": "finance-20261230-05",
+        "title": "2. Đặt đủ vốn ban đầu và vốn bổ sung trong thời gian nắm giữ"
+      },
+      {
+        "type": "table",
+        "id": "finance-20261230-06",
+        "caption": "Toàn bộ đầu vào là giả định; tiền theo triệu đồng",
+        "headers": [
+          "Khoản mục",
+          "Giả định"
+        ],
+        "rows": [
+          [
+            "Mốc mua và giải ngân",
+            "01/01/2027; giả định hoàn tất thanh toán mua ngay"
+          ],
+          [
+            "Giá mua căn hộ",
+            "5.000; khoản giá mua đầy đủ trong mô hình"
+          ],
+          [
+            "Vay ban đầu / vốn trả giá mua",
+            "3.000 / 2.000"
+          ],
+          [
+            "Chi phí mua ngoài giá căn",
+            "100, trả ngay tại mốc đầu"
+          ],
+          [
+            "Khoản vay",
+            "240 tháng; gốc đều 12,5 triệu/tháng; không ân hạn"
+          ],
+          [
+            "Lãi vay",
+            "8%/năm cố định toàn 24 kỳ; ngày thực tế/365 trên dư nợ đầu kỳ"
+          ],
+          [
+            "Chi phí nắm giữ",
+            "2,5 triệu/tháng, trả cùng kỳ nợ; tổng 60 trong 24 tháng"
+          ],
+          [
+            "Thu nhập hoặc lợi ích sử dụng quy tiền",
+            "0 trong mô hình; không có tiền thuê nhận về"
+          ],
+          [
+            "Ngày bán và trả hết dư nợ",
+            "01/01/2029, ngay sau khi trả kỳ nợ thứ 24"
+          ],
+          [
+            "Ngân sách chi phí bán",
+            "3% giá bán, gộp các khoản thuế, phí và dịch vụ trong giả định"
+          ],
+          [
+            "Phí trả trước phần dư nợ còn lại",
+            "2% số gốc còn lại, trả khi chốt bán"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261230-07",
+        "body": "Khoản chi phí bán 3% là ngân sách tổng do bài đặt ra, không phải kết luận thuế suất hoặc biểu phí của một giao dịch thật. Khi áp dụng, cần thay bằng các nghĩa vụ thuế, phí và chi phí dịch vụ xác định cho hồ sơ và ngày giao dịch; phần nào đã nằm trong ngân sách gộp thì không cộng thêm lần nữa. Chi phí mua 100 triệu đồng và phí trả trước 2% cũng là giả định riêng, không phải báo giá của dự án hoặc ngân hàng."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261230-08",
+        "body": "Mô hình trả gốc và lãi vào đầu tháng kế tiếp: kỳ đầu tính từ 01/01 đến trước 01/02/2027; kỳ 24 từ 01/12/2028 đến trước 01/01/2029. Hai năm có tổng 731 ngày vì năm 2028 nhuận. Chưa điều chỉnh các mốc theo ngày nghỉ hoặc ngày lễ. Cần dùng ngày hạch toán và lịch thu nợ thực tế nếu tính số tiền tất toán thật."
+      },
+      {
+        "type": "heading",
+        "id": "finance-20261230-09",
+        "title": "3. Sau 24 kỳ, đã trả 300 triệu đồng gốc nhưng vẫn còn nợ 2,7 tỷ"
+      },
+      {
+        "type": "table",
+        "id": "finance-20261230-10",
+        "caption": "Ba kỳ đối chiếu; tiền theo triệu đồng",
+        "headers": [
+          "Kỳ / ngày trả",
+          "Ngày tính lãi",
+          "Dư nợ đầu kỳ",
+          "Lãi kỳ",
+          "Gốc trả",
+          "Nắm giữ",
+          "Tổng tiền tự chi",
+          "Dư nợ cuối kỳ"
+        ],
+        "rows": [
+          [
+            "1 / 01/02/2027",
+            "31",
+            "3.000,000",
+            "20,384",
+            "12,500",
+            "2,500",
+            "35,384",
+            "2.987,500"
+          ],
+          [
+            "12 / 01/01/2028",
+            "31",
+            "2.862,500",
+            "19,449",
+            "12,500",
+            "2,500",
+            "34,449",
+            "2.850,000"
+          ],
+          [
+            "24 / 01/01/2029",
+            "31",
+            "2.712,500",
+            "18,430",
+            "12,500",
+            "2,500",
+            "33,430",
+            "2.700,000"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261230-11",
+        "body": "Tổng gốc trả theo lịch là 24 × 12,5 = 300 triệu đồng. Dư nợ còn lại là 3.000 − 300 = 2.700 triệu đồng. Tiền lãi của từng kỳ bằng dư nợ đầu kỳ × 8% × số ngày/365; cộng đủ 24 kỳ được 457,570 triệu đồng. Lãi đã trả là chi phí tài trợ, còn gốc đã trả làm giảm nghĩa vụ còn lại."
+      },
+      {
+        "type": "table",
+        "id": "finance-20261230-12",
+        "caption": "Tổng tiền chủ sở hữu đã bỏ ra trước khi nhận tiền rút về; triệu đồng",
+        "headers": [
+          "Dòng tiền tự có",
+          "Số tiền"
+        ],
+        "rows": [
+          [
+            "Vốn trả giá mua tại mốc đầu",
+            "2.000,000"
+          ],
+          [
+            "Chi phí mua trả ngay",
+            "100,000"
+          ],
+          [
+            "Gốc trả trong 24 kỳ",
+            "300,000"
+          ],
+          [
+            "Lãi trả trong 24 kỳ",
+            "457,570"
+          ],
+          [
+            "Chi phí nắm giữ 24 tháng",
+            "60,000"
+          ],
+          [
+            "Tổng đã tự chi",
+            "2.917,570"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261230-13",
+        "body": "Vốn ban đầu là 2,1 tỷ đồng gồm phần trả giá mua và chi phí mua, nhưng tổng tiền tự có thực bỏ ra đến lúc bán đã lên 2.917,570 triệu đồng. Phần bổ sung trong 24 kỳ không thể bỏ qua khi tính lợi nhuận. Phí trả trước và chi phí bán sẽ trừ từ tiền bán ở bước kế tiếp, nên chưa nằm trong tổng tự chi này."
+      },
+      {
+        "type": "heading",
+        "id": "finance-20261230-14",
+        "title": "4. Bán giả định 6 tỷ đồng, tiền rút về là 3,066 tỷ"
+      },
+      {
+        "type": "table",
+        "id": "finance-20261230-15",
+        "caption": "Phân bổ tiền bán tại 01/01/2029, sau kỳ nợ thứ 24; triệu đồng",
+        "headers": [
+          "Khoản mục",
+          "Số tiền"
+        ],
+        "rows": [
+          [
+            "Giá bán giả định",
+            "6.000,000"
+          ],
+          [
+            "Trừ ngân sách chi phí bán 3%",
+            "180,000"
+          ],
+          [
+            "Trừ gốc còn lại để trả hết khoản vay",
+            "2.700,000"
+          ],
+          [
+            "Trừ phí trả trước 2% × 2.700",
+            "54,000"
+          ],
+          [
+            "Tiền rút về sau các khoản trên",
+            "3.066,000"
+          ],
+          [
+            "Trừ tổng tiền tự có đã bỏ ra",
+            "2.917,570"
+          ],
+          [
+            "Lợi nhuận danh nghĩa của vốn tự có",
+            "148,430"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261230-16",
+        "body": "Phí trả trước được tính trên 2,7 tỷ đồng còn lại, không tính trên khoản vay ban đầu 3 tỷ đồng. Lãi đến ngày chốt đã nằm trong 24 kỳ tính lãi; bảng không thu lại phần đó thêm lần nữa. Với cách đặt thời điểm bán ngay sau kỳ 24, tổng 3,066 tỷ đồng là tiền còn lại sau thanh toán nợ và chi phí bán trong giả định."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261230-17",
+        "body": "Tiền rút về bao gồm phần hoàn lại vốn của chủ sở hữu. So với 2.917,570 triệu đồng đã bỏ ra, khoản tăng thực trong mô hình là 148,430 triệu đồng. Vì vậy chênh giá bán cao hơn giá mua 1 tỷ đồng không đồng nghĩa lợi nhuận vốn tự có 1 tỷ đồng, và toàn bộ 3,066 tỷ đồng rút về cũng không phải thu nhập mới."
+      },
+      {
+        "type": "heading",
+        "id": "finance-20261230-18",
+        "title": "5. Hai cách tính lợi nhuận phải cho cùng một kết quả"
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261230-19",
+        "body": "Cách theo dòng tiền vốn tự có: lợi nhuận = tiền rút về − vốn ban đầu − gốc đã trả − lãi đã trả − chi phí nắm giữ. Chi phí mua đã được đưa vào vốn ban đầu, còn chi phí bán và phí trả trước đã trừ khi tính tiền rút về. Cách này cho 3.066 − 2.917,569863 = 148,430137 triệu đồng."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261230-20",
+        "body": "Cách theo tài sản: lợi nhuận = giá bán − giá mua − chi phí mua − lãi vay − chi phí nắm giữ − chi phí bán − phí trả trước. Thay số được 6.000 − 5.000 − 100 − 457,569863 − 60 − 180 − 54 = 148,430137 triệu đồng. Không trừ thêm gốc đã trả hoặc gốc còn lại trong cách này, vì giá mua đã phản ánh toàn bộ vốn dùng để có tài sản."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261230-21",
+        "body": "Khoản gốc 300 triệu đồng đã trả và 2,7 tỷ đồng còn lại cộng thành 3 tỷ đồng vay ban đầu. Ở cách tính theo tài sản, đưa cả giá mua 5 tỷ đồng rồi trừ thêm 3 tỷ đồng gốc sẽ tính một nguồn tài trợ thành chi phí hai lần. Ở cách theo vốn tự có, ngược lại, cần ghi khoản gốc 300 triệu đã thực chi trong thời gian giữ căn hộ."
+      },
+      {
+        "type": "heading",
+        "id": "finance-20261230-22",
+        "title": "6. Giá bán hòa vốn khoảng 5,847 tỷ đồng trong bộ giả định"
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261230-23",
+        "body": "Gọi S là giá bán, đơn vị triệu đồng. Tiền rút về N = S − 3% × S − 2.700 − 54 = 0,97S − 2.754. Lợi nhuận vốn tự có là N − 2.917,569863. Cho lợi nhuận bằng 0, giá bán hòa vốn danh nghĩa là S = (2.754 + 2.917,569863) / 0,97 = 5.846,979 triệu đồng."
+      },
+      {
+        "type": "table",
+        "id": "finance-20261230-24",
+        "caption": "Thay riêng giá bán, giữ nguyên lịch vay và chi phí khác; triệu đồng",
+        "headers": [
+          "Giá bán",
+          "Chi phí bán 3%",
+          "Tiền rút về",
+          "Lợi nhuận vốn tự có",
+          "XIRR vốn tự có/năm"
+        ],
+        "rows": [
+          [
+            "5.500,000",
+            "165,000",
+            "2.581,000",
+            "-336,570",
+            "-6,95%"
+          ],
+          [
+            "6.000,000",
+            "180,000",
+            "3.066,000",
+            "148,430",
+            "2,93%"
+          ],
+          [
+            "6.500,000",
+            "195,000",
+            "3.551,000",
+            "633,430",
+            "12,02%"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261230-25",
+        "body": "Ở giá bán 5,5 tỷ đồng, người bán vẫn rút về 2,581 tỷ đồng sau nợ và chi phí, nhưng lỗ 336,570 triệu đồng so với toàn bộ vốn đã bỏ ra. Nhận được một khoản tiền lớn tại ngày bán không đủ chứng minh giao dịch có lãi. Ở giá 6,5 tỷ đồng, lợi nhuận tăng lên 633,430 triệu đồng do các đầu vào khác đang được giữ nguyên."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261230-26",
+        "body": "Giá hòa vốn trên là hòa vốn danh nghĩa cho các dòng tiền đã nêu, chưa đặt một mức sinh lời mục tiêu cho vốn hoặc thu nhập cho thuê. Nó không phải giá trị thị trường, mức giá chắc chắn bán được hay dự báo giá năm 2029. Nếu ngân sách chi phí bán thực không bằng 3%, hoặc số kỳ nắm giữ thay đổi, phải tính lại cả điểm hòa vốn."
+      },
+      {
+        "type": "heading",
+        "id": "finance-20261230-27",
+        "title": "7. Tỷ suất năm phải xét thời điểm từng khoản tiền"
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261230-28",
+        "body": "Ở kịch bản bán 6 tỷ đồng, XIRR của vốn tự có xấp xỉ 2,93%/năm. Phép tính dùng dòng tiền âm 2.100 triệu đồng tại 01/01/2027; 24 dòng chi gốc, lãi và nắm giữ tại từng ngày trả; dòng tiền bán ròng 3.066 triệu đồng tại 01/01/2029. Tại ngày cuối, khoản trả kỳ 24 và tiền rút về được cộng theo cùng ngày, mỗi khoản ghi đúng một lần."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261230-29",
+        "body": "XIRR là mức r làm tổng giá trị chiết khấu Σ CFᵢ/(1+r)^(số ngày từ mốc đầu/365) bằng 0. Tỷ suất này dùng lịch ngày thực tế, khác việc lấy lợi nhuận chia tổng vốn đã chi rồi chia hai để gọi là lãi mỗi năm. Nó cũng không phải lãi suất ngân hàng hoặc cam kết hiệu suất đầu tư. Bài chưa đưa giá trị sử dụng để ở vào dòng thu; muốn đo cả lợi ích ở thực, cần một cách định giá riêng và nhất quán."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261230-30",
+        "body": "Trước khi dùng tiền rút về để mua căn khác, chẳng hạn đối chiếu hồ sơ Happy One Elite với Green Skyline, cần kiểm tra số tiền còn khả dụng sau khi xử lý đủ nợ và chi phí của giao dịch đang bán. Bảng kết quả cuối cùng không bảo đảm toàn bộ tiền về cùng lúc: lịch cọc, khoản thanh toán cho ngân hàng và ngày giải chấp có thể cần nguồn tiền tạm thời riêng."
+      },
+      {
+        "type": "paragraph",
+        "id": "finance-20261230-31",
+        "body": "FAQ vay nhà dự án của Techcombank, đọc ngày 30/12/2026, nêu việc trả trước và phí liên quan theo hợp đồng; lãi tính trên dư nợ thực tế, ngày trong kỳ và cơ sở 365. Nguồn cũng hướng dẫn liên hệ ngân hàng để nhận lại giấy tờ bảo đảm sau trả nợ. Bài dùng nguồn cho phương pháp và nhu cầu đối chiếu hồ sơ, không xác nhận ngân hàng này tài trợ một căn cụ thể hoặc áp mức 8%, phí 2% trong ví dụ."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Bài có xác nhận giá căn 2PN Happy One Elite là 5 hoặc 6 tỷ đồng không?",
+        "answer": "Không. Giá mua 5 tỷ và các giá bán 5,5–6,5 tỷ đều được đặt để tính dòng tiền. Hai mặt bằng Basic và Corner chỉ nhận diện loại sản phẩm, không chứng minh giá hoặc khả năng chuyển nhượng thực tế."
+      },
+      {
+        "question": "Vì sao rút về 3,066 tỷ đồng nhưng lợi nhuận chỉ khoảng 148 triệu?",
+        "answer": "Tiền rút về gồm vốn được hoàn lại. Trong mô hình, chủ sở hữu đã tự chi 2.917,570 triệu đồng gồm vốn mua, chi phí mua, gốc, lãi và nắm giữ. Lấy 3.066 triệu trừ tổng đó còn 148,430 triệu đồng."
+      },
+      {
+        "question": "Ngân sách chi phí bán 3% có phải thuế suất chuyển nhượng?",
+        "answer": "Không. Đây là giả định gộp chi phí khi bán, không kết luận thuế hoặc phí phải nộp của một hồ sơ. Cần thay bằng nghĩa vụ và chi phí thực tại ngày giao dịch, tránh cộng trùng các khoản đã gộp."
+      }
+    ]
+  },
+  {
+    "id": "staging-macro-20261230-happy-one-elite-cheng-loong",
+    "slug": "happy-one-elite-hai-doan-quoc-lo-13-cong-suat-cheng-loong-20261230",
+    "legacySlugs": [],
+    "title": "Happy One Elite: hai đoạn Quốc lộ 13 và công suất Cheng Loong",
+    "summary": "Cải thiện đường bộ và mở rộng sản xuất diễn ra theo những phạm vi khác nhau ở phía Bắc TP.HCM. Với Happy One Elite tại Tam Bình, cần tách hai đoạn Quốc lộ 13, xác định đúng cơ sở Cheng Loong và kiểm tra hành trình trước khi đánh giá tác động của vốn ngoại tới nhu cầu cư trú.",
+    "topic": "macro",
+    "contentType": "analysis",
+    "status": "staging",
+    "workflow_status": "staging",
+    "originalUrl": "https://staging.realness.vn/phan-tich/happy-one-elite-hai-doan-quoc-lo-13-cong-suat-cheng-loong-20261230/",
+    "sourceName": "Đăng Khoa",
+    "authorName": "Đăng Khoa",
+    "authorId": "dang-khoa",
+    "readingTime": "8 phút đọc",
+    "sourceRefs": [
+      "https://voh.com.vn/thoi-su/quoc-lo-13-tang-toc-thi-cong-vuon-khoi-ngay-9-12-2026-685337.html",
+      "https://baotintuc.vn/tp-ho-chi-minh-quoc-lo-13-tu-cau-binh-trieu-se-mo-rong-len-10-14-lan-xe-post1020523.html",
+      "https://www.clc.com.tw/en/new?i=1054",
+      "https://www.clc.com.tw/locations?i=29",
+      "https://realness.vn/du-an/happy-one-elite/"
+    ],
+    "publishedAt": "30/12/2026",
+    "modifiedAt": "30/12/2026",
+    "relatedEntityIds": [
+      "happy-one-elite"
+    ],
+    "parentProjectSlug": "happy-one-elite",
+    "parentProjectName": "Happy One Elite",
+    "disclosure": "",
+    "canonical": true,
+    "heroImage": "/happy-one-elite-ket-noi-vung.jpg",
+    "heroImageUrl": "https://staging.realness.vn/happy-one-elite-ket-noi-vung.jpg",
+    "secondaryImageUrl": "https://staging.realness.vn/assets/happy-one-elite/Phoi-canh-du-an-happy-one-elite-tam-binh.jpg",
+    "images": [
+      {
+        "src": "/happy-one-elite-ket-noi-vung.jpg",
+        "alt": "Sơ đồ các nhóm điểm đến quanh Happy One Elite tại Tam Bình, gồm giao thông, trường học, y tế và thương mại",
+        "caption": "Sơ đồ kết nối quanh Happy One Elite trong tư liệu dự án. Các số phút là thông tin giới thiệu, chưa được bài viết đo kiểm; nhãn ga Metro Hiệp Bình Phước không xác nhận ga hoặc tuyến đã khai thác.",
+        "url": "https://staging.realness.vn/happy-one-elite-ket-noi-vung.jpg",
+        "cleanUrl": "/happy-one-elite-ket-noi-vung.jpg",
+        "aspectRatio": "16:9"
+      },
+      {
+        "src": "/assets/happy-one-elite/Phoi-canh-du-an-happy-one-elite-tam-binh.jpg",
+        "alt": "Phối cảnh tổng thể khối tháp Happy One Elite tại Tam Bình, khối đế và khu dân cư xung quanh",
+        "caption": "Phối cảnh tổng thể Happy One Elite tại Tam Bình, thể hiện tổ chức khối nhà trong bối cảnh đô thị. Hình giới thiệu quy hoạch và kiến trúc, không phản ánh tiến độ thi công hoặc điều kiện bàn giao.",
+        "url": "https://staging.realness.vn/assets/happy-one-elite/Phoi-canh-du-an-happy-one-elite-tam-binh.jpg",
+        "cleanUrl": "/assets/happy-one-elite/Phoi-canh-du-an-happy-one-elite-tam-binh.jpg",
+        "aspectRatio": "16:9"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "heading",
+        "title": "1. Hai đoạn Quốc lộ 13 cần được đánh giá riêng",
+        "id": "macro-20261230-01"
+      },
+      {
+        "type": "paragraph",
+        "body": "Happy One Elite được giới thiệu tại Tam Bình, trong mạng kết nối với Phạm Văn Đồng, Quốc lộ 1A và Quốc lộ 13. Sơ đồ điểm đến của dự án thể hiện nhiều nhu cầu đô thị cùng lúc: nơi làm việc, trường học, thương mại và y tế. Khi nghiên cứu khả năng cư trú của nhân sự doanh nghiệp phía Bắc TP.HCM, cần bắt đầu từ từng chuyến đi thực tế, thay vì lấy thời gian quảng bá tới một điểm làm chuẩn cho cả hành lang. [5]",
+        "id": "macro-20261230-02"
+      },
+      {
+        "type": "paragraph",
+        "body": "Chương trình Vươn Khơi ngày 9/12, đăng trên VOH/HTV ngày 10/12/2026, ghi nhận đoạn cầu Vĩnh Bình–ngã tư Lê Hồng Phong dài khoảng 15km đang dần hoàn thiện; mặt đường đã thảm nhựa, phân làn và mở rộng lên tám làn. Đây là mô tả của bản tin tại thời điểm ghi nhận, chưa phải kết luận nghiệm thu toàn bộ hạng mục ngày 30/12. [1]",
+        "id": "macro-20261230-03"
+      },
+      {
+        "type": "paragraph",
+        "body": "Ở phía cầu Bình Triệu, Tin tức và Dân tộc ngày 23/8/2026 nêu dự án thành phần 2 dài khoảng 5,9km, mặt cắt thiết kế 60m với 10–14 làn; trong đó cầu cạn khoảng 3,75km có bốn làn. Tổng mức đầu tư gồm lãi vay là 6.276,2 tỷ đồng, bằng vốn nhà đầu tư và doanh nghiệp dự án PPP. Kế hoạch được dẫn là hoàn thành cuối 2028. Các con số này thuộc quy mô phê duyệt và lịch dự kiến của dự án thành phần. [2]",
+        "id": "macro-20261230-04"
+      },
+      {
+        "type": "paragraph",
+        "body": "Cùng tên Quốc lộ 13, khác phạm vi và trạng thái",
+        "id": "macro-20261230-05"
+      },
+      {
+        "type": "paragraph",
+        "body": "Đoạn tuyến: Vĩnh Bình–Lê Hồng Phong · Thông tin được nguồn nêu: Khoảng 15km; mặt đường tám làn được bản tin tháng 12 ghi nhận. [1] · Cách dùng trong khảo sát hành trình: Kiểm tra điểm nhập trục, nút giao và đoạn cuối tới cơ sở làm việc.",
+        "id": "macro-20261230-06"
+      },
+      {
+        "type": "paragraph",
+        "body": "Đoạn tuyến: Bình Triệu–ranh Bình Dương cũ · Thông tin được nguồn nêu: Khoảng 5,9km; 10–14 làn là thiết kế, lịch sử dụng dự kiến cuối 2028. [2] · Cách dùng trong khảo sát hành trình: Không áp dụng mặt cắt tương lai cho chuyến đi hiện tại.",
+        "id": "macro-20261230-07"
+      },
+      {
+        "type": "paragraph",
+        "body": "Một người đi từ Tam Bình lên phía Bắc có thể chỉ sử dụng một phần trục, còn người tới văn phòng phía Nam lại có hành trình khác. Vì vậy, lợi ích của đoạn đường được cải thiện phải đặt đúng hướng di chuyển. Chặng từ cổng căn hộ tới đường chính, việc quay đầu và chặng tới cổng nhà máy có thể quyết định trải nghiệm nhiều hơn một thông số số làn xe.",
+        "id": "macro-20261230-08"
+      },
+      {
+        "type": "heading",
+        "title": "2. Quy hoạch Happy One Elite và điều kiện sử dụng căn hộ",
+        "id": "macro-20261230-09"
+      },
+      {
+        "type": "paragraph",
+        "body": "Hồ sơ giới thiệu hai phân khu tháp A và B trên quỹ đất 8.761m², cao 25 tầng nổi cùng tầng tum và hai tầng hầm. Các loại sản phẩm có công năng, diện tích khác nhau; khi đánh giá nơi ở cần đối chiếu đúng loại căn và hồ sơ sử dụng tương ứng. Quy mô khối nhà chưa cho biết lượng căn sẽ tham gia thị trường thuê hay lịch sẵn sàng phục vụ người ở. [5]",
+        "id": "macro-20261230-10"
+      },
+      {
+        "type": "paragraph",
+        "body": "Đối với hộ có nhiều điểm đến trong thành phố, Tam Bình cần được so sánh theo tổng thời gian sinh hoạt của các thành viên. Người thường xuyên có mặt tại nhà máy ở xa hơn có thể ưu tiên phương án gần nơi làm việc. Đây là những tình huống đánh giá khác nhau; dữ liệu công suất công nghiệp không thể quyết định thay hộ gia đình về trường học, ngân sách hoặc lịch làm việc.",
+        "id": "macro-20261230-11"
+      },
+      {
+        "type": "paragraph",
+        "body": "Một phép so sánh căn hộ nên giữ cùng số phòng, mức hoàn thiện, thời điểm có thể ở và các chi phí sử dụng. Với nhân sự đi xe doanh nghiệp, điểm đón và lịch đưa rước là biến quan trọng. Với người tự lái, cần cộng phí đường, đỗ xe và độ dao động của hành trình. Lợi thế kết nối chỉ có ý nghĩa kinh tế khi phù hợp với cách sử dụng căn nhà và phương tiện cụ thể.",
+        "id": "macro-20261230-12"
+      },
+      {
+        "type": "heading",
+        "title": "3. Cheng Loong: theo dõi vốn ngoại đã thành năng lực sản xuất",
+        "id": "macro-20261230-13"
+      },
+      {
+        "type": "paragraph",
+        "body": "Thông tin hội nghị nhà đầu tư ngày 21/8/2026 của Cheng Loong, doanh nghiệp có trụ sở tại Đài Loan, cho biết dây chuyền giấy công nghiệp giai đoạn 3 ở Nhà máy Giấy Bình Dương đã sản xuất trong nửa đầu năm, đưa công suất năm của cơ sở lên quy mô một triệu tấn. Công bố đồng thời nêu dây chuyền thứ hai tại nhà máy bao bì Bến Cát bắt đầu hoạt động. Đây là thông tin doanh nghiệp về các cơ sở và giai đoạn đã vận hành. [3]",
+        "id": "macro-20261230-14"
+      },
+      {
+        "type": "paragraph",
+        "body": "Danh mục cơ sở của tập đoàn ghi Nhà máy Giấy Bình Dương tại khu số 4, KCN Quốc tế Protrade, phường Tây Nam; một cơ sở mang tên Bình Dương khác nằm tại KCN Sóng Thần III. Phải xác định đúng đơn vị trước khi tính đường đi từ Happy One Elite. Cùng tên địa bàn trong tên doanh nghiệp chưa có nghĩa cùng địa chỉ hoặc cùng nhóm nhân sự. [4]",
+        "id": "macro-20261230-15"
+      },
+      {
+        "type": "paragraph",
+        "body": "Công suất năm mô tả năng lực sản xuất, không đồng nghĩa sản lượng thực hiện, công suất tăng thêm hay số vị trí tuyển mới. Với hoạt động mở rộng một cơ sở hiện hữu, lượng lao động bổ sung còn phụ thuộc thiết bị, mức tự động hóa và cách bố trí ca. Công bố vận hành được dẫn vì thế có giá trị theo dõi hoạt động của vốn ngoại, nhưng chưa cung cấp một lượng khách thuê nhà có thể phân bổ về Tam Bình.",
+        "id": "macro-20261230-16"
+      },
+      {
+        "type": "paragraph",
+        "body": "Phân tích dòng vốn cũng cần giữ riêng thời điểm đăng ký đầu tư, giải ngân, hoàn thành thiết bị và tăng sử dụng công suất. Việc dẫn nhà máy trong bài là một trường hợp đầu tư đã chuyển sang sản xuất, không phải xác nhận một khoản FDI mới vừa đăng ký trong tháng 12. Bản tin doanh nghiệp được sử dụng không công bố riêng giá trị vốn giải ngân của phần mở rộng để bài quy đổi thành một dòng tiền mới.",
+        "id": "macro-20261230-17"
+      },
+      {
+        "type": "paragraph",
+        "body": "Các chỉ tiêu không thể thay thế cho nhau",
+        "id": "macro-20261230-18"
+      },
+      {
+        "type": "paragraph",
+        "body": "Dữ liệu: Quy mô công suất nhà máy · Phạm vi phản ánh: Năng lực sản xuất theo công bố doanh nghiệp. [3] · Điều còn cần biết khi nghiên cứu nhà ở: Lao động thường xuyên, vị trí việc làm và chính sách lưu trú.",
+        "id": "macro-20261230-19"
+      },
+      {
+        "type": "paragraph",
+        "body": "Dữ liệu: Địa chỉ cơ sở · Phạm vi phản ánh: Phân biệt nhà máy giấy với các cơ sở bao bì trong cùng hệ thống. [4] · Điều còn cần biết khi nghiên cứu nhà ở: Cổng làm việc, lịch ca, tuyến đưa rước và lựa chọn đường đi.",
+        "id": "macro-20261230-20"
+      },
+      {
+        "type": "paragraph",
+        "body": "Dữ liệu: Nguồn cung căn hộ · Phạm vi phản ánh: Quy hoạch giới thiệu của Happy One Elite. [5] · Điều còn cần biết khi nghiên cứu nhà ở: Số căn thực sự cho thuê, tiêu chuẩn sử dụng và giao dịch thực tế.",
+        "id": "macro-20261230-21"
+      },
+      {
+        "type": "heading",
+        "title": "4. Nhu cầu cư trú phải được kiểm chứng ở cấp hộ gia đình",
+        "id": "macro-20261230-22"
+      },
+      {
+        "type": "paragraph",
+        "body": "Với Happy One Elite, tác động của hạ tầng và FDI cần đi qua một chuỗi kiểm tra cụ thể: xác định cơ sở sản xuất, nhận diện người cần có mặt tại đó, rồi so sánh các phương án nơi ở. Một hộ đã sinh hoạt ở Tam Bình có thể cân nhắc tiếp tục ở lại nếu hành trình phù hợp. Một nhân sự mới chuyển tới có thể chọn gần nhà máy hơn. Không nên mặc định toàn bộ nhân lực của một doanh nghiệp trong vùng sẽ cùng tìm căn hộ tại dự án.",
+        "id": "macro-20261230-23"
+      },
+      {
+        "type": "paragraph",
+        "body": "Trong thời gian đường bộ hoàn thiện từng đoạn, khảo sát nên đo cả hai chiều ở khung giờ người lao động thực sự sử dụng. Cần ghi lại điểm đầu, điểm cuối, phương tiện và điều kiện tuyến để các lần đo có thể so sánh. Với hành trình đi qua nhiều nút giao, độ tin cậy giờ đến và khả năng thay tuyến cũng là một phần của chi phí đi lại, bên cạnh thời gian trung bình.",
+        "id": "macro-20261230-24"
+      },
+      {
+        "type": "paragraph",
+        "body": "Đối với thị trường thuê, những bằng chứng hữu ích tiếp theo là hợp đồng đã ký, thời gian căn hộ trống, ngân sách doanh nghiệp và nơi làm việc của người thuê. Cần tách hợp đồng mới phát sinh từ mở rộng sản xuất với hợp đồng thay thế hoặc chuyển chỗ ở trong cùng khu vực. Việc người lao động đổi căn hộ không tự động làm tổng nhu cầu nhà ở của vùng tăng thêm.",
+        "id": "macro-20261230-25"
+      },
+      {
+        "type": "paragraph",
+        "body": "Từ các nguồn đã đối chiếu, có thể xác định hai hướng theo dõi: khả năng sử dụng từng đoạn Quốc lộ 13 và hoạt động tại các cơ sở sản xuất có vốn ngoại. Đối với Happy One Elite, kết luận về mức tăng giá thuê, tỷ lệ lấp đầy hoặc số hộ tăng thêm vẫn cần dữ liệu cư trú và giao dịch tại dự án. Năng lực đường và công suất nhà máy là đầu vào của phân tích, chưa thay thế được những quan sát này.",
+        "id": "macro-20261230-26"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Toàn hành lang Quốc lộ 13 đã được mở rộng cùng lúc chưa?",
+        "answer": "Các nguồn được dẫn mô tả những đoạn tuyến khác nhau. Ghi nhận mặt đường ở đoạn phía Bắc không xác nhận dự án từ Bình Triệu đã hoàn thành."
+      },
+      {
+        "question": "Một triệu tấn công suất có phải sản lượng tăng thêm trong năm không?",
+        "answer": "Con số được dẫn là quy mô công suất năm của cơ sở sau mở rộng. Công suất, phần tăng thêm và sản lượng thực hiện cần được giữ riêng."
+      },
+      {
+        "question": "Có thể từ công suất nhà máy suy ra số khách thuê Happy One Elite không?",
+        "answer": "Chưa thể. Cần xác định nhân sự, địa điểm làm việc, phương tiện đi lại, ngân sách và lựa chọn cư trú thực tế."
+      }
+    ]
+  },
+  {
     "id": "staging-comparison-20261229-happy-one-elite-tt-genesis",
     "slug": "so-sanh-happy-one-elite-tt-genesis-thoi-diem-thu-tien-thue-20261229",
     "legacySlugs": [],
